@@ -7,14 +7,14 @@
   "canonical_comparison_scope": "Full volume 8 event for each frozen cut",
   "config_sha256": "362ea012bdd18f038e324425f46d5347a60916530512cb82a1da884a059b5386",
   "exe_sha256": "6be4489128bfb8830155fc05b38fb4b60d0bd081eadb61f78a65f6caa54205ab",
-  "split_sha256": "41a5d35c74e3f201739c360f8b54a28aa4266dc1e9034e0d622be97fae4cc4ba",
+  "split_sha256": "6a7c99982815f5ae8d10e563b4834f738d7a4fb92799b067a574f85f58337f4b",
   "thread_settings": {
     "OPENBLAS_NUM_THREADS": "1",
     "OMP_NUM_THREADS": "1",
     "MKL_NUM_THREADS": "1"
   },
-  "acquisition_sha256": "52dced9f20d2a3ea0b498e9baeac3b6739403ed2b213a85c998e1682c34a1d15",
-  "integrity_sha256": "6b73fb122669977335d6331a23fa982219776830545bc2b7cd8359d589968f5c",
+  "acquisition_sha256": "95949e4c1e391c2ac3100534008001ef6c5e88242b595d9b4f9bc18065a6f0a6",
+  "integrity_sha256": "0faf403eb3f4385aa11cbe352b810e6d8407e600204c93a839b2b6e6b00d33d4",
   "commands": [
     [
       "C:\\Research\\TrackGraph\\build\\Release\\trackgraph.exe",

@@ -27,7 +27,7 @@ INTEGERS = set("hit_id particle_id volume_id layer_id module_id ch0 ch1 q nhits"
 
 def save_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def sha256(path):
