@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "TrackGraph CMake",
+            "configurationProvider": "ms-vscode.cmake-tools",
+            "includePath": [
+                "${default}",
+                "${workspaceFolder}/cpp/include"
+            ]
+        }
+    ],
+    "version": 4
+}

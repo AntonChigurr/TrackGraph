@@ -39,10 +39,7 @@ def write_csv(path, rows, columns=None):
         writer.writerows(rows)
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--exe", type=Path, required=True)
-    args = parser.parse_args()
+def run(exe: Path, output: Path) -> None:
     config = json.loads(PHASE.read_text())
     split = json.loads((METADATA / "split.json").read_text())
     all_events = split["development"] + split["validation"] + split["locked"]
@@ -52,14 +49,18 @@ def main():
         raise ValueError("invalid Phase 0 event budgets")
     if config["graph_events"] > config["inspection_events"]:
         raise ValueError("plot candidates must use an inspected event")
+    if config["warmups"] < 0 or config["repeats"] < 1:
+        raise ValueError("invalid benchmark repetition counts")
+    if not any(cut["name"] == "reference" for cut in config["cuts"]):
+        raise ValueError("missing reference cut for figures")
     events = split["development"][:config["graph_events"]]
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
     threads = {key: "1" for key in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")}
     env = {**os.environ, **threads}
     event_metrics, benchmarks, commands = [], [], []
     plot_inputs = None
     with tempfile.TemporaryDirectory(dir="data/processed") as work:
-        logs = OUTPUT / "run_log.txt"
+        logs = output / "run_log.txt"
         with logs.open("a", encoding="utf-8") as log:
             for event in events:
                 event_data = load_event(DATA, event)
@@ -68,7 +69,7 @@ def main():
                     geometry_stats = {}
                     for backend in ("brute", "indexed"):
                         export = Path(work) / f"{backend}.csv"
-                        command = [str(args.exe.resolve()), str(DATA / f"{event}-hits.csv"),
+                        command = [str(exe.resolve()), str(DATA / f"{event}-hits.csv"),
                                    str(DATA / "detectors.csv"), backend, str(cut["slope_rad_per_mm"]),
                                    str(cut["z0_mm"]), str(config["min_dr_mm"]), str(config["max_edges"])]
                         samples = []
@@ -86,7 +87,7 @@ def main():
                             sample["build_ms"] = sum(sample[k] for k in BUILD_TIMINGS)
                             if config["warmups"] <= trial:
                                 samples.append(sample)
-                        geometry_stats[backend] = sample
+                        geometry_stats[backend] = samples[-1]
                         exports[backend] = export
                         numbers = {"event": event, "cut": cut["name"], "backend": backend,
                                    "repeats": len(samples), "threads": 1}
@@ -120,16 +121,18 @@ def main():
                         exports["indexed"].replace(plot_path)
                         plot_inputs = (*plot_inputs[:3], plot_path)
             from .figures import plot
-            figures = plot(*plot_inputs, event_metrics, benchmarks, OUTPUT / "figures")
-    hashes = {name: sha256(OUTPUT / "figures" / name) for name in figures}
-    write_csv(OUTPUT / "event_metrics.csv", event_metrics,
+            if plot_inputs is None:
+                raise ValueError("no development event available for benchmark figures")
+            figures = plot(*plot_inputs, event_metrics, benchmarks, output / "figures")
+    hashes = {name: sha256(output / "figures" / name) for name in figures}
+    write_csv(output / "event_metrics.csv", event_metrics,
               [k for k in event_metrics[0] if k not in {"strata", "evaluation_ms_samples"}])
-    write_csv(OUTPUT / "benchmark_metrics.csv", benchmarks)
-    save_json(OUTPUT / "metrics.json", {"status": "measured", "event_metrics": event_metrics})
-    save_json(OUTPUT / "manifest.json", {
+    write_csv(output / "benchmark_metrics.csv", benchmarks)
+    save_json(output / "metrics.json", {"status": "measured", "event_metrics": event_metrics})
+    save_json(output / "manifest.json", {
         "phase": "0.1", "status": "complete", "events": events,
         "canonical_comparison_scope": "Full volume 8 event for each frozen cut",
-        "config_sha256": sha256(PHASE), "exe_sha256": sha256(args.exe),
+        "config_sha256": sha256(PHASE), "exe_sha256": sha256(exe),
         "split_sha256": sha256(METADATA / "split.json"), "thread_settings": threads,
         "acquisition_sha256": sha256(METADATA / "acquisition.json"),
         "integrity_sha256": sha256(METADATA / "integrity.json"),
@@ -137,11 +140,19 @@ def main():
     })
 
 
-if __name__ == "__main__":
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--exe", type=Path, required=True)
+    parser.add_argument("--output", type=Path, default=OUTPUT, help="benchmark output directory")
+    args = parser.parse_args()
     try:
-        main()
+        run(args.exe, args.output)
     except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as exc:
-        save_json(OUTPUT / "incomplete_attempt.json",
+        save_json(args.output / "incomplete_attempt.json",
                   {"status": "incomplete", "error": type(exc).__name__,
                    "detail": str(exc), "log": "run_log.txt"})
         raise
+
+
+if __name__ == "__main__":
+    main()

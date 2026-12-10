@@ -1,0 +1,32 @@
+TrackGraph Phase 0.2 baseline at e40efa37dbfbadff25f25fec8a044faa4cdeb433
+
+Python from workspace root, without PYTHONPATH:
+> .venv/Scripts/python.exe -c "import trackgraph"
+ModuleNotFoundError: No module named 'trackgraph'
+With PYTHONPATH=python, all four existing unittest tests and package imports passed.
+pip check: No broken requirements found.
+
+VS Code workspace C++ configuration (observed before replacement):
+  compilerPath = cl.exe
+  cppStandard = c++17
+  includePath = workspace recursive wildcard
+Get-Command did not find cl.exe on the normal shell PATH. CMake itself selected MSVC.
+Pylance log: Setting pythonPath for service "TrackGraph": "c:\Research\TrackGraph\.venv\Scripts\python.exe"
+
+VS Code unittest adapter with workspace root as top-level:
+ImportError: Start directory is not importable: 'c:\\Research\\TrackGraph\\tests\\python'
+The adapter reported this during workspace configuration before package markers were added.
+
+VS Code Git log and plain git status:
+fatal: detected dubious ownership in repository at 'C:/Research/TrackGraph'
+
+Initial warning probe replaced CMAKE_CXX_FLAGS with /W4 and dropped the generator's /EHsc:
+chrono(2387,9): warning C4530: Использован обработчик исключений C++, но семантика уничтожения объектов не включена. Задайте параметр /EHsc
+The warning appeared for all three targets in Debug and Release. With /W4 and the normal /EHsc semantics preserved, the checkpoint clean builds emitted no compiler or linker diagnostics. Its CTest suite passed 1/1 in each configuration.
+
+Release CLI, isolated empty hits fixture, verified detector geometry:
+> trackgraph.exe <fixture> data/processed/detectors.csv indexed 0.001 100 0.001 -18446744073709551615 -
+negative-budget exit=0
+> trackgraph.exe <fixture> data/processed/detectors.csv indexed 0.001 100 0.001 10 <same fixture>
+self-overwriting export exit=0
+Fixture header after export: source_index,target_index,source_hit_id,target_hit_id

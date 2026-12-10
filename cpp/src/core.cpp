@@ -8,6 +8,7 @@
 #include <numbers>
 #include <set>
 #include <stdexcept>
+#include <string>
 #include <string_view>
 #include <type_traits>
 
@@ -52,7 +53,7 @@ void csv(const std::filesystem::path& path, std::vector<std::string_view> requir
     for (auto name : required) {
         auto it = std::ranges::find(header, name);
         if (it == header.end()) throw std::runtime_error("missing column: " + std::string(name));
-        columns.push_back(it - header.begin());
+        columns.push_back(static_cast<std::size_t>(it - header.begin()));
     }
     std::size_t row = 1;
     while (std::getline(input, line)) {
@@ -102,7 +103,9 @@ Geometry load_geometry(const std::filesystem::path& path) {
     std::ranges::sort(geometry.layers, {}, [&](Layer layer) { return radii.at(layer); });
     double previous = 0;
     for (auto layer : geometry.layers) {
-        if (!(radii.at(layer) > previous)) throw std::runtime_error("ambiguous layer order");
+        if (!std::isfinite(radii.at(layer)) || !(radii.at(layer) > previous)) {
+            throw std::runtime_error("invalid or ambiguous layer radius");
+        }
         previous = radii.at(layer);
     }
     if (geometry.layers.size() < 2) throw std::runtime_error("missing barrel layers");
@@ -146,7 +149,10 @@ Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend bac
             !std::ranges::binary_search(modules->second, hit.module)) {
             throw std::runtime_error("unknown barrel layer or module");
         }
-        const auto rank = it - geometry.layers.begin();
+        const auto rank = static_cast<std::size_t>(it - geometry.layers.begin());
+        if (rank > static_cast<std::size_t>(std::numeric_limits<int>::max())) {
+            throw std::runtime_error("barrel layer rank exceeds graph range");
+        }
         graph.ranks[i] = static_cast<int>(rank);
         layers[rank].push_back(i);
     }
@@ -244,8 +250,12 @@ Stats validate(const Event& event, const Graph& graph) {
     stats.bytes = graph.edges.capacity() * sizeof(Edge) + graph.ranks.capacity() * sizeof(int);
     std::vector<std::size_t> degree(event.size());
     for (auto [i, j] : graph.edges) {
-        if (i >= event.size() || j >= event.size() || graph.ranks[i] < 0 ||
-            graph.ranks[j] != graph.ranks[i] + 1 || event[i].layer == event[j].layer) {
+        if (i >= event.size() || j >= event.size()) {
+            throw std::runtime_error("edge endpoint exceeds event size");
+        }
+        const int source_rank = graph.ranks[i], target_rank = graph.ranks[j];
+        if (source_rank < 0 || target_rank <= source_rank || target_rank - source_rank != 1 ||
+            event[i].layer.volume != 8 || event[j].layer.volume != 8 || event[i].layer == event[j].layer) {
             throw std::runtime_error("invalid edge transition");
         }
         ++degree[i];

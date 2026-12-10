@@ -1,0 +1,44 @@
+{
+  "cmake_preset": "windows-msvc",
+  "compiler_flags": [
+    "/std:c++20",
+    "/W4",
+    "/EHsc"
+  ],
+  "builds": {
+    "Debug": {
+      "compiled": true,
+      "linked": true,
+      "warnings": 0,
+      "ctest_passed": 3,
+      "ctest_total": 3,
+      "intentional_failed_check_exit": 1
+    },
+    "Release": {
+      "compiled": true,
+      "linked": true,
+      "warnings": 0,
+      "ctest_passed": 3,
+      "ctest_total": 3,
+      "intentional_failed_check_exit": 1
+    }
+  },
+  "python": {
+    "interpreter": ".venv/Scripts/python.exe",
+    "version": "3.14.10",
+    "pip_check": "passed",
+    "compileall": "passed",
+    "imports": "passed",
+    "tests_passed": 4,
+    "vscode_adapter_discovery": "passed",
+    "tests": [
+      "test_exact_particle_id",
+      "test_metrics",
+      "test_split",
+      "test_stage_only_development"
+    ],
+    "vscode_live_discovery_log": "Unittest discovery completed for workspace"
+  },
+  "live_problems_panel_verified": false,
+  "final_benchmark": "passed"
+}

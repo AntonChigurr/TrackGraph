@@ -1,9 +1,11 @@
 #include "trackgraph/core.hpp"
+#include <charconv>
 #include <chrono>
 #include <fstream>
 #include <iostream>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
@@ -24,21 +26,32 @@ int main(int argc, char** argv) {
             if (arg[used]) throw std::invalid_argument("invalid cut argument");
             return value;
         };
+        const std::filesystem::path hits_path(argv[1]), geometry_path(argv[2]), output_path(argv[8]);
+        const bool export_edges = output_path != "-";
+        if (export_edges && std::filesystem::exists(output_path) &&
+            (std::filesystem::equivalent(output_path, hits_path) ||
+             std::filesystem::equivalent(output_path, geometry_path))) {
+            throw std::invalid_argument("edge output must not overwrite an input file");
+        }
+        const std::string_view budget(argv[7]);
+        std::size_t limit{};
+        const auto end = budget.data() + budget.size();
+        const auto [ptr, ec] = std::from_chars(budget.data(), end, limit);
+        if (ec != std::errc{} || ptr != end || limit < 1 || limit > 10'000'000) {
+            throw std::invalid_argument("invalid edge budget");
+        }
         const auto begin = std::chrono::steady_clock::now();
-        const auto event = load_hits(argv[1]);
-        const auto geometry = load_geometry(argv[2]);
+        const auto event = load_hits(hits_path);
+        const auto geometry = load_geometry(geometry_path);
         const auto csv_ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - begin).count();
         const std::string backend = argv[3];
         if (backend != "brute" && backend != "indexed") throw std::invalid_argument("invalid backend");
-        std::size_t used{};
-        const auto limit = std::stoull(argv[7], &used);
-        if (argv[7][used] || limit > 10'000'000) throw std::invalid_argument("invalid edge budget");
-        const Cuts cuts{parse(argv[4]), parse(argv[5]), parse(argv[6]), static_cast<std::size_t>(limit)};
+        const Cuts cuts{parse(argv[4]), parse(argv[5]), parse(argv[6]), limit};
         const auto graph = build(event, geometry, cuts, backend == "brute" ? Backend::brute : Backend::indexed);
         const auto stats = validate(event, graph);
         const auto export_start = std::chrono::steady_clock::now();
-        if (std::string(argv[8]) != "-") {
-            std::ofstream out(argv[8]);
+        if (export_edges) {
+            std::ofstream out(output_path);
             out.exceptions(std::ios::badbit | std::ios::failbit);
             out << "source_index,target_index,source_hit_id,target_hit_id\n";
             for (auto [i, j] : graph.edges) out << i << ',' << j << ',' << event[i].id << ',' << event[j].id << '\n';

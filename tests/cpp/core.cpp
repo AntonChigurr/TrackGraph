@@ -5,23 +5,27 @@
 #include <iostream>
 #include <numbers>
 #include <random>
+#include <source_location>
 #include <stdexcept>
+#include <string>
+#include <string_view>
 
 using namespace trackgraph;
-void check(bool value) {
-    if (!value) throw std::runtime_error("test assertion failed");
+void check(bool value, const std::source_location location = std::source_location::current()) {
+    if (!value) throw std::runtime_error("test assertion failed at line " + std::to_string(location.line()));
 }
 void rejects(auto action) {
     try { action(); }
     catch (const std::exception&) { return; }
     throw std::runtime_error("expected rejection");
 }
-int main() {
+int main(int argc, char** argv) try {
+    if (argc == 2 && std::string_view(argv[1]) == "--fail-check") check(false);
     constexpr double pi = std::numbers::pi;
     check(wrap_phi(pi) == -pi);
     check(std::abs(wrap_phi(-2*pi + .002) - .002) < 1e-12);
     check(cylindrical(3, 4, 5).r == 5);
-    check(std::abs(*cylindrical(3, 4, 5).eta - std::asinh(1.)) < 1e-12);
+    check(std::abs(cylindrical(3, 4, 5).eta.value() - std::asinh(1.)) < 1e-12);
     check(!cylindrical(0, 0, 1).eta && !cylindrical(1e-11, 0, 1).eta);
     rejects([] { cylindrical(1, 2, std::numeric_limits<double>::infinity()); });
     {
@@ -57,6 +61,12 @@ int main() {
     invalid = brute;
     invalid.edges = {{0,4}};
     rejects([&] { validate(event, invalid); });
+    invalid = brute;
+    invalid.ranks[0] = std::numeric_limits<int>::max();
+    rejects([&] { validate(event, invalid); });
+    auto wrong_volume = event;
+    wrong_volume[0].layer.volume = 9;
+    rejects([&] { validate(wrong_volume, brute); });
     rejects([&] { build(event, geometry, Cuts{.015, 20, 1e-6, 1}, Backend::indexed); });
     // Exercise inclusive slope and intercept boundaries with the actual rounded
     // Cartesian-to-cylindrical values, including pairs across the branch cut.
@@ -86,7 +96,7 @@ int main() {
         event.clear();
         for (std::size_t k = 0; k < 3; ++k) {
             // Circular transverse projection with longitudinal advance proportional to path length.
-            const double r = 10. * (1 + k);
+            const double r = 10. * static_cast<double>(1 + k);
             const double alpha = std::asin(r / 200.);
             event.push_back(hit(1 + k, r, wrap_phi(pi - .02 + alpha), 10 * alpha, k));
             for (int j = 0; j < 50; ++j) {
@@ -103,4 +113,7 @@ int main() {
         }
     }
     std::cout << "250 seeded backend comparisons and deterministic CSV/geometry/graph cases passed\n";
+} catch (const std::exception& error) {
+    std::cerr << error.what() << '\n';
+    return 1;
 }

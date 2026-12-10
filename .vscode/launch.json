@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "TrackGraph Debug (development event)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/vscode/Debug/trackgraph.exe",
+            "args": [
+                "data/processed/event000001071-hits.csv",
+                "data/processed/detectors.csv",
+                "indexed",
+                "0.0006",
+                "150",
+                "0.000001",
+                "5000000",
+                "-"
+            ],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "TrackGraph: CMake Debug"
+        }
+    ]
+}

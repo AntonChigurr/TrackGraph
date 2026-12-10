@@ -23,3 +23,14 @@ curl.exe -fLsS --max-time 30 --max-filesize 10000000 'https://zenodo.org/records
 Run the reproduction command with -RunData. It stages only the selected development files and detector metadata with a 12 GB extraction ceiling, audits development data and runs the paired benchmark. Timing comprises one warm-up and three fresh Release process samples per backend, with median and median absolute deviation (MAD). The logical worker count is one. CSV loading includes hit and detector files. Geometric preprocessing transforms and groups hits. Index phase builds φ orderings. Enumeration times candidate visits and acceptance including the bounded staging buffer. Edge storage times bulk vector growth and canonical sorting. Export times CSV generation and file close separately. Windows peak working set is the largest per-process peak among timed trials and includes the full CLI process through export. Graph vector payload reports vector storage alone. Truth timing repeats evaluation from the canonical indexed export after one warm-up, with event CSV parsing outside the truth timer. Disk caches are uncontrolled.
 
 Compare the final canonical export hashes for both backends at every cut. A failed CLI, timeout, edge-budget exception or mismatch invalidates that run. Export files are temporary and stay under the ignored processed-data directory. Figures are generated locally as PNG and SVG, and the manifest records all figure hashes. The repository supplies compact numerical summaries and provenance.
+
+On Windows, the CMake Tools extension discovers Visual Studio's bundled CMake and supplies C++20 compiler and include settings to IntelliSense. Select the windows-msvc configure preset. The two TrackGraph build tasks select Debug or Release and the debugger uses the prespecified development hits and detector geometry. VS Code Python uses the workspace .venv and resolves packages in python/ for analysis, unittest discovery and new integrated terminals.
+
+To replay the frozen benchmark without updating published Phase 0 files, use the existing staged development data:
+
+~~~powershell
+$env:PYTHONPATH = 'python'
+& $cmake --preset windows-msvc
+& $cmake --build --preset windows-release
+.venv\Scripts\python.exe -m trackgraph.experiment --exe build/vscode/Release/trackgraph.exe --output build/phase02-replay
+~~~
