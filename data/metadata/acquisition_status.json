@@ -1,0 +1,22 @@
+{
+  "checked": "2026-12-10",
+  "source": "https://www.kaggle.com/competitions/trackml-particle-identification/data",
+  "usage_conditions": "https://www.kaggle.com/competitions/trackml-particle-identification/rules",
+  "sample_status": "blocked",
+  "events_available_locally": 0,
+  "training_archive": "train_sample.zip",
+  "detector_archive": "detectors.zip",
+  "optional_blacklist_archive": "blacklist_training.zip",
+  "verified_zip_sizes_bytes": null,
+  "upstream_zip_checksums": null,
+  "authorized_compressed_limit_bytes": 3000000000,
+  "authorized_extraction_limit_bytes": 12000000000,
+  "observations": [
+    "Unauthenticated sample archive GET returned HTTP 401 at both Kaggle hosts.",
+    "Unauthenticated Kaggle competition file listing GET returned HTTP 401.",
+    "Earlier sample and detector archive HEAD probes returned HTTP 404.",
+    "No standard Kaggle credential files or Kaggle environment variable names were found.",
+    "The separate organizer geometry CSV was acquired from Zenodo and has its own manifest.",
+    "The Kaggle file sizes, upstream checksums and current rule text could not be verified."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "phase": 0,
+  "status": "partial",
+  "date": "2026-12-10",
+  "protocol": "experiments/phase0/config.json",
+  "config_sha256": "362ea012bdd18f038e324425f46d5347a60916530512cb82a1da884a059b5386",
+  "acquisition_status": "data/metadata/acquisition_status.json",
+  "detector_provenance": "data/metadata/detector_geometry.json",
+  "official_events": [],
+  "official_figures": [],
+  "synthetic_measurements": "synthetic_benchmark.json",
+  "synthetic_run_log": "synthetic_run_log.txt",
+  "verification_log": "run_log.txt"
+}

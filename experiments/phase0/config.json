@@ -1,0 +1,14 @@
+{
+  "split_seed": 194713,
+  "inspection_events": 3,
+  "graph_events": 1,
+  "warmups": 1,
+  "repeats": 3,
+  "max_edges": 5000000,
+  "min_dr_mm": 0.000001,
+  "cuts": [
+    {"name": "tight", "slope_rad_per_mm": 0.0003, "z0_mm": 100},
+    {"name": "reference", "slope_rad_per_mm": 0.0006, "z0_mm": 150},
+    {"name": "wide", "slope_rad_per_mm": 0.0012, "z0_mm": 250}
+  ]
+}

@@ -1,0 +1,101 @@
+TrackGraph Phase 0 verification, 2026-12-10
+Publication log with user-profile paths redacted.
+The first synthetic benchmark attempt failed with FileNotFoundError for results/phase0/synthetic_run_log.txt. Output directory creation fixed it. See synthetic_run_log.txt for the successful timed invocations.
+> "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -S . -B build -G "Visual Studio 18 2026" -A x64
+-- Selecting Windows SDK version 10.0.28000.0 to target Windows 10.0.26300.
+-- Configuring done (0.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Research/TrackGraph/build
+exit=0
+> "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --build build --config Debug
+Версия MSBuild 18.11.1-1.26513.3+940033be3 для .NET Framework
+
+  trackgraph_core.vcxproj -> C:\Research\TrackGraph\build\Debug\trackgraph_core.lib
+  core_tests.vcxproj -> C:\Research\TrackGraph\build\Debug\core_tests.exe
+  trackgraph.vcxproj -> C:\Research\TrackGraph\build\Debug\trackgraph.exe
+exit=0
+> "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe" --test-dir build -C Debug -V
+UpdateCTestConfiguration  from :C:/Research/TrackGraph/build/DartConfiguration.tcl
+Parse Config file:C:/Research/TrackGraph/build/DartConfiguration.tcl
+Test project C:/Research/TrackGraph/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: core
+
+1: Test command: C:\Research\TrackGraph\build\Debug\core_tests.exe
+1: Working Directory: C:/Research/TrackGraph/build
+1: Test timeout computed to be: 1500
+1: 250 seeded backend comparisons and deterministic CSV/geometry/graph cases passed
+1/1 Test #1: core .............................   Passed    0.19 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.19 sec
+exit=0
+> "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --build build --config Release
+Версия MSBuild 18.11.1-1.26513.3+940033be3 для .NET Framework
+
+  trackgraph_core.vcxproj -> C:\Research\TrackGraph\build\Release\trackgraph_core.lib
+  core_tests.vcxproj -> C:\Research\TrackGraph\build\Release\core_tests.exe
+  trackgraph.vcxproj -> C:\Research\TrackGraph\build\Release\trackgraph.exe
+exit=0
+> "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe" --test-dir build -C Release -V
+UpdateCTestConfiguration  from :C:/Research/TrackGraph/build/DartConfiguration.tcl
+Parse Config file:C:/Research/TrackGraph/build/DartConfiguration.tcl
+Test project C:/Research/TrackGraph/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: core
+
+1: Test command: C:\Research\TrackGraph\build\Release\core_tests.exe
+1: Working Directory: C:/Research/TrackGraph/build
+1: Test timeout computed to be: 1500
+1: 250 seeded backend comparisons and deterministic CSV/geometry/graph cases passed
+1/1 Test #1: core .............................   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.05 sec
+exit=0
+> .venv\Scripts\python.exe -m unittest discover -s tests/python -v
+test_exact_particle_id (test_phase0.PhaseZero.test_exact_particle_id) ... ok
+test_metrics (test_phase0.PhaseZero.test_metrics) ... ok
+test_split (test_phase0.PhaseZero.test_split) ... ok
+test_stage_only_development (test_phase0.PhaseZero.test_stage_only_development) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.081s
+
+OK
+exit=0
+> .venv\Scripts\python.exe -m compileall -q python benchmarks
+exit=0
+> build\Release\trackgraph.exe data/processed/empty-hits.csv data/raw/detectors-zenodo.csv indexed 0.0006 150 0.000001 5000000 -
+{"hits":0,"nodes":0,"edges":0,"isolated":0,"max_degree":0,"retained_bytes":0,"edge_bytes":0,"csv_ms":21.7819,"geometry_ms":0.0008,"index_ms":0.0002,"enumeration_ms":0.0003,"storage_ms":0.0003,"comparisons":0,"layers":[2,4,6,8]}
+exit=0
+> .venv\Scripts\python.exe -m trackgraph.data stage
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Research\TrackGraph\python\trackgraph\data.py", line 224, in <module>
+    main()
+    ~~~~^^
+  File "C:\Research\TrackGraph\python\trackgraph\data.py", line 213, in main
+    stage(raw, processed, metadata, config)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Research\TrackGraph\python\trackgraph\data.py", line 54, in stage
+    raise ValueError("place official train_sample.zip in data/raw")
+ValueError: place official train_sample.zip in data/raw
+exit=1
+Prior isolated integration verification: stage, audit, CLI, both backends, metrics and 22 temporary image files passed.
+Official sample GET and file-list GET: HTTP 401. Earlier archive HEAD probes: HTTP 404.

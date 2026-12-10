@@ -1,0 +1,17 @@
+/build/
+/.venv/
+/data/raw/
+/data/processed/
+__pycache__/
+*.zip
+*.log
+.env*
+kaggle.json
+access_token
+*.pt
+*.onnx
+*.npz
+*.parquet
+*.part
+/.kaggle/
+/results/**/*.edges.csv

@@ -1,0 +1,232 @@
+{
+  "kind": "synthetic uniformly sampled hits",
+  "seed": 2318,
+  "threads": 1,
+  "repeats": 5,
+  "exe_sha256": "1763afd1e0071bfa6c3c0d1dcf06a24531b8d84c29a5e4dd7c1df0b872807116",
+  "canonical_sha256": "b0eef361af23f2d78259f20036a05de882385e824a460b19c14c3e7b01fa50c3",
+  "backends": {
+    "brute": {
+      "build_median_ms": 14.119100000000001,
+      "build_mad_ms": 0.021799999999997155,
+      "samples": [
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 4.5026,
+          "geometry_ms": 0.2512,
+          "index_ms": 0.0002,
+          "enumeration_ms": 13.9337,
+          "storage_ms": 0.0231,
+          "comparisons": 3000000,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 4.6825,
+          "geometry_ms": 0.3503,
+          "index_ms": 0.0001,
+          "enumeration_ms": 13.7762,
+          "storage_ms": 0.0143,
+          "comparisons": 3000000,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 4.9008,
+          "geometry_ms": 0.2605,
+          "index_ms": 0.0001,
+          "enumeration_ms": 13.8178,
+          "storage_ms": 0.0251,
+          "comparisons": 3000000,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 5.5484,
+          "geometry_ms": 0.3758,
+          "index_ms": 0.0002,
+          "enumeration_ms": 13.7284,
+          "storage_ms": 0.0147,
+          "comparisons": 3000000,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 5.4139,
+          "geometry_ms": 0.2845,
+          "index_ms": 0.0001,
+          "enumeration_ms": 13.6526,
+          "storage_ms": 0.0171,
+          "comparisons": 3000000,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "indexed": {
+      "build_median_ms": 0.8257,
+      "build_mad_ms": 0.03300000000000003,
+      "samples": [
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 5.1903,
+          "geometry_ms": 0.3591,
+          "index_ms": 0.1764,
+          "enumeration_ms": 0.2528,
+          "storage_ms": 0.0374,
+          "comparisons": 11422,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 6.1819,
+          "geometry_ms": 0.2551,
+          "index_ms": 0.1761,
+          "enumeration_ms": 0.2544,
+          "storage_ms": 0.0367,
+          "comparisons": 11422,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 5.1996,
+          "geometry_ms": 0.3106,
+          "index_ms": 0.176,
+          "enumeration_ms": 0.2537,
+          "storage_ms": 0.0367,
+          "comparisons": 11422,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 5.6123,
+          "geometry_ms": 0.3691,
+          "index_ms": 0.1771,
+          "enumeration_ms": 0.259,
+          "storage_ms": 0.038,
+          "comparisons": 11422,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "hits": 4000,
+          "nodes": 4000,
+          "edges": 1257,
+          "isolated": 2313,
+          "max_degree": 7,
+          "retained_bytes": 26056,
+          "edge_bytes": 10056,
+          "csv_ms": 4.6975,
+          "geometry_ms": 0.3815,
+          "index_ms": 0.1766,
+          "enumeration_ms": 0.2624,
+          "storage_ms": 0.0382,
+          "comparisons": 11422,
+          "layers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  }
+}

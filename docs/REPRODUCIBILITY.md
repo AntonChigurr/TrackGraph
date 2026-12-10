@@ -1,0 +1,23 @@
+# Reproduction
+
+Run PowerShell from the repository root. Install the verified wheel set into the project-local environment, then pass the Visual Studio CMake executable explicitly if CMake is absent from PATH.
+
+```powershell
+py -3 -m venv .venv
+.venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
+$cmake = 'C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe'
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/reproduce.ps1 -CMake $cmake
+$env:PYTHONPATH = 'python'
+.venv\Scripts\python.exe benchmarks/synthetic.py --exe build/Release/trackgraph.exe
+```
+
+For the event experiment, sign into [Kaggle](https://www.kaggle.com/competitions/trackml-particle-identification/data), open the challenge, review and accept its rules if prompted, and use the individual file download controls for train_sample.zip and detectors.zip. The optional blacklist_training.zip documents simulator artifacts. Check the displayed lengths before downloading and keep the total under 3 GB. Save the archives under data/raw. Avoid the bulk download button. No Kaggle credential is needed in the repository. If the historical page no longer offers these files, an organizer-authorized copy of the same sample is required.
+
+The verified Zenodo geometry is an alternative to detectors.zip. Fetch it with the command below if neither geometry input is available locally. Staging verifies the SHA-256 in data/metadata/detector_geometry.json.
+
+```powershell
+New-Item -ItemType Directory -Force data/raw | Out-Null
+curl.exe -fLsS --max-time 30 --max-filesize 10000000 'https://zenodo.org/records/4730167/files/detectors.csv?download=1' -o data/raw/detectors-zenodo.csv
+```
+
+Run the reproduction command with -RunData. It stages only the selected development files and detector metadata with a 12 GB extraction ceiling, audits development data and runs the paired benchmark. Timing comprises one warm-up and three fresh process samples per backend, with median and median absolute deviation (MAD). The logical worker count is one. CSV loading includes hit and detector files. Geometric preprocessing transforms and groups hits. Index phase builds φ orderings. Enumeration times candidate visits and acceptance including the bounded staging buffer. Edge storage times bulk vector growth and canonical sorting. Python truth timing covers exported edge reading and evaluation. Disk caches are uncontrolled.

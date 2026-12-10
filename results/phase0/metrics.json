@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "dataset": "TrackML official training sample",
+  "events_processed": 0,
+  "event_metrics": [],
+  "synthetic_results": "synthetic_benchmark.json",
+  "reason": "The official sample archive was unavailable to the unauthenticated Kaggle session."
+}

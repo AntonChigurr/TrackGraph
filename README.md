@@ -1,0 +1,15 @@
+# TrackGraph
+
+Physics-Informed Graph Learning for Efficient Charged Particle Track Reconstruction.
+
+Phase 0 implements a single-threaded C++20 graph constructor for the inner pixel barrel of the simulated TrackML detector. The CLI uses hit measurements and detector metadata. Independent Python tooling inventories the training sample, freezes an event-level split, audits data, evaluates graphs and produces figures.
+
+[Phase 0 report](docs/PHASE0_EXPERIMENT_REPORT.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Research rules](AGENTS.md)
+
+```text
+trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-
+```
+
+The CLI prints JSON metrics and optionally exports canonical edges with original hit IDs and zero-based CSV row indices. Slope is in rad/mm and both distance cuts are in mm. See the frozen sweep in [config.json](experiments/phase0/config.json).
+
+The MIT license covers this software. TrackML data are governed by their source terms.

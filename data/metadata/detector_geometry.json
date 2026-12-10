@@ -1,0 +1,36 @@
+{
+  "source": "https://zenodo.org/records/4730167/files/detectors.csv?download=1",
+  "record": "10.5281/zenodo.4730167",
+  "acquired": "2026-12-10",
+  "archive": false,
+  "license": "CC-BY-4.0",
+  "license_metadata": "https://api.datacite.org/dois/10.5281/zenodo.4730167",
+  "upstream_manifest": "https://zenodo.org/api/records/4730167/files",
+  "upstream_md5": "440dbb939f62cc94de563de8cdae47d1",
+  "upstream_md5_verified": true,
+  "bytes": 1942066,
+  "sha256": "e01684d65c088794618b916655f989dae6f099de4ecc7a462987e97b4037639a",
+  "modules": 18728,
+  "volume_8_layers": [
+    {
+      "layer": 2,
+      "modules": 224,
+      "mean_radius_mm": 31.999995783801214
+    },
+    {
+      "layer": 4,
+      "modules": 448,
+      "mean_radius_mm": 71.99999846589259
+    },
+    {
+      "layer": 6,
+      "modules": 728,
+      "mean_radius_mm": 115.99997150915276
+    },
+    {
+      "layer": 8,
+      "modules": 1092,
+      "mean_radius_mm": 171.999932931027
+    }
+  ]
+}
