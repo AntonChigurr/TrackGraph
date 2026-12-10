@@ -6,4 +6,6 @@ Phase 1 measures high-recall geometry and compares fixed-capacity logistic edge 
 
 Phase 2 uses frozen edge models and three sparse builders to make explicit track assignments. Track-level efficiency and weighted scoring use the selected barrel hits on ten fresh development events.
 
-Further research requires explicit approval. Compare geometry-consistent conflict handling and structured path selection before developing a new learning loss. Keep the negative topology result and existing holdout boundaries.
+Phase 3 tests observable physical scores, hit-disjoint local exchanges and bounded exact optimizers on matched scopes. Keep the exact objectives separate from physical reconstruction accuracy.
+
+Further research requires explicit approval. Improve continuation ranking and measure candidate coverage before more expensive optimization or a new learning loss. Keep the negative topology result and existing holdout boundaries.

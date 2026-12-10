@@ -48,3 +48,18 @@ $env:PYTHONPATH = 'python'
 ~~~
 
 The evaluation regenerates results/phase1 and local figures. The original Phase 0 and Phase 0.2 results remain separate. See [the frozen protocol](../experiments/phase1/protocol.md).
+## Phase 3
+
+Reuse the local Phase 2 binaries and frozen Phase 1 coefficients. Use the coefficient recovery command in [Phase 2 reproduction](PHASE2_TRACK_REPRESENTATION.md) with --models when needed. The stages preserve earlier results and holdout boundaries.
+
+~~~powershell
+$env:PYTHONPATH = 'python'
+$graph = 'build/phase2-native/Release/trackgraph_phase1.exe'
+$assembly = 'build/phase2-native/Release/trackgraph_phase2.exe'
+.venv/Scripts/python.exe -m trackgraph.phase3 tune --graph-exe $graph --assembly-exe $assembly
+.venv/Scripts/python.exe -m trackgraph.phase3 evaluate --graph-exe $graph --assembly-exe $assembly
+.venv/Scripts/python.exe -m trackgraph.phase3 standalone --graph-exe $graph --assembly-exe $assembly
+.venv/Scripts/python.exe -m trackgraph.phase3 diagnose --graph-exe $graph --assembly-exe $assembly
+~~~
+
+The first command uses only already exposed events. The second verifies the frozen choices before staging fresh development. The last benchmarks B0 and B4 without opening truth and verifies the assignment hashes. The optional exposed-event attribution diagnostics are marked separately. [Protocol](../experiments/phase3/protocol.md)

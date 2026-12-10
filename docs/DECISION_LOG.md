@@ -15,3 +15,5 @@
 - Phase 2 freezes the next ten development events and selects the primary operating point on previously exposed event000001080. Run inference before loading truth for each event.
 - Evaluate weak components, greedy joining and residual optimal-path extraction on shared exact rank budgets. Use strict barrel double majority and a pure-path oracle separately from track reconstruction.
 - Measure standalone inference separately from the shared 27-setting sweep. Publish assignment hashes and aggregate metrics while keeping individual assignments and figures local.
+- Phase 3 freezes the next ten development events and compares full-event B0, B1, B3 and B4 at the same Model A edge budget. Exact flow and packing are reported only on common bounded scopes.
+- Preserve top-three path pruning and its measured losses. Keep B3 as an engineering follow-up candidate because B4's improved utility did not improve macro barrel score.

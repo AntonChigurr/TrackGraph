@@ -1,0 +1,507 @@
+{
+  "phase": 3,
+  "events": [
+    "event000001038",
+    "event000001034",
+    "event000001098",
+    "event000001094",
+    "event000001086",
+    "event000001002",
+    "event000001077",
+    "event000001053",
+    "event000001044",
+    "event000001000"
+  ],
+  "train_tune": [
+    "event000001080",
+    "event000001062"
+  ],
+  "hashes": {
+    "config_sha256": "19054fad7ff345eca2eb7a6a6ec31542001ed889e59e385156258c620b6df7e1",
+    "protocol_sha256": "3a1571bcdb79504d6c70ca72bdf615e55e4328a6bf6a9f61c2582cedb6e0f468",
+    "split_sha256": "6a7c99982815f5ae8d10e563b4834f738d7a4fb92799b067a574f85f58337f4b",
+    "model_sha256": "835ac9ac706f05ab8f31264acd85934e844fab4d468b27f91fe42f5aeb714359",
+    "graph_exe_sha256": "c93b44224e80d759e165ef80f4d4af85dc34cdeff2bc78104a7b94d7342fedbe",
+    "assembly_exe_sha256": "f08285f951d5042577105f4c427512d51d14a1ecd0e182b32c11c6885059bba3",
+    "geometry_sha256": "e01684d65c088794618b916655f989dae6f099de4ecc7a462987e97b4037639a",
+    "acquisition_sha256": "95949e4c1e391c2ac3100534008001ef6c5e88242b595d9b4f9bc18065a6f0a6"
+  },
+  "state_sha256": "db7662851665e814c8d5c03d9d658cab3912ea79ca242dd5d7f78d75909ca65e",
+  "threads": 1,
+  "assignments": [
+    {
+      "event": "event000001038",
+      "configuration": "B0",
+      "sha256": "a6c3cb08511cca42c9d946dcd80716cde755b0177bb800ecf3992f10171f36fe"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B1",
+      "sha256": "f1573f3396c0c95d76206073aae70a93cbb792e6161de16ef84c03c381da3a7c"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B3",
+      "sha256": "dde572c77f0a4c5cb26e94744dce0daa4c535b31ba1732e1685054c96095a6cb"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B4",
+      "sha256": "af22cc74fa8f784aad67c9e8fde8689f3eaebc37cad3725f0296b3979a219a2f"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B1_region",
+      "sha256": "034fb41fdf81c800858bdcb6757e0a9ec2977dafeeeacbf23648a8b6c63b0833"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B2",
+      "sha256": "c9364510cd595f955724774bd8d45f2e985c2c3747037d5baf3a8c5a158aac44"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B3_region",
+      "sha256": "f294526f540064622da6328587ba129769eb03b98e67f3583e6fd7d3e001f966"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B4_region",
+      "sha256": "f294526f540064622da6328587ba129769eb03b98e67f3583e6fd7d3e001f966"
+    },
+    {
+      "event": "event000001038",
+      "configuration": "B5",
+      "sha256": "7a5645b6b1c2f3b96e3cadef1bdbe521e7cca9204615d4899d840080fe510587"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B0",
+      "sha256": "5e4f5fdfebc882eddd9d121ad1992ab61c2b3c33f66241197e2c1d4f3b04fd42"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B1",
+      "sha256": "26da89c5780b3c470a7b4a90cb5f6b29eaf8d5eb162499ed2dff04da8d7d96cc"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B3",
+      "sha256": "83c310aef368ddbea93adec434ac4304b78ca3b359b9e7cd7a74257d78cf8764"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B4",
+      "sha256": "32fb117fdbb700d48325830ac49f926607602bace3e697bc0e0458f6b195374d"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B1_region",
+      "sha256": "5a719ef90edb848f25b40a718c7c1af905134c6b3bbe567446f297aa9ae5c347"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B2",
+      "sha256": "c64bb2d30c9bd773a5fcd7c894d8c36616a37e51223c859fd9ba6376db1a5fd2"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B3_region",
+      "sha256": "16dc753f99140a796490d62a56770e0d9179c22d968929496d2847d5e46dcf72"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B4_region",
+      "sha256": "3810df83779b97f3e1ea7f45d2ab8c92ff1983821a25324f459809af83e672be"
+    },
+    {
+      "event": "event000001034",
+      "configuration": "B5",
+      "sha256": "94de0bce71fd803bca0e0a2da638d04e74c4e5259a39079149bec48b8ce460d1"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B0",
+      "sha256": "a878017cf7d9ebde44305d918cc72b8352b6e719e528aee824b2ca3ddca7db2a"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B1",
+      "sha256": "9e3e636d87c9e89497ec369b782c58e3958a4fa36e5361970f05fdd39bb71e92"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B3",
+      "sha256": "f605b39bda34513fdd8b886f998e2fe37a10baa9970613e335a54e14383b7a18"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B4",
+      "sha256": "12e64db49e3122c81d684c70605f1cbb862c6a63416ce69945228e4f7c3f2145"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B1_region",
+      "sha256": "7ecb9ee0d246883f212faaa89987bc9cf5aa336408595fc15f5a83fdb85fecfb"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B2",
+      "sha256": "e010143b60893dfe178a7831cdd5f820cdd1c6f89fcc635c6a3d2409d71dd5ac"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B3_region",
+      "sha256": "abd2bd9ce9842ed5e860d9154d1d0de70ce4e7ac43d3f17204b66c1fecc8371b"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B4_region",
+      "sha256": "abd2bd9ce9842ed5e860d9154d1d0de70ce4e7ac43d3f17204b66c1fecc8371b"
+    },
+    {
+      "event": "event000001098",
+      "configuration": "B5",
+      "sha256": "abd2bd9ce9842ed5e860d9154d1d0de70ce4e7ac43d3f17204b66c1fecc8371b"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B0",
+      "sha256": "0d65331821489d61a035302fc4ad911417aa4e78dfc3f5de62cdbe89f2ca53f6"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B1",
+      "sha256": "4df796b14608a212ad91234786d2f6cfe9396c7e712f77e2d0b9f740f8cd2832"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B3",
+      "sha256": "eae670f15ff027aff996e9ae5a0b2f84c849d1158cc8e08091367001d579a949"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B4",
+      "sha256": "f8287458ccfed7893be54bfa5f62d1491021d7661ce4a71e20f45ee26e65503c"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B1_region",
+      "sha256": "7ff73b458c411d8565552f7d405946a20de834ac5c427e880dfbf2c33739e283"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B2",
+      "sha256": "0010e7928175ec51be7e0a2959140aab0631040ad583466b4e9c899cef4bd79a"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B3_region",
+      "sha256": "2166625904f70b59ddfcb4c0127a1fed83cb17d30824086981b0a40957a0624c"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B4_region",
+      "sha256": "6d05dbc19d053f62ce3da86ae0740eee5695469d4dbba8d0edf9423f249306c1"
+    },
+    {
+      "event": "event000001094",
+      "configuration": "B5",
+      "sha256": "bcf9f1abde4014a9ba49977622549f7d0da88ba2bde7d3e0e43b561f43e0573e"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B0",
+      "sha256": "ef98b8e821f9c425c58ffcaed0d36622a75a74414538745b9cab0fffad0f6eb0"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B1",
+      "sha256": "4dc0f6e9ee959665cb865f181c855e2ffd49d2a8f3588e2a5496e89c8f648f85"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B3",
+      "sha256": "9cd8d7e0a3a513525612ba0639a0759199bff8a0bc332c4e4dc2774f707c8977"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B4",
+      "sha256": "6a777a32590abbcbe645e33248885a79c8726453b4d74fc437fa08e19fd342b1"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B1_region",
+      "sha256": "ab0ea1a7748d8ed2e98083c70b5ba7096dbef502f21f60ae290aac1646761533"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B2",
+      "sha256": "fe4e47b815d3c2f1e9eaa8f7e83ea3231564a7723d964526fbb46e83fa5dbe01"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B3_region",
+      "sha256": "5ab913873b930ee91757219381a310b9db624c05622225798aaa0e4ca8badb1d"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B4_region",
+      "sha256": "5ab913873b930ee91757219381a310b9db624c05622225798aaa0e4ca8badb1d"
+    },
+    {
+      "event": "event000001086",
+      "configuration": "B5",
+      "sha256": "5ab913873b930ee91757219381a310b9db624c05622225798aaa0e4ca8badb1d"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B0",
+      "sha256": "018b5e9e72c81738c9dda0d53c751ec2278d26ce5920222f74945583ea206157"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B1",
+      "sha256": "489a950f36e1da96e8bc4291756a75ab98aecc42279991a50a2817d46a8c35d8"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B3",
+      "sha256": "f844a134f3e980fce6d227088f08784f3b6a3dfaf9f6f33feeeaf76b2586d524"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B4",
+      "sha256": "1ec797987ea9922e368db8f0014699fbb97d1da117a0f3028ac4cf04e9582729"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B1_region",
+      "sha256": "5a214cfb23fbf0bd08d5023306249cbcde4204f42185b9454c0753be0c1e5433"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B2",
+      "sha256": "815c9d5f651a8ce8049426f50f516f6fe2ac07238bfc4cbe7aeb9723f25e2565"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B3_region",
+      "sha256": "1260b2c491dd493716740e4e572dafaa9d64206b9ad41c1b1dce1a2f96dabb3b"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B4_region",
+      "sha256": "1260b2c491dd493716740e4e572dafaa9d64206b9ad41c1b1dce1a2f96dabb3b"
+    },
+    {
+      "event": "event000001002",
+      "configuration": "B5",
+      "sha256": "1260b2c491dd493716740e4e572dafaa9d64206b9ad41c1b1dce1a2f96dabb3b"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B0",
+      "sha256": "51f0570176cd1b1976757ed22dd152d48633e0c678d892cb624b26cb85475d78"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B1",
+      "sha256": "8773191f5a9ce5333950d19b268430399821a607e770630273d63db91b6e07d1"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B3",
+      "sha256": "b53cd48d87579aa76bf302c499bbe9e79e288af9d29c3b517ce536e5f63bd1e5"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B4",
+      "sha256": "18425886e2d1daaea2d2f5a12977b0f5bbb331d8d1ee0f0f4f840036833a7d10"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B1_region",
+      "sha256": "a2efb6a7dd65bd21a457fe058905552bd7cd472186247eb9902345fb1f725dee"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B2",
+      "sha256": "7a74fe6f61badae7778cc4f274aa57657a60fc6b6136d528f4f5a1981e7ced9c"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B3_region",
+      "sha256": "c2632b236ff04aebbc5125befd24708b71437010d569e80a7b356029a0531954"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B4_region",
+      "sha256": "c2632b236ff04aebbc5125befd24708b71437010d569e80a7b356029a0531954"
+    },
+    {
+      "event": "event000001077",
+      "configuration": "B5",
+      "sha256": "cf7aae1e353115115d2c640b184961bffc74daffbb83867086de5d9a1499ff11"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B0",
+      "sha256": "f9b5d5ab44d6708ddee4eee4b3722374ea372e4e57c555bfb7eeb01d51c57b8a"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B1",
+      "sha256": "8fb8398c0fa653f849fa8ae21b845b83ab4632fb574407d3f78b71c3ad6539b0"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B3",
+      "sha256": "41067f7479a83703d9925948aeb798b1df11309f5174b4567c46a828c92fc139"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B4",
+      "sha256": "7b24ebdfb72197a55131a9257d342cf654e1193a55473f928f40f746e0f8a3e1"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B1_region",
+      "sha256": "57a8ccd3aed41dec0883e1bc38baf3b153e75a9481c53f0ba728822850b85c95"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B2",
+      "sha256": "c14a7c8f52799563c0e5a9a380d3f912c33d9fab697d8a696a9eecbd5c6f8fde"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B3_region",
+      "sha256": "a9fe89dc01e585853d2d1a65e56e924f052492bd81296019f16d77258a28d6f7"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B4_region",
+      "sha256": "a9fe89dc01e585853d2d1a65e56e924f052492bd81296019f16d77258a28d6f7"
+    },
+    {
+      "event": "event000001053",
+      "configuration": "B5",
+      "sha256": "3283501da1f9f698e8382a4ecdaa7c9645593fa100b184663e30fa713d11b556"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B0",
+      "sha256": "0e0033fbe95562733b35b68ef8dfb55d29a226ee24ed85b4452b3d9a333f9017"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B1",
+      "sha256": "f6bfc6229b02b23850d17cd5cacdd6dd4520436a0ad0a6c69c7817d5e4fd0848"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B3",
+      "sha256": "7d562e9168d4b143b68a779bd4ff2058ce26a2cc10467b88b9f3f98af3a97b6f"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B4",
+      "sha256": "086d070459830dfa633ea292af67d1aa05736ffad324ddca4849fae818442553"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B1_region",
+      "sha256": "f8cc53de441ef3fc4a675be7f6b2a1aa0f80a7bf2abf0f18d767332f57218c57"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B2",
+      "sha256": "020c19591fbdfa466da667079adc25b75090ea2799797d845734d9f1835ae824"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B3_region",
+      "sha256": "1a4339f7d4c3c879b6097acd11f498bcb73cab17949a2096feb29fa10f3dfc13"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B4_region",
+      "sha256": "1a4339f7d4c3c879b6097acd11f498bcb73cab17949a2096feb29fa10f3dfc13"
+    },
+    {
+      "event": "event000001044",
+      "configuration": "B5",
+      "sha256": "1a4339f7d4c3c879b6097acd11f498bcb73cab17949a2096feb29fa10f3dfc13"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B0",
+      "sha256": "81ffe7391eb94715939e5718b2592e3ec94b2c7a337843c5e3a3086be60ed425"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B1",
+      "sha256": "c0746967a1868ff62c2543b0b7dc27f86f54b9fba55ffdc10cf7c70366d9598e"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B3",
+      "sha256": "8bc80d30f3f3e3dc1966b1531de16448f32d1096395c2abc2e095f93b9b45aba"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B4",
+      "sha256": "22f1d7bdffc18dc3d4b265d5ba443a74d7005b4a0490b6ac77234ba75cd14e46"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B1_region",
+      "sha256": "486cf1ba237dc8b151c90e3a4611408ff14e63ef8628d33ec549c8909c6f715c"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B2",
+      "sha256": "4bacad4325cac817d7d66c3d0539c007933fc2e06f02d6b10009ecf4e575b843"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B3_region",
+      "sha256": "fd173b976e22c1d39f142e50124b2e47a3e1d9ecd6d81d399a8ddee2e799d3d2"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B4_region",
+      "sha256": "fd173b976e22c1d39f142e50124b2e47a3e1d9ecd6d81d399a8ddee2e799d3d2"
+    },
+    {
+      "event": "event000001000",
+      "configuration": "B5",
+      "sha256": "fd173b976e22c1d39f142e50124b2e47a3e1d9ecd6d81d399a8ddee2e799d3d2"
+    }
+  ],
+  "figures": {
+    "barrel_score.png": "fdb0bde6ee9b84a39cb30a9155d4fac1745b6a371d5df1146f273e4da54860d0",
+    "barrel_score.svg": "9de2ff0f43db94afec672f22f9a9e8cdf4686d8a27f642807e533280f4f1a511",
+    "competing.png": "f1ae8d5306d0adcde445dddb28c3fb93ca193fbe38eaa88f3178d8565dac8460",
+    "competing.svg": "3eef206746847dae597a0559353e1aaba86ce9a115ec54d4e54591d7c972d392",
+    "conflicts.png": "34f02d88f69e87d138f8e3a43de8b9e7be877123044d2774e3925b8475b8da5d",
+    "conflicts.svg": "f9f392131f2a053a5ff0bc6e766123fa2e754460bcfa7d4b8397684537faa6ea",
+    "efficiency_pt.png": "c2e49c9626779ab6cb6eb242cb56218572766181e68206052a158715d927f3f7",
+    "efficiency_pt.svg": "648a21d87f170d09a4a94c5b8b004fc1b1ecd0a19abcc1b384d11a7e7d7fccc9",
+    "fake_efficiency.png": "75205d736e0d6279812db0ae436f1193b8202769f8cb3d3aa6c7ef0a50ad7745",
+    "fake_efficiency.svg": "612312cc612263e590acd4123974a0423cf9430802e4b21c0bb1a370139437ae",
+    "global_region.png": "ae6222da0ad3325337a45eea8d7b69bc1241a80ad1f205bc37650edce1b139ea",
+    "global_region.svg": "251e276bbb1f169c59dcc2fae2c867b718035f56c91c541d090db1fb5774aaee",
+    "incorrect_greedy.png": "26328dd2980c1bbe52b472de8c8b5992612809658265a91c94f2541743a12400",
+    "incorrect_greedy.svg": "73c7a9200622420542081a05d3a13ad004f2334f05e3f8807c04ca9535220454",
+    "objective_vs_score.png": "24286e9b735469c09909717f8a735bb2fcff21884d4489b04818fde639e0a278",
+    "objective_vs_score.svg": "8f9e357575fa4cff28b1038254d2ec625c0f53e4303d1cc92522f9d1394a08b7",
+    "reconstructed_rz.png": "efd2fb1ad99c4709f7019fd36bad24ed7f46e8782659117d916359b8ddb41050",
+    "reconstructed_rz.svg": "7ce04ae7dc6e01bfd5ffdf7c1f18afc002ae76a7ec998e0fb30ed79c7dc8d70b",
+    "reconstructed_xy.png": "4c2053bbad6606b7efd0a742c7bccdcfa32ffef5f06eb1ef62ff9fbf58ca2169",
+    "reconstructed_xy.svg": "a72e49c003858879be9b862554dcda859955d2f1e350638f62e5d932ee60e021",
+    "resources.png": "1d16fd25b39bbaeabf6a6b02a0de1d03423ed4a34eaaadbdbb9d2331b952e80e",
+    "resources.svg": "aab275db948f12c3e10f99dc25a06f59d98683ba12f4e6281011051bf65f4c06"
+  }
+}

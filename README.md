@@ -12,6 +12,8 @@ Phase 1 reached 95.58–96.13% eligible input-edge recall on four internal devel
 
 Phase 2 produces explicit, truth-free hit-to-track assignments. Its frozen geometry model and DAG-DP operating point reached 20.47% macro barrel efficiency and a barrel-weighted score of 0.21229 on ten fresh development events. [Track experiment](docs/PHASE2_EXPERIMENT_REPORT.md) · [Reproduction](docs/PHASE2_TRACK_REPRESENTATION.md) · [Research decision](docs/PHASE2_RESEARCH_DECISION.md)
 
+Phase 3 evaluated physics-scored candidates, local conflict repair and bounded exact solvers. On the next ten development events, physics greedy reached 36.93% macro efficiency and 0.37835 barrel score. Exact and local optimization exposed gaps between mathematical utility and physical quality. [Phase 3 experiment](docs/PHASE3_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE3_RESEARCH_DECISION.md)
+
 ```text
 trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-
 ```

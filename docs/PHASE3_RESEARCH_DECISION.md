@@ -1,0 +1,7 @@
+# Phase 3 research decision
+
+**Engineering — COMPLETE.** TrackGraph evaluated all ten frozen fresh events and four full-event configurations, plus exact flow on ten identical induced regions and exact packing on ten identical capped pools. The primary B4 comparison cleared all practical gates. The improvements are paired development evidence, not a population claim or a full-detector comparison.
+
+**Retain B3 as the simpler follow-up candidate while preserving the frozen B4 comparison.** Physics-scored paths improved weighted barrel score and matched-track quality. B4 increased mathematical utility and slightly increased efficiency over B3, while lowering weighted score and increasing fake tracks and fragmentation. Both exact comparisons independently show that an objective optimum does not define physical accuracy. The same-pool exposed-only ablation supports the value of physical compatibility independently of the changed path pool. The three-continuation pruning remains a substantial truth-path bottleneck.
+
+If approved, Phase 4 should first improve the ranking of continuations before pruning. Compare a bounded adaptive fanout or early geometric fit gate against the current top-three rule, holding the solver and common budget fixed. Decide using pure-path coverage, barrel score, fake rate, low-pT strata and CPU cost. Improve the candidate utility or fit uncertainty before spending more on optimal packing. Scientific novelty remains open. Phase 4 has not begun.
