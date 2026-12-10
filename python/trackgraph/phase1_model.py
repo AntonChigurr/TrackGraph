@@ -25,16 +25,22 @@ def feature_rows(graph: "ObservableGraph", nodes, edges, indices):
         (graph.in_degree,s), (graph.out_degree,s), (graph.in_degree,t), (graph.out_degree,t)))
     columns += [np.log1p(x) for x in (source_in, source_out, target_in, target_out,
                                      graph.density[s], graph.density[t])]
-    tr = graph.triplets[indices]
-    columns += [tr[:, 0], tr[:, 1], tr[:, 2]*1e3, np.log1p(tr[:, 3]), tr[:, 4] == 0]
-    counts = graph.motifs[indices]
-    degree_product = np.maximum(1, (source_in+source_out-1).astype(np.int64) *
-                                (target_in+target_out-1))
-    cycles = counts[:, 0] + counts[:, 1]
-    columns += [np.log1p(counts[:, k]) for k in range(2)]
-    columns += [np.log1p(graph.vertex_cycles[s]), np.log1p(graph.vertex_cycles[t]),
-                cycles/degree_product, cycles/np.maximum(1,graph.vertex_cycles[s]),
-                cycles/np.maximum(1,graph.vertex_cycles[t])]
+    if graph.triplets is not None:
+        tr = graph.triplets[indices]
+        columns += [tr[:, 0], tr[:, 1], tr[:, 2]*1e3, np.log1p(tr[:, 3]), tr[:, 4] == 0]
+    else:
+        columns += [np.zeros(len(s), dtype=np.float32)] * 5
+    if graph.motifs is not None:
+        counts = graph.motifs[indices]
+        degree_product = np.maximum(1, (source_in+source_out-1).astype(np.int64) *
+                                    (target_in+target_out-1))
+        cycles = counts[:, 0] + counts[:, 1]
+        columns += [np.log1p(counts[:, k]) for k in range(2)]
+        columns += [np.log1p(graph.vertex_cycles[s]), np.log1p(graph.vertex_cycles[t]),
+                    cycles/degree_product, cycles/np.maximum(1,graph.vertex_cycles[s]),
+                    cycles/np.maximum(1,graph.vertex_cycles[t])]
+    else:
+        columns += [np.zeros(len(s), dtype=np.float32)] * 7
     a, b, d = columns[:3]
     columns += [a*a, b*b, d*d, a*b, a*d, b*d, a*columns[6]]
     result = np.column_stack(columns).astype(np.float32)
@@ -44,11 +50,11 @@ def feature_rows(graph: "ObservableGraph", nodes, edges, indices):
 
 
 class ObservableGraph:
-    def __init__(self, path, nodes, edges):
+    def __init__(self, path, nodes, edges, *, topology=True, triplets=True):
         n = len(edges)
-        self.triplets = np.memmap(path/"triplets.bin", dtype="<f4", mode="r", shape=(n,5))
-        self.motifs = np.memmap(path/"motifs.bin", dtype="<u8", mode="r", shape=(n,3))
-        self.vertex_cycles = np.memmap(path/"cycles.bin", dtype="<u8", mode="r", shape=(len(nodes),))
+        self.triplets = np.memmap(path/"triplets.bin", dtype="<f4", mode="r", shape=(n,5)) if n and triplets else None
+        self.motifs = np.memmap(path/"motifs.bin", dtype="<u8", mode="r", shape=(n,3)) if n and topology else None
+        self.vertex_cycles = np.memmap(path/"cycles.bin", dtype="<u8", mode="r", shape=(len(nodes),)) if topology else None
         self.in_degree = np.bincount(edges[:, 1], minlength=len(nodes))
         self.out_degree = np.bincount(edges[:, 0], minlength=len(nodes))
         rank = nodes["rank"]

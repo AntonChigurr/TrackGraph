@@ -12,3 +12,6 @@
 - Phase 1 preserves the original split and adjacent-layer denominator. Five prespecified development events fit the classifiers, the sixth fixes score thresholds, and four provide paired internal outcomes.
 - Preserve the first development-only motif-budget failure in an archive. Use only development observations to finalize the wider visit budget and focused layer-dependent proposals before internal evaluation.
 - Count motifs in sparse local graphs. Compare equal edge budgets and include the same-width nonlinear geometry control C+. Do not interpret Euler characteristic or truth-assisted path survival as tracking efficiency.
+- Phase 2 freezes the next ten development events and selects the primary operating point on previously exposed event000001080. Run inference before loading truth for each event.
+- Evaluate weak components, greedy joining and residual optimal-path extraction on shared exact rank budgets. Use strict barrel double majority and a pure-path oracle separately from track reconstruction.
+- Measure standalone inference separately from the shared 27-setting sweep. Publish assignment hashes and aggregate metrics while keeping individual assignments and figures local.

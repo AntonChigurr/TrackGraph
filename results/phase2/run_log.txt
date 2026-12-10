@@ -1,0 +1,1031 @@
+Phase 2 tune config=cd6e5622cd0501aae63678d828ae219a0c43b9e340009970848be83324060b1e protocol=8b4dd21768652514130dbed05f73e5cbc1f2a291b532511aa4834e4a7305b681
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001080-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3470777,"nodes":29496,"isolated":0,"maximum_degree":563,"graph_bytes":34036992,"peak_working_set_bytes":265687040,"pairs":5164067,"motif_visits":0,"csv_ms":121.311,"graph_ms":218.805,"index_ms":1.3073,"enumeration_ms":44.9164,"triplet_ms":1827.23,"motif_ms":0,"feature_export_ms":315.818,"export_ms":48.5313,"total_ms":2548.34}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.01-components.csv 0.06
+{"input_ms":84.51,"assembly_ms":3.6416,"serialize_ms":23.5742,"peak_working_set_bytes":12615680,"tracks":845,"assigned":14970,"largest":5593,"repeated_layers":509,"oversized":241,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.01-greedy.csv 0.06
+{"input_ms":72.7682,"assembly_ms":4.8057,"serialize_ms":17.5185,"peak_working_set_bytes":8052736,"tracks":5192,"assigned":12249,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.01-dp.csv 0.06
+{"input_ms":70.8409,"assembly_ms":15.664,"serialize_ms":16.3574,"peak_working_set_bytes":15597568,"tracks":5009,"assigned":12110,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":43433}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.025-components.csv 0.06
+{"input_ms":79.2014,"assembly_ms":4.3627,"serialize_ms":34.635,"peak_working_set_bytes":12922880,"tracks":367,"assigned":26257,"largest":24040,"repeated_layers":287,"oversized":162,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.025-greedy.csv 0.06
+{"input_ms":71.4324,"assembly_ms":12.2996,"serialize_ms":29.3744,"peak_working_set_bytes":9461760,"tracks":7753,"assigned":21919,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.025-dp.csv 0.06
+{"input_ms":72.2995,"assembly_ms":35.4628,"serialize_ms":32.1603,"peak_working_set_bytes":17879040,"tracks":7195,"assigned":21522,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":71040}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.1-components.csv 0.06
+{"input_ms":83.9203,"assembly_ms":4.7022,"serialize_ms":36.5754,"peak_working_set_bytes":17133568,"tracks":2,"assigned":28789,"largest":28786,"repeated_layers":2,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.1-greedy.csv 0.06
+{"input_ms":76.0806,"assembly_ms":44.7977,"serialize_ms":33.9672,"peak_working_set_bytes":14540800,"tracks":8063,"assigned":26030,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\A-0.1-dp.csv 0.06
+{"input_ms":75.3563,"assembly_ms":131.486,"serialize_ms":31.7245,"peak_working_set_bytes":25116672,"tracks":7659,"assigned":25728,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":227626}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.01-components.csv 0.06
+{"input_ms":79.813,"assembly_ms":3.1108,"serialize_ms":18.8877,"peak_working_set_bytes":12083200,"tracks":968,"assigned":15141,"largest":5172,"repeated_layers":586,"oversized":286,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.01-greedy.csv 0.06
+{"input_ms":69.9486,"assembly_ms":4.6038,"serialize_ms":15.7307,"peak_working_set_bytes":7995392,"tracks":5242,"assigned":12264,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.01-dp.csv 0.06
+{"input_ms":70.2627,"assembly_ms":14.2212,"serialize_ms":18.2787,"peak_working_set_bytes":15527936,"tracks":5044,"assigned":12110,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":43620}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.025-components.csv 0.06
+{"input_ms":77.3852,"assembly_ms":3.1855,"serialize_ms":33.7529,"peak_working_set_bytes":12902400,"tracks":321,"assigned":25928,"largest":24319,"repeated_layers":216,"oversized":109,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.025-greedy.csv 0.06
+{"input_ms":69.8966,"assembly_ms":11.5456,"serialize_ms":28.7128,"peak_working_set_bytes":9330688,"tracks":7652,"assigned":21510,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.025-dp.csv 0.06
+{"input_ms":70.4249,"assembly_ms":33.4262,"serialize_ms":26.4712,"peak_working_set_bytes":17940480,"tracks":7085,"assigned":21083,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":71700}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.1-components.csv 0.06
+{"input_ms":79.6043,"assembly_ms":5.3668,"serialize_ms":36.613,"peak_working_set_bytes":17145856,"tracks":1,"assigned":28773,"largest":28773,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.1-greedy.csv 0.06
+{"input_ms":74.6139,"assembly_ms":39.4224,"serialize_ms":33.7912,"peak_working_set_bytes":14553088,"tracks":8058,"assigned":26037,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\B-0.1-dp.csv 0.06
+{"input_ms":73.6,"assembly_ms":158.684,"serialize_ms":34.7321,"peak_working_set_bytes":25112576,"tracks":7684,"assigned":25744,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":231780}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.01-components.csv 0.06
+{"input_ms":77.8443,"assembly_ms":2.8568,"serialize_ms":22.5595,"peak_working_set_bytes":12066816,"tracks":683,"assigned":16369,"largest":5766,"repeated_layers":433,"oversized":257,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.01-greedy.csv 0.06
+{"input_ms":70.6933,"assembly_ms":4.8753,"serialize_ms":16.0222,"peak_working_set_bytes":8040448,"tracks":5062,"assigned":12650,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.01-dp.csv 0.06
+{"input_ms":70.7996,"assembly_ms":14.5505,"serialize_ms":15.5431,"peak_working_set_bytes":15650816,"tracks":4812,"assigned":12433,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":43556}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.025-components.csv 0.06
+{"input_ms":81.4682,"assembly_ms":3.0959,"serialize_ms":32.6571,"peak_working_set_bytes":12943360,"tracks":186,"assigned":25279,"largest":24122,"repeated_layers":133,"oversized":67,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.025-greedy.csv 0.06
+{"input_ms":72.258,"assembly_ms":11.6907,"serialize_ms":26.9771,"peak_working_set_bytes":9273344,"tracks":6685,"assigned":19595,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.025-dp.csv 0.06
+{"input_ms":71.2661,"assembly_ms":36.9408,"serialize_ms":24.6867,"peak_working_set_bytes":17928192,"tracks":6300,"assigned":19240,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":76236}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin components C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.1-components.csv 0.06
+{"input_ms":80.0983,"assembly_ms":4.5765,"serialize_ms":36.9155,"peak_working_set_bytes":17141760,"tracks":1,"assigned":28840,"largest":28840,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin greedy C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.1-greedy.csv 0.06
+{"input_ms":74.3135,"assembly_ms":41.8435,"serialize_ms":34.5552,"peak_working_set_bytes":14573568,"tracks":7932,"assigned":25861,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpr1qdyssh\retained.bin dp C:\Research\TrackGraph\build\phase2\tune-6z891ttk\event000001080\C_plus-0.1-dp.csv 0.06
+{"input_ms":72.9314,"assembly_ms":153.523,"serialize_ms":33.5873,"peak_working_set_bytes":25411584,"tracks":7618,"assigned":25630,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":255937}
+exit=0
+tune event000001080 completed 27 explicit assignment files
+Primary operating point frozen before internal staging: ['A', 0.1, 'dp']; sha256=a7fc0aa89638d1b1588f085c2ed19d7356841bb5f3482af004f49e2223bf71be
+Phase 2 evaluate config=cd6e5622cd0501aae63678d828ae219a0c43b9e340009970848be83324060b1e protocol=8b4dd21768652514130dbed05f73e5cbc1f2a291b532511aa4834e4a7305b681
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":1228224,"nodes":17606,"isolated":0,"maximum_degree":367,"graph_bytes":17085572,"peak_working_set_bytes":101806080,"pairs":1849202,"motif_visits":0,"csv_ms":81.5637,"graph_ms":76.1314,"index_ms":0.7221,"enumeration_ms":16.9476,"triplet_ms":658.69,"motif_ms":0,"feature_export_ms":77.7908,"export_ms":27.3207,"total_ms":926.424}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.01-components.csv 0.06
+{"input_ms":53.7322,"assembly_ms":2.0669,"serialize_ms":9.8839,"peak_working_set_bytes":9162752,"tracks":682,"assigned":7574,"largest":860,"repeated_layers":458,"oversized":246,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.01-greedy.csv 0.06
+{"input_ms":45.8284,"assembly_ms":2.3528,"serialize_ms":8.6892,"peak_working_set_bytes":6516736,"tracks":2632,"assigned":6041,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.01-dp.csv 0.06
+{"input_ms":45.2909,"assembly_ms":5.197,"serialize_ms":8.5828,"peak_working_set_bytes":11096064,"tracks":2551,"assigned":5972,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":21900}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.025-components.csv 0.06
+{"input_ms":52.539,"assembly_ms":3.0352,"serialize_ms":18.0214,"peak_working_set_bytes":9379840,"tracks":600,"assigned":13903,"largest":4997,"repeated_layers":404,"oversized":238,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.025-greedy.csv 0.06
+{"input_ms":46.4755,"assembly_ms":5.2891,"serialize_ms":15.5627,"peak_working_set_bytes":7057408,"tracks":4300,"assigned":11400,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.025-dp.csv 0.06
+{"input_ms":44.7715,"assembly_ms":12.2822,"serialize_ms":14.3573,"peak_working_set_bytes":12320768,"tracks":4002,"assigned":11142,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":30220}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.1-components.csv 0.06
+{"input_ms":53.0153,"assembly_ms":2.8695,"serialize_ms":21.8671,"peak_working_set_bytes":10838016,"tracks":8,"assigned":17117,"largest":17078,"repeated_layers":6,"oversized":4,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.1-greedy.csv 0.06
+{"input_ms":46.5679,"assembly_ms":14.6559,"serialize_ms":20.7773,"peak_working_set_bytes":8957952,"tracks":4757,"assigned":15131,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\A-0.1-dp.csv 0.06
+{"input_ms":45.871,"assembly_ms":44.7359,"serialize_ms":20.8903,"peak_working_set_bytes":14880768,"tracks":4517,"assigned":14955,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":84424}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.01-components.csv 0.06
+{"input_ms":56.0541,"assembly_ms":2.3555,"serialize_ms":10.4586,"peak_working_set_bytes":9150464,"tracks":752,"assigned":7699,"largest":2029,"repeated_layers":454,"oversized":236,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.01-greedy.csv 0.06
+{"input_ms":44.7827,"assembly_ms":2.1967,"serialize_ms":9.6212,"peak_working_set_bytes":6504448,"tracks":2672,"assigned":6145,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.01-dp.csv 0.06
+{"input_ms":44.1835,"assembly_ms":5.1959,"serialize_ms":7.8034,"peak_working_set_bytes":11137024,"tracks":2583,"assigned":6081,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":21878}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.025-components.csv 0.06
+{"input_ms":55.1458,"assembly_ms":1.9592,"serialize_ms":19.051,"peak_working_set_bytes":9424896,"tracks":457,"assigned":14173,"largest":10185,"repeated_layers":305,"oversized":176,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.025-greedy.csv 0.06
+{"input_ms":45.2712,"assembly_ms":4.9763,"serialize_ms":15.9623,"peak_working_set_bytes":7090176,"tracks":4305,"assigned":11518,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.025-dp.csv 0.06
+{"input_ms":45.0143,"assembly_ms":16.4313,"serialize_ms":14.5446,"peak_working_set_bytes":12201984,"tracks":3968,"assigned":11240,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":30293}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.1-components.csv 0.06
+{"input_ms":55.1784,"assembly_ms":3.3555,"serialize_ms":21.9424,"peak_working_set_bytes":10846208,"tracks":5,"assigned":17113,"largest":17088,"repeated_layers":3,"oversized":2,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.1-greedy.csv 0.06
+{"input_ms":45.9141,"assembly_ms":13.3,"serialize_ms":20.6527,"peak_working_set_bytes":8941568,"tracks":4760,"assigned":15109,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\B-0.1-dp.csv 0.06
+{"input_ms":45.3779,"assembly_ms":42.0813,"serialize_ms":19.3907,"peak_working_set_bytes":14868480,"tracks":4508,"assigned":14913,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":85247}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.01-components.csv 0.06
+{"input_ms":50.5841,"assembly_ms":2.0481,"serialize_ms":11.0925,"peak_working_set_bytes":9142272,"tracks":765,"assigned":8120,"largest":779,"repeated_layers":506,"oversized":311,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.01-greedy.csv 0.06
+{"input_ms":44.2896,"assembly_ms":2.9919,"serialize_ms":8.1575,"peak_working_set_bytes":6529024,"tracks":2572,"assigned":6263,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.01-dp.csv 0.06
+{"input_ms":44.9674,"assembly_ms":6.0386,"serialize_ms":7.9563,"peak_working_set_bytes":11137024,"tracks":2469,"assigned":6175,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":21851}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.025-components.csv 0.06
+{"input_ms":50.811,"assembly_ms":2.2048,"serialize_ms":16.7945,"peak_working_set_bytes":9379840,"tracks":269,"assigned":13620,"largest":6078,"repeated_layers":174,"oversized":97,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.025-greedy.csv 0.06
+{"input_ms":45.9185,"assembly_ms":4.102,"serialize_ms":15.7584,"peak_working_set_bytes":7032832,"tracks":3700,"assigned":10379,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.025-dp.csv 0.06
+{"input_ms":44.8008,"assembly_ms":13.623,"serialize_ms":14.0866,"peak_working_set_bytes":12120064,"tracks":3522,"assigned":10212,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":32076}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.1-components.csv 0.06
+{"input_ms":51.6284,"assembly_ms":2.2946,"serialize_ms":22.1781,"peak_working_set_bytes":10821632,"tracks":2,"assigned":17167,"largest":17164,"repeated_layers":2,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.1-greedy.csv 0.06
+{"input_ms":46.906,"assembly_ms":13.6848,"serialize_ms":21.2328,"peak_working_set_bytes":8908800,"tracks":4676,"assigned":14991,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp1k_di02j\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp1k_di02j\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001062\C_plus-0.1-dp.csv 0.06
+{"input_ms":46.643,"assembly_ms":48.1453,"serialize_ms":19.739,"peak_working_set_bytes":14864384,"tracks":4479,"assigned":14858,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":93463}
+exit=0
+internal event000001062 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001089-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2532607,"nodes":25129,"isolated":0,"maximum_degree":501,"graph_bytes":33978460,"peak_working_set_bytes":197521408,"pairs":3743970,"motif_visits":0,"csv_ms":110.484,"graph_ms":156.12,"index_ms":1.0777,"enumeration_ms":32.7817,"triplet_ms":1330.81,"motif_ms":0,"feature_export_ms":258.909,"export_ms":30.7284,"total_ms":1899.62}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.01-components.csv 0.06
+{"input_ms":68.2715,"assembly_ms":2.8596,"serialize_ms":17.1284,"peak_working_set_bytes":11087872,"tracks":855,"assigned":12124,"largest":3964,"repeated_layers":526,"oversized":272,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.01-greedy.csv 0.06
+{"input_ms":62.2384,"assembly_ms":3.5026,"serialize_ms":12.4281,"peak_working_set_bytes":7536640,"tracks":4176,"assigned":9872,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.01-dp.csv 0.06
+{"input_ms":61.6509,"assembly_ms":10.9038,"serialize_ms":13.7025,"peak_working_set_bytes":13963264,"tracks":4037,"assigned":9758,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":34956}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.025-components.csv 0.06
+{"input_ms":67.8844,"assembly_ms":2.7388,"serialize_ms":27.986,"peak_working_set_bytes":11685888,"tracks":414,"assigned":21839,"largest":19435,"repeated_layers":305,"oversized":166,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.025-greedy.csv 0.06
+{"input_ms":62.1712,"assembly_ms":7.9825,"serialize_ms":24.2147,"peak_working_set_bytes":8605696,"tracks":6450,"assigned":18107,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.025-dp.csv 0.06
+{"input_ms":63.7345,"assembly_ms":23.8419,"serialize_ms":22.4603,"peak_working_set_bytes":15974400,"tracks":5975,"assigned":17726,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":54355}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.1-components.csv 0.06
+{"input_ms":70.7566,"assembly_ms":3.9615,"serialize_ms":32.1069,"peak_working_set_bytes":14725120,"tracks":1,"assigned":24495,"largest":24495,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.1-greedy.csv 0.06
+{"input_ms":66.1656,"assembly_ms":27.991,"serialize_ms":30.2691,"peak_working_set_bytes":12341248,"tracks":6831,"assigned":22062,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\A-0.1-dp.csv 0.06
+{"input_ms":66.1465,"assembly_ms":101.424,"serialize_ms":27.5205,"peak_working_set_bytes":21450752,"tracks":6479,"assigned":21762,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":168287}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.01-components.csv 0.06
+{"input_ms":73.8376,"assembly_ms":2.965,"serialize_ms":17.722,"peak_working_set_bytes":11096064,"tracks":946,"assigned":12347,"largest":3676,"repeated_layers":568,"oversized":292,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.01-greedy.csv 0.06
+{"input_ms":68.5055,"assembly_ms":3.5462,"serialize_ms":14.1977,"peak_working_set_bytes":7524352,"tracks":4215,"assigned":9937,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.01-dp.csv 0.06
+{"input_ms":62.2597,"assembly_ms":10.1268,"serialize_ms":11.9648,"peak_working_set_bytes":13979648,"tracks":4044,"assigned":9786,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":34916}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.025-components.csv 0.06
+{"input_ms":67.5559,"assembly_ms":2.9461,"serialize_ms":28.0921,"peak_working_set_bytes":11702272,"tracks":321,"assigned":21735,"largest":20189,"repeated_layers":226,"oversized":108,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.025-greedy.csv 0.06
+{"input_ms":63.1368,"assembly_ms":8.0421,"serialize_ms":23.0453,"peak_working_set_bytes":8605696,"tracks":6358,"assigned":17880,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.025-dp.csv 0.06
+{"input_ms":63.7494,"assembly_ms":27.516,"serialize_ms":21.8101,"peak_working_set_bytes":15933440,"tracks":5944,"assigned":17565,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":54803}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.1-components.csv 0.06
+{"input_ms":69.5746,"assembly_ms":3.6284,"serialize_ms":30.7903,"peak_working_set_bytes":14659584,"tracks":1,"assigned":24483,"largest":24483,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.1-greedy.csv 0.06
+{"input_ms":65.045,"assembly_ms":28.3205,"serialize_ms":28.9241,"peak_working_set_bytes":12357632,"tracks":6830,"assigned":22020,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\B-0.1-dp.csv 0.06
+{"input_ms":63.8121,"assembly_ms":102.903,"serialize_ms":28.8155,"peak_working_set_bytes":21237760,"tracks":6477,"assigned":21726,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":170414}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.01-components.csv 0.06
+{"input_ms":67.138,"assembly_ms":2.5236,"serialize_ms":17.0168,"peak_working_set_bytes":11038720,"tracks":762,"assigned":13210,"largest":3307,"repeated_layers":514,"oversized":311,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.01-greedy.csv 0.06
+{"input_ms":63.0756,"assembly_ms":3.6025,"serialize_ms":14.3856,"peak_working_set_bytes":7544832,"tracks":4135,"assigned":10306,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.01-dp.csv 0.06
+{"input_ms":61.4055,"assembly_ms":14.1876,"serialize_ms":14.3856,"peak_working_set_bytes":14028800,"tracks":3970,"assigned":10135,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":34871}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.025-components.csv 0.06
+{"input_ms":68.1332,"assembly_ms":2.7677,"serialize_ms":25.981,"peak_working_set_bytes":11698176,"tracks":179,"assigned":21128,"largest":20109,"repeated_layers":114,"oversized":69,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.025-greedy.csv 0.06
+{"input_ms":61.7422,"assembly_ms":8.0179,"serialize_ms":21.5145,"peak_working_set_bytes":8577024,"tracks":5595,"assigned":16332,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.025-dp.csv 0.06
+{"input_ms":62.618,"assembly_ms":30.6477,"serialize_ms":21.9777,"peak_working_set_bytes":15785984,"tracks":5279,"assigned":16022,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":58345}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.1-components.csv 0.06
+{"input_ms":76.5323,"assembly_ms":4.1805,"serialize_ms":32.6684,"peak_working_set_bytes":14721024,"tracks":2,"assigned":24538,"largest":24529,"repeated_layers":2,"oversized":2,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.1-greedy.csv 0.06
+{"input_ms":66.5391,"assembly_ms":27.5322,"serialize_ms":28.2217,"peak_working_set_bytes":12357632,"tracks":6704,"assigned":21875,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp_qg3acpb\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001089\C_plus-0.1-dp.csv 0.06
+{"input_ms":66.1476,"assembly_ms":132.999,"serialize_ms":29.6543,"peak_working_set_bytes":21217280,"tracks":6408,"assigned":21610,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":189605}
+exit=0
+internal event000001089 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001008-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2801183,"nodes":26561,"isolated":0,"maximum_degree":539,"graph_bytes":34001900,"peak_working_set_bytes":216526848,"pairs":4182201,"motif_visits":0,"csv_ms":120.427,"graph_ms":182.744,"index_ms":1.3108,"enumeration_ms":37.7137,"triplet_ms":1502.02,"motif_ms":0,"feature_export_ms":218.891,"export_ms":44.7776,"total_ms":2097.31}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.01-components.csv 0.06
+{"input_ms":74.8456,"assembly_ms":2.6745,"serialize_ms":18.4691,"peak_working_set_bytes":11452416,"tracks":788,"assigned":13011,"largest":4046,"repeated_layers":489,"oversized":249,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.01-greedy.csv 0.06
+{"input_ms":65.0022,"assembly_ms":3.7661,"serialize_ms":13.0858,"peak_working_set_bytes":7716864,"tracks":4480,"assigned":10509,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.01-dp.csv 0.06
+{"input_ms":67.3193,"assembly_ms":12.8911,"serialize_ms":14.161,"peak_working_set_bytes":14581760,"tracks":4339,"assigned":10402,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":37913}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.025-components.csv 0.06
+{"input_ms":71.307,"assembly_ms":3.0301,"serialize_ms":29.9064,"peak_working_set_bytes":12128256,"tracks":425,"assigned":23105,"largest":20715,"repeated_layers":295,"oversized":161,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.025-greedy.csv 0.06
+{"input_ms":65.7796,"assembly_ms":9.4908,"serialize_ms":24.3204,"peak_working_set_bytes":8953856,"tracks":6917,"assigned":19292,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.025-dp.csv 0.06
+{"input_ms":65.6473,"assembly_ms":27.4727,"serialize_ms":23.6366,"peak_working_set_bytes":16707584,"tracks":6412,"assigned":18874,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":59884}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.1-components.csv 0.06
+{"input_ms":77.1904,"assembly_ms":3.9528,"serialize_ms":33.2814,"peak_working_set_bytes":15466496,"tracks":1,"assigned":25790,"largest":25790,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.1-greedy.csv 0.06
+{"input_ms":68.5102,"assembly_ms":30.8206,"serialize_ms":32.6558,"peak_working_set_bytes":13021184,"tracks":7237,"assigned":23220,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\A-0.1-dp.csv 0.06
+{"input_ms":68.9773,"assembly_ms":105.047,"serialize_ms":28.85,"peak_working_set_bytes":22700032,"tracks":6828,"assigned":22882,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":186065}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.01-components.csv 0.06
+{"input_ms":86.452,"assembly_ms":2.6184,"serialize_ms":16.9024,"peak_working_set_bytes":11456512,"tracks":922,"assigned":13123,"largest":4134,"repeated_layers":564,"oversized":271,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.01-greedy.csv 0.06
+{"input_ms":64.7377,"assembly_ms":3.9742,"serialize_ms":15.1296,"peak_working_set_bytes":7692288,"tracks":4512,"assigned":10548,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.01-dp.csv 0.06
+{"input_ms":64.7823,"assembly_ms":12.6235,"serialize_ms":14.8804,"peak_working_set_bytes":14589952,"tracks":4372,"assigned":10438,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":38061}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.025-components.csv 0.06
+{"input_ms":73.782,"assembly_ms":3.4035,"serialize_ms":28.6716,"peak_working_set_bytes":12152832,"tracks":317,"assigned":22662,"largest":21152,"repeated_layers":205,"oversized":103,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.025-greedy.csv 0.06
+{"input_ms":66.3832,"assembly_ms":8.8884,"serialize_ms":31.7299,"peak_working_set_bytes":8921088,"tracks":6783,"assigned":18803,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.025-dp.csv 0.06
+{"input_ms":65.1599,"assembly_ms":28.6875,"serialize_ms":25.3641,"peak_working_set_bytes":16732160,"tracks":6285,"assigned":18427,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":60392}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.1-components.csv 0.06
+{"input_ms":75.0012,"assembly_ms":3.9232,"serialize_ms":32.7431,"peak_working_set_bytes":15470592,"tracks":1,"assigned":25776,"largest":25776,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.1-greedy.csv 0.06
+{"input_ms":69.8682,"assembly_ms":34.0835,"serialize_ms":31.6568,"peak_working_set_bytes":13029376,"tracks":7230,"assigned":23178,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\B-0.1-dp.csv 0.06
+{"input_ms":68.8849,"assembly_ms":153.543,"serialize_ms":29.9527,"peak_working_set_bytes":22536192,"tracks":6837,"assigned":22856,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":190078}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.01-components.csv 0.06
+{"input_ms":72.8427,"assembly_ms":2.8056,"serialize_ms":19.6809,"peak_working_set_bytes":11464704,"tracks":679,"assigned":14117,"largest":4340,"repeated_layers":435,"oversized":256,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.01-greedy.csv 0.06
+{"input_ms":65.0683,"assembly_ms":3.8802,"serialize_ms":14.2908,"peak_working_set_bytes":7696384,"tracks":4394,"assigned":10929,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.01-dp.csv 0.06
+{"input_ms":64.6655,"assembly_ms":11.8856,"serialize_ms":13.7235,"peak_working_set_bytes":14651392,"tracks":4221,"assigned":10769,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":37810}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.025-components.csv 0.06
+{"input_ms":71.2702,"assembly_ms":3.183,"serialize_ms":31.3626,"peak_working_set_bytes":12169216,"tracks":166,"assigned":22274,"largest":21328,"repeated_layers":108,"oversized":59,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.025-greedy.csv 0.06
+{"input_ms":65.3183,"assembly_ms":8.5448,"serialize_ms":21.3829,"peak_working_set_bytes":8867840,"tracks":5948,"assigned":17215,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.025-dp.csv 0.06
+{"input_ms":64.8211,"assembly_ms":27.9879,"serialize_ms":21.1571,"peak_working_set_bytes":16523264,"tracks":5607,"assigned":16942,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":63903}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.1-components.csv 0.06
+{"input_ms":82.5504,"assembly_ms":3.8753,"serialize_ms":32.1204,"peak_working_set_bytes":15425536,"tracks":1,"assigned":25830,"largest":25830,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.1-greedy.csv 0.06
+{"input_ms":69.3368,"assembly_ms":30.6658,"serialize_ms":29.2465,"peak_working_set_bytes":13025280,"tracks":7085,"assigned":22988,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpsi7heeuu\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001008\C_plus-0.1-dp.csv 0.06
+{"input_ms":68.1946,"assembly_ms":131.218,"serialize_ms":30.4794,"peak_working_set_bytes":22597632,"tracks":6768,"assigned":22742,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":210628}
+exit=0
+internal event000001008 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001041-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2303024,"nodes":24024,"isolated":0,"maximum_degree":492,"graph_bytes":33960452,"peak_working_set_bytes":181428224,"pairs":3435282,"motif_visits":0,"csv_ms":105.612,"graph_ms":145.371,"index_ms":1.1097,"enumeration_ms":30.5609,"triplet_ms":1214.11,"motif_ms":0,"feature_export_ms":232.159,"export_ms":30.7693,"total_ms":1737.9}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.01-components.csv 0.06
+{"input_ms":67.0765,"assembly_ms":2.4897,"serialize_ms":16.0801,"peak_working_set_bytes":10764288,"tracks":715,"assigned":11532,"largest":3995,"repeated_layers":448,"oversized":226,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.01-greedy.csv 0.06
+{"input_ms":59.9543,"assembly_ms":3.2241,"serialize_ms":12.0323,"peak_working_set_bytes":7385088,"tracks":3967,"assigned":9331,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.01-dp.csv 0.06
+{"input_ms":59.7808,"assembly_ms":8.9999,"serialize_ms":13.4164,"peak_working_set_bytes":13524992,"tracks":3822,"assigned":9215,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":32993}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.025-components.csv 0.06
+{"input_ms":66.4036,"assembly_ms":3.0923,"serialize_ms":26.4723,"peak_working_set_bytes":11268096,"tracks":443,"assigned":20718,"largest":18117,"repeated_layers":314,"oversized":178,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.025-greedy.csv 0.06
+{"input_ms":59.6999,"assembly_ms":7.3502,"serialize_ms":22.7931,"peak_working_set_bytes":8318976,"tracks":6171,"assigned":17232,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.025-dp.csv 0.06
+{"input_ms":59.8626,"assembly_ms":23.986,"serialize_ms":20.996,"peak_working_set_bytes":15491072,"tracks":5716,"assigned":16846,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":50603}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.1-components.csv 0.06
+{"input_ms":70.4637,"assembly_ms":3.7883,"serialize_ms":29.1977,"peak_working_set_bytes":14053376,"tracks":1,"assigned":23403,"largest":23403,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.1-greedy.csv 0.06
+{"input_ms":61.2724,"assembly_ms":25.5267,"serialize_ms":26.1241,"peak_working_set_bytes":11780096,"tracks":6546,"assigned":21072,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\A-0.1-dp.csv 0.06
+{"input_ms":61.5252,"assembly_ms":96.9594,"serialize_ms":27.1021,"peak_working_set_bytes":20189184,"tracks":6201,"assigned":20798,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":154642}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.01-components.csv 0.06
+{"input_ms":69.2789,"assembly_ms":2.3806,"serialize_ms":15.9266,"peak_working_set_bytes":10780672,"tracks":839,"assigned":11688,"largest":3638,"repeated_layers":508,"oversized":270,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.01-greedy.csv 0.06
+{"input_ms":59.6614,"assembly_ms":4.0909,"serialize_ms":12.7702,"peak_working_set_bytes":7393280,"tracks":4023,"assigned":9406,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.01-dp.csv 0.06
+{"input_ms":58.533,"assembly_ms":10.5112,"serialize_ms":12.8502,"peak_working_set_bytes":13537280,"tracks":3870,"assigned":9275,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":33103}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.025-components.csv 0.06
+{"input_ms":64.1417,"assembly_ms":2.7425,"serialize_ms":26.0381,"peak_working_set_bytes":11337728,"tracks":323,"assigned":20493,"largest":18888,"repeated_layers":209,"oversized":105,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.025-greedy.csv 0.06
+{"input_ms":58.9478,"assembly_ms":7.6364,"serialize_ms":21.743,"peak_working_set_bytes":8536064,"tracks":6110,"assigned":16905,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.025-dp.csv 0.06
+{"input_ms":59.1999,"assembly_ms":21.9181,"serialize_ms":20.7882,"peak_working_set_bytes":15470592,"tracks":5631,"assigned":16532,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":50997}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.1-components.csv 0.06
+{"input_ms":67.0567,"assembly_ms":3.5861,"serialize_ms":29.2991,"peak_working_set_bytes":14057472,"tracks":1,"assigned":23398,"largest":23398,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.1-greedy.csv 0.06
+{"input_ms":61.5206,"assembly_ms":25.6343,"serialize_ms":27.6579,"peak_working_set_bytes":11780096,"tracks":6532,"assigned":21021,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\B-0.1-dp.csv 0.06
+{"input_ms":63.9664,"assembly_ms":94.3875,"serialize_ms":28.8564,"peak_working_set_bytes":20193280,"tracks":6195,"assigned":20768,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":156900}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.01-components.csv 0.06
+{"input_ms":65.8875,"assembly_ms":3.2302,"serialize_ms":16.35,"peak_working_set_bytes":10752000,"tracks":720,"assigned":12593,"largest":3399,"repeated_layers":495,"oversized":303,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.01-greedy.csv 0.06
+{"input_ms":64.0159,"assembly_ms":3.9656,"serialize_ms":13.8044,"peak_working_set_bytes":7389184,"tracks":3936,"assigned":9751,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.01-dp.csv 0.06
+{"input_ms":60.1941,"assembly_ms":10.1901,"serialize_ms":12.288,"peak_working_set_bytes":13631488,"tracks":3775,"assigned":9615,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":32981}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.025-components.csv 0.06
+{"input_ms":65.7579,"assembly_ms":2.7344,"serialize_ms":29.601,"peak_working_set_bytes":11333632,"tracks":163,"assigned":20091,"largest":19075,"repeated_layers":112,"oversized":68,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.025-greedy.csv 0.06
+{"input_ms":59.7691,"assembly_ms":7.3165,"serialize_ms":21.1513,"peak_working_set_bytes":8110080,"tracks":5368,"assigned":15526,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.025-dp.csv 0.06
+{"input_ms":60.7502,"assembly_ms":27.0188,"serialize_ms":19.4034,"peak_working_set_bytes":15101952,"tracks":5068,"assigned":15266,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":53802}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.1-components.csv 0.06
+{"input_ms":74.0758,"assembly_ms":4.2683,"serialize_ms":30.204,"peak_working_set_bytes":14020608,"tracks":1,"assigned":23447,"largest":23447,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.1-greedy.csv 0.06
+{"input_ms":63.0138,"assembly_ms":24.8092,"serialize_ms":28.6796,"peak_working_set_bytes":11800576,"tracks":6462,"assigned":20919,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpv1bkmr1y\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001041\C_plus-0.1-dp.csv 0.06
+{"input_ms":62.1155,"assembly_ms":92.71,"serialize_ms":26.6171,"peak_working_set_bytes":20328448,"tracks":6172,"assigned":20709,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":171978}
+exit=0
+internal event000001041 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001066-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3169584,"nodes":28119,"isolated":0,"maximum_degree":564,"graph_bytes":34016128,"peak_working_set_bytes":243113984,"pairs":4707357,"motif_visits":0,"csv_ms":115.01,"graph_ms":196.79,"index_ms":1.2466,"enumeration_ms":40.4912,"triplet_ms":1650.74,"motif_ms":0,"feature_export_ms":317.362,"export_ms":44.6901,"total_ms":2338.89}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.01-components.csv 0.06
+{"input_ms":77.8288,"assembly_ms":2.7737,"serialize_ms":17.718,"peak_working_set_bytes":11698176,"tracks":783,"assigned":14026,"largest":4916,"repeated_layers":465,"oversized":240,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.01-greedy.csv 0.06
+{"input_ms":66.7471,"assembly_ms":4.3784,"serialize_ms":16.0587,"peak_working_set_bytes":7860224,"tracks":4825,"assigned":11463,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.01-dp.csv 0.06
+{"input_ms":67.267,"assembly_ms":16.8269,"serialize_ms":16.1602,"peak_working_set_bytes":14950400,"tracks":4668,"assigned":11338,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":40617}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.025-components.csv 0.06
+{"input_ms":78.6048,"assembly_ms":3.0268,"serialize_ms":31.9228,"peak_working_set_bytes":12476416,"tracks":398,"assigned":24940,"largest":22875,"repeated_layers":292,"oversized":154,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.025-greedy.csv 0.06
+{"input_ms":67.1005,"assembly_ms":9.7249,"serialize_ms":27.4714,"peak_working_set_bytes":9125888,"tracks":7297,"assigned":20761,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.025-dp.csv 0.06
+{"input_ms":67.1509,"assembly_ms":35.9983,"serialize_ms":27.4489,"peak_working_set_bytes":17330176,"tracks":6772,"assigned":20362,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":65828}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.1-components.csv 0.06
+{"input_ms":76.6758,"assembly_ms":4.5937,"serialize_ms":34.2668,"peak_working_set_bytes":16400384,"tracks":1,"assigned":27378,"largest":27378,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.1-greedy.csv 0.06
+{"input_ms":69.7669,"assembly_ms":37.7612,"serialize_ms":32.2147,"peak_working_set_bytes":13828096,"tracks":7615,"assigned":24706,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\A-0.1-dp.csv 0.06
+{"input_ms":72.1774,"assembly_ms":138.165,"serialize_ms":33.4358,"peak_working_set_bytes":24174592,"tracks":7211,"assigned":24391,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":208794}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.01-components.csv 0.06
+{"input_ms":74.5497,"assembly_ms":2.8879,"serialize_ms":18.7094,"peak_working_set_bytes":11706368,"tracks":898,"assigned":14221,"largest":4769,"repeated_layers":539,"oversized":285,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.01-greedy.csv 0.06
+{"input_ms":71.8251,"assembly_ms":4.8607,"serialize_ms":14.9332,"peak_working_set_bytes":7860224,"tracks":4907,"assigned":11532,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.01-dp.csv 0.06
+{"input_ms":71.6023,"assembly_ms":15.5437,"serialize_ms":15.4128,"peak_working_set_bytes":15093760,"tracks":4712,"assigned":11372,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":40753}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.025-components.csv 0.06
+{"input_ms":86.0116,"assembly_ms":3.1757,"serialize_ms":34.5961,"peak_working_set_bytes":12525568,"tracks":321,"assigned":24520,"largest":23015,"repeated_layers":218,"oversized":100,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.025-greedy.csv 0.06
+{"input_ms":70.4351,"assembly_ms":11.6231,"serialize_ms":28.4035,"peak_working_set_bytes":9056256,"tracks":7186,"assigned":20349,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.025-dp.csv 0.06
+{"input_ms":68.1198,"assembly_ms":36.6655,"serialize_ms":26.3528,"peak_working_set_bytes":17362944,"tracks":6689,"assigned":19973,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":66044}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.1-components.csv 0.06
+{"input_ms":78.7709,"assembly_ms":4.5427,"serialize_ms":34.9726,"peak_working_set_bytes":16371712,"tracks":1,"assigned":27361,"largest":27361,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.1-greedy.csv 0.06
+{"input_ms":71.2378,"assembly_ms":36.8323,"serialize_ms":32.2817,"peak_working_set_bytes":13848576,"tracks":7596,"assigned":24681,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\B-0.1-dp.csv 0.06
+{"input_ms":72.1673,"assembly_ms":164.394,"serialize_ms":30.8026,"peak_working_set_bytes":23793664,"tracks":7213,"assigned":24392,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":211585}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.01-components.csv 0.06
+{"input_ms":74.2969,"assembly_ms":2.7525,"serialize_ms":19.3403,"peak_working_set_bytes":11743232,"tracks":633,"assigned":15247,"largest":4859,"repeated_layers":423,"oversized":257,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.01-greedy.csv 0.06
+{"input_ms":67.9738,"assembly_ms":4.3525,"serialize_ms":15.7905,"peak_working_set_bytes":7876608,"tracks":4713,"assigned":11793,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.01-dp.csv 0.06
+{"input_ms":68.9317,"assembly_ms":12.6162,"serialize_ms":14.6318,"peak_working_set_bytes":15106048,"tracks":4499,"assigned":11578,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":40800}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.025-components.csv 0.06
+{"input_ms":76.3948,"assembly_ms":2.9033,"serialize_ms":31.2798,"peak_working_set_bytes":12496896,"tracks":169,"assigned":23895,"largest":22978,"repeated_layers":121,"oversized":64,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.025-greedy.csv 0.06
+{"input_ms":69.2869,"assembly_ms":9.685,"serialize_ms":23.4735,"peak_working_set_bytes":9101312,"tracks":6281,"assigned":18436,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.025-dp.csv 0.06
+{"input_ms":67.5319,"assembly_ms":32.1674,"serialize_ms":23.1206,"peak_working_set_bytes":17223680,"tracks":5928,"assigned":18108,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":70242}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.1-components.csv 0.06
+{"input_ms":75.4936,"assembly_ms":4.7892,"serialize_ms":34.9479,"peak_working_set_bytes":16388096,"tracks":1,"assigned":27402,"largest":27402,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.1-greedy.csv 0.06
+{"input_ms":70.9534,"assembly_ms":34.5875,"serialize_ms":31.2594,"peak_working_set_bytes":13819904,"tracks":7475,"assigned":24540,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpvxa0brrq\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001066\C_plus-0.1-dp.csv 0.06
+{"input_ms":70.9297,"assembly_ms":137.56,"serialize_ms":32.8824,"peak_working_set_bytes":23760896,"tracks":7188,"assigned":24321,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":236316}
+exit=0
+internal event000001066 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001093-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3604857,"nodes":30002,"isolated":0,"maximum_degree":582,"graph_bytes":34047572,"peak_working_set_bytes":274399232,"pairs":5343575,"motif_visits":0,"csv_ms":121.91,"graph_ms":227.149,"index_ms":1.4958,"enumeration_ms":46.0145,"triplet_ms":1886.82,"motif_ms":0,"feature_export_ms":357.607,"export_ms":55.2658,"total_ms":2663.67}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.01-components.csv 0.06
+{"input_ms":81.6642,"assembly_ms":3.7654,"serialize_ms":20.1663,"peak_working_set_bytes":12288000,"tracks":837,"assigned":15099,"largest":5269,"repeated_layers":538,"oversized":274,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.01-greedy.csv 0.06
+{"input_ms":73.3544,"assembly_ms":5.4889,"serialize_ms":15.9005,"peak_working_set_bytes":8138752,"tracks":5188,"assigned":12352,"largest":3,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.01-dp.csv 0.06
+{"input_ms":71.7492,"assembly_ms":15.8434,"serialize_ms":16.1085,"peak_working_set_bytes":15826944,"tracks":4987,"assigned":12170,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":44977}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.025-components.csv 0.06
+{"input_ms":79.3486,"assembly_ms":4.5649,"serialize_ms":35.07,"peak_working_set_bytes":13107200,"tracks":372,"assigned":26865,"largest":24727,"repeated_layers":256,"oversized":148,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.025-greedy.csv 0.06
+{"input_ms":72.5514,"assembly_ms":11.8199,"serialize_ms":30.997,"peak_working_set_bytes":9519104,"tracks":7936,"assigned":22461,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.025-dp.csv 0.06
+{"input_ms":73.2832,"assembly_ms":40.5013,"serialize_ms":28.9616,"peak_working_set_bytes":18333696,"tracks":7318,"assigned":21993,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":73898}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.1-components.csv 0.06
+{"input_ms":84.0862,"assembly_ms":5.2081,"serialize_ms":36.9297,"peak_working_set_bytes":17547264,"tracks":2,"assigned":29330,"largest":29328,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.1-greedy.csv 0.06
+{"input_ms":79.9705,"assembly_ms":46.0303,"serialize_ms":33.9946,"peak_working_set_bytes":15114240,"tracks":8171,"assigned":26491,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\A-0.1-dp.csv 0.06
+{"input_ms":75.6713,"assembly_ms":159.422,"serialize_ms":33.0855,"peak_working_set_bytes":25862144,"tracks":7788,"assigned":26211,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":237434}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.01-components.csv 0.06
+{"input_ms":78.7197,"assembly_ms":3.5611,"serialize_ms":21.8208,"peak_working_set_bytes":12242944,"tracks":951,"assigned":15248,"largest":5235,"repeated_layers":591,"oversized":311,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.01-greedy.csv 0.06
+{"input_ms":74.2395,"assembly_ms":6.4269,"serialize_ms":16.1795,"peak_working_set_bytes":8110080,"tracks":5266,"assigned":12396,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.01-dp.csv 0.06
+{"input_ms":72.7012,"assembly_ms":14.1919,"serialize_ms":15.4558,"peak_working_set_bytes":15843328,"tracks":5054,"assigned":12242,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":44924}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.025-components.csv 0.06
+{"input_ms":83.1894,"assembly_ms":4.0478,"serialize_ms":35.9219,"peak_working_set_bytes":13103104,"tracks":306,"assigned":26439,"largest":24881,"repeated_layers":216,"oversized":100,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.025-greedy.csv 0.06
+{"input_ms":76.2505,"assembly_ms":11.7608,"serialize_ms":28.2394,"peak_working_set_bytes":9510912,"tracks":7827,"assigned":21989,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.025-dp.csv 0.06
+{"input_ms":75.6106,"assembly_ms":40.6657,"serialize_ms":28.2079,"peak_working_set_bytes":18210816,"tracks":7233,"assigned":21506,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":74592}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.1-components.csv 0.06
+{"input_ms":83.6989,"assembly_ms":5.6593,"serialize_ms":38.264,"peak_working_set_bytes":17530880,"tracks":3,"assigned":29326,"largest":29320,"repeated_layers":2,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.1-greedy.csv 0.06
+{"input_ms":76.4457,"assembly_ms":46.4249,"serialize_ms":34.7118,"peak_working_set_bytes":15114240,"tracks":8161,"assigned":26447,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\B-0.1-dp.csv 0.06
+{"input_ms":76.8894,"assembly_ms":174.032,"serialize_ms":34.3795,"peak_working_set_bytes":25956352,"tracks":7785,"assigned":26155,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":240436}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.01-components.csv 0.06
+{"input_ms":81.1678,"assembly_ms":3.0358,"serialize_ms":21.1825,"peak_working_set_bytes":12283904,"tracks":642,"assigned":16467,"largest":5873,"repeated_layers":441,"oversized":271,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.01-greedy.csv 0.06
+{"input_ms":73.0072,"assembly_ms":5.9127,"serialize_ms":17.2943,"peak_working_set_bytes":8089600,"tracks":5099,"assigned":12821,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.01-dp.csv 0.06
+{"input_ms":72.7325,"assembly_ms":13.9909,"serialize_ms":15.443,"peak_working_set_bytes":15880192,"tracks":4868,"assigned":12590,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":44804}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.025-components.csv 0.06
+{"input_ms":82.2574,"assembly_ms":3.816,"serialize_ms":32.8079,"peak_working_set_bytes":13094912,"tracks":167,"assigned":25813,"largest":24795,"repeated_layers":116,"oversized":65,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.025-greedy.csv 0.06
+{"input_ms":74.613,"assembly_ms":11.0653,"serialize_ms":26.1623,"peak_working_set_bytes":9457664,"tracks":6805,"assigned":19968,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.025-dp.csv 0.06
+{"input_ms":73.2687,"assembly_ms":44.259,"serialize_ms":25.8377,"peak_working_set_bytes":18137088,"tracks":6384,"assigned":19587,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":79146}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.1-components.csv 0.06
+{"input_ms":87.9904,"assembly_ms":5.6874,"serialize_ms":39.5895,"peak_working_set_bytes":17461248,"tracks":1,"assigned":29357,"largest":29357,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.1-greedy.csv 0.06
+{"input_ms":79.0759,"assembly_ms":42.9905,"serialize_ms":33.6568,"peak_working_set_bytes":14848000,"tracks":8019,"assigned":26331,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgbwx2pda\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001093\C_plus-0.1-dp.csv 0.06
+{"input_ms":79.1632,"assembly_ms":197.047,"serialize_ms":34.5224,"peak_working_set_bytes":25858048,"tracks":7717,"assigned":26083,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":268086}
+exit=0
+internal event000001093 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001085-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3210402,"nodes":28351,"isolated":0,"maximum_degree":585,"graph_bytes":34019216,"peak_working_set_bytes":246472704,"pairs":4749132,"motif_visits":0,"csv_ms":117.104,"graph_ms":205.19,"index_ms":1.3484,"enumeration_ms":42.2413,"triplet_ms":1719.45,"motif_ms":0,"feature_export_ms":308.311,"export_ms":54.1525,"total_ms":2419.29}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.01-components.csv 0.06
+{"input_ms":78.7133,"assembly_ms":2.7584,"serialize_ms":19.4203,"peak_working_set_bytes":11771904,"tracks":830,"assigned":14474,"largest":5358,"repeated_layers":501,"oversized":260,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.01-greedy.csv 0.06
+{"input_ms":67.5207,"assembly_ms":4.5968,"serialize_ms":18.3587,"peak_working_set_bytes":7901184,"tracks":4968,"assigned":11781,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.01-dp.csv 0.06
+{"input_ms":67.7125,"assembly_ms":15.9824,"serialize_ms":17.5421,"peak_working_set_bytes":15171584,"tracks":4798,"assigned":11658,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":40964}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.025-components.csv 0.06
+{"input_ms":76.1247,"assembly_ms":3.0135,"serialize_ms":32.4,"peak_working_set_bytes":12550144,"tracks":358,"assigned":25316,"largest":23211,"repeated_layers":284,"oversized":149,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.025-greedy.csv 0.06
+{"input_ms":70.2747,"assembly_ms":10.3559,"serialize_ms":26.7652,"peak_working_set_bytes":9220096,"tracks":7401,"assigned":21019,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.025-dp.csv 0.06
+{"input_ms":69.1584,"assembly_ms":32.9312,"serialize_ms":25.6609,"peak_working_set_bytes":17477632,"tracks":6822,"assigned":20586,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":66323}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.1-components.csv 0.06
+{"input_ms":80.9429,"assembly_ms":4.788,"serialize_ms":34.5274,"peak_working_set_bytes":16375808,"tracks":1,"assigned":27623,"largest":27623,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.1-greedy.csv 0.06
+{"input_ms":72.9136,"assembly_ms":38.7949,"serialize_ms":33.7349,"peak_working_set_bytes":13926400,"tracks":7663,"assigned":24947,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\A-0.1-dp.csv 0.06
+{"input_ms":73.7597,"assembly_ms":141.741,"serialize_ms":41.4452,"peak_working_set_bytes":24289280,"tracks":7314,"assigned":24677,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":210948}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.01-components.csv 0.06
+{"input_ms":82.4928,"assembly_ms":4.619,"serialize_ms":23.3187,"peak_working_set_bytes":11784192,"tracks":991,"assigned":14788,"largest":4916,"repeated_layers":589,"oversized":302,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.01-greedy.csv 0.06
+{"input_ms":69.6312,"assembly_ms":4.5493,"serialize_ms":15.5127,"peak_working_set_bytes":7909376,"tracks":5063,"assigned":11976,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.01-dp.csv 0.06
+{"input_ms":69.724,"assembly_ms":20.4764,"serialize_ms":15.5362,"peak_working_set_bytes":15196160,"tracks":4861,"assigned":11801,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":41023}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.025-components.csv 0.06
+{"input_ms":73.1169,"assembly_ms":3.1783,"serialize_ms":32.8912,"peak_working_set_bytes":12582912,"tracks":291,"assigned":25145,"largest":23774,"repeated_layers":201,"oversized":96,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.025-greedy.csv 0.06
+{"input_ms":70.6375,"assembly_ms":10.9178,"serialize_ms":27.8348,"peak_working_set_bytes":9093120,"tracks":7300,"assigned":20734,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.025-dp.csv 0.06
+{"input_ms":68.2948,"assembly_ms":38.5189,"serialize_ms":25.6569,"peak_working_set_bytes":17432576,"tracks":6764,"assigned":20314,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":66673}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.1-components.csv 0.06
+{"input_ms":80.3002,"assembly_ms":4.4672,"serialize_ms":35.3295,"peak_working_set_bytes":16392192,"tracks":1,"assigned":27616,"largest":27616,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.1-greedy.csv 0.06
+{"input_ms":73.2144,"assembly_ms":37.6933,"serialize_ms":31.5319,"peak_working_set_bytes":13922304,"tracks":7643,"assigned":24885,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\B-0.1-dp.csv 0.06
+{"input_ms":70.8342,"assembly_ms":149.014,"serialize_ms":34.1676,"peak_working_set_bytes":24301568,"tracks":7292,"assigned":24631,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":214513}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.01-components.csv 0.06
+{"input_ms":78.5123,"assembly_ms":2.7479,"serialize_ms":20.9359,"peak_working_set_bytes":11804672,"tracks":637,"assigned":15712,"largest":5242,"repeated_layers":424,"oversized":250,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.01-greedy.csv 0.06
+{"input_ms":66.6172,"assembly_ms":6.0238,"serialize_ms":15.9918,"peak_working_set_bytes":7892992,"tracks":4832,"assigned":12170,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.01-dp.csv 0.06
+{"input_ms":67.8435,"assembly_ms":14.2797,"serialize_ms":15.6286,"peak_working_set_bytes":15216640,"tracks":4593,"assigned":11946,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":41053}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.025-components.csv 0.06
+{"input_ms":73.3023,"assembly_ms":3.1168,"serialize_ms":31.4469,"peak_working_set_bytes":12537856,"tracks":183,"assigned":24357,"largest":23283,"repeated_layers":125,"oversized":71,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.025-greedy.csv 0.06
+{"input_ms":85.0132,"assembly_ms":10.5659,"serialize_ms":25.1552,"peak_working_set_bytes":9089024,"tracks":6359,"assigned":18775,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.025-dp.csv 0.06
+{"input_ms":69.4291,"assembly_ms":34.161,"serialize_ms":23.5786,"peak_working_set_bytes":17330176,"tracks":6015,"assigned":18455,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":71079}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.1-components.csv 0.06
+{"input_ms":78.1609,"assembly_ms":4.9234,"serialize_ms":36.5329,"peak_working_set_bytes":16379904,"tracks":1,"assigned":27667,"largest":27667,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.1-greedy.csv 0.06
+{"input_ms":71.9736,"assembly_ms":36.8463,"serialize_ms":33.5789,"peak_working_set_bytes":13918208,"tracks":7523,"assigned":24739,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp6r913bsn\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp6r913bsn\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001085\C_plus-0.1-dp.csv 0.06
+{"input_ms":75.6408,"assembly_ms":176.697,"serialize_ms":32.39,"peak_working_set_bytes":24072192,"tracks":7231,"assigned":24503,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":237221}
+exit=0
+internal event000001085 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001065-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2560913,"nodes":25279,"isolated":0,"maximum_degree":470,"graph_bytes":33975600,"peak_working_set_bytes":199036928,"pairs":3798023,"motif_visits":0,"csv_ms":107.272,"graph_ms":165.869,"index_ms":1.142,"enumeration_ms":35.4964,"triplet_ms":1357.17,"motif_ms":0,"feature_export_ms":238.657,"export_ms":40.3937,"total_ms":1920.74}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.01-components.csv 0.06
+{"input_ms":86.5781,"assembly_ms":3.3407,"serialize_ms":16.0243,"peak_working_set_bytes":11051008,"tracks":788,"assigned":12455,"largest":4330,"repeated_layers":491,"oversized":252,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.01-greedy.csv 0.06
+{"input_ms":63.0995,"assembly_ms":3.6353,"serialize_ms":13.3483,"peak_working_set_bytes":7524352,"tracks":4334,"assigned":10178,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.01-dp.csv 0.06
+{"input_ms":62.541,"assembly_ms":12.6247,"serialize_ms":14.152,"peak_working_set_bytes":13901824,"tracks":4186,"assigned":10057,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":35413}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.025-components.csv 0.06
+{"input_ms":75.168,"assembly_ms":2.9097,"serialize_ms":28.5301,"peak_working_set_bytes":11653120,"tracks":444,"assigned":21990,"largest":19707,"repeated_layers":313,"oversized":144,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.025-greedy.csv 0.06
+{"input_ms":64.7943,"assembly_ms":8.6465,"serialize_ms":23.9219,"peak_working_set_bytes":8544256,"tracks":6581,"assigned":18437,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.025-dp.csv 0.06
+{"input_ms":65.2428,"assembly_ms":30.8,"serialize_ms":25.7096,"peak_working_set_bytes":15872000,"tracks":6117,"assigned":18079,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":55130}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.1-components.csv 0.06
+{"input_ms":73.4631,"assembly_ms":3.8822,"serialize_ms":31.2383,"peak_working_set_bytes":14606336,"tracks":2,"assigned":24633,"largest":24620,"repeated_layers":2,"oversized":2,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.1-greedy.csv 0.06
+{"input_ms":66.6793,"assembly_ms":31.2742,"serialize_ms":31.7672,"peak_working_set_bytes":12390400,"tracks":6876,"assigned":22235,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\A-0.1-dp.csv 0.06
+{"input_ms":67.2556,"assembly_ms":96.1986,"serialize_ms":28.9493,"peak_working_set_bytes":21311488,"tracks":6514,"assigned":21965,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":169145}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.01-components.csv 0.06
+{"input_ms":69.1303,"assembly_ms":3.17,"serialize_ms":17.0211,"peak_working_set_bytes":11030528,"tracks":878,"assigned":12570,"largest":4188,"repeated_layers":537,"oversized":290,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.01-greedy.csv 0.06
+{"input_ms":62.5488,"assembly_ms":3.7294,"serialize_ms":12.9514,"peak_working_set_bytes":7528448,"tracks":4361,"assigned":10219,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.01-dp.csv 0.06
+{"input_ms":61.2998,"assembly_ms":9.8528,"serialize_ms":15.143,"peak_working_set_bytes":13950976,"tracks":4192,"assigned":10069,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":35511}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.025-components.csv 0.06
+{"input_ms":68.4027,"assembly_ms":3.8468,"serialize_ms":28.1504,"peak_working_set_bytes":11673600,"tracks":328,"assigned":21809,"largest":20293,"repeated_layers":210,"oversized":91,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.025-greedy.csv 0.06
+{"input_ms":63.0276,"assembly_ms":8.8524,"serialize_ms":24.3695,"peak_working_set_bytes":8613888,"tracks":6539,"assigned":18189,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.025-dp.csv 0.06
+{"input_ms":62.2973,"assembly_ms":26.502,"serialize_ms":22.9498,"peak_working_set_bytes":15917056,"tracks":6074,"assigned":17843,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":55604}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.1-components.csv 0.06
+{"input_ms":77.1985,"assembly_ms":4.8848,"serialize_ms":32.0197,"peak_working_set_bytes":14651392,"tracks":2,"assigned":24625,"largest":24612,"repeated_layers":2,"oversized":2,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.1-greedy.csv 0.06
+{"input_ms":67.9621,"assembly_ms":30.2706,"serialize_ms":28.1606,"peak_working_set_bytes":12386304,"tracks":6861,"assigned":22209,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\B-0.1-dp.csv 0.06
+{"input_ms":66.7387,"assembly_ms":125.43,"serialize_ms":29.8727,"peak_working_set_bytes":21200896,"tracks":6498,"assigned":21922,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":172689}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.01-components.csv 0.06
+{"input_ms":67.4825,"assembly_ms":2.7734,"serialize_ms":18.9116,"peak_working_set_bytes":11022336,"tracks":748,"assigned":13507,"largest":3736,"repeated_layers":456,"oversized":280,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.01-greedy.csv 0.06
+{"input_ms":60.4039,"assembly_ms":3.68,"serialize_ms":13.8736,"peak_working_set_bytes":7520256,"tracks":4292,"assigned":10588,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.01-dp.csv 0.06
+{"input_ms":60.3707,"assembly_ms":10.46,"serialize_ms":13.276,"peak_working_set_bytes":14082048,"tracks":4102,"assigned":10411,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":35287}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.025-components.csv 0.06
+{"input_ms":67.2344,"assembly_ms":2.8838,"serialize_ms":26.7412,"peak_working_set_bytes":11677696,"tracks":180,"assigned":21352,"largest":20366,"repeated_layers":123,"oversized":62,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.025-greedy.csv 0.06
+{"input_ms":62.7783,"assembly_ms":7.8317,"serialize_ms":21.5082,"peak_working_set_bytes":8613888,"tracks":5715,"assigned":16590,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.025-dp.csv 0.06
+{"input_ms":61.4253,"assembly_ms":26.4249,"serialize_ms":22.3301,"peak_working_set_bytes":15777792,"tracks":5408,"assigned":16310,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":59086}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.1-components.csv 0.06
+{"input_ms":71.5369,"assembly_ms":3.789,"serialize_ms":30.8635,"peak_working_set_bytes":14659584,"tracks":1,"assigned":24664,"largest":24664,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.1-greedy.csv 0.06
+{"input_ms":64.219,"assembly_ms":27.5599,"serialize_ms":28.0831,"peak_working_set_bytes":12394496,"tracks":6738,"assigned":22065,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpltkxxz44\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpltkxxz44\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001065\C_plus-0.1-dp.csv 0.06
+{"input_ms":64.5862,"assembly_ms":115.397,"serialize_ms":28.7884,"peak_working_set_bytes":21204992,"tracks":6442,"assigned":21854,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":190985}
+exit=0
+internal event000001065 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001004-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":4598440,"nodes":33799,"isolated":0,"maximum_degree":636,"graph_bytes":40554272,"peak_working_set_bytes":349036544,"pairs":6770746,"motif_visits":0,"csv_ms":136.2,"graph_ms":288.418,"index_ms":2.0731,"enumeration_ms":57.0882,"triplet_ms":2459.7,"motif_ms":0,"feature_export_ms":446.776,"export_ms":64.2952,"total_ms":3417.36}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.01-components.csv 0.06
+{"input_ms":88.6287,"assembly_ms":3.4963,"serialize_ms":23.9812,"peak_working_set_bytes":13307904,"tracks":990,"assigned":18116,"largest":6678,"repeated_layers":583,"oversized":293,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.01-greedy.csv 0.06
+{"input_ms":81.8985,"assembly_ms":7.3649,"serialize_ms":19.0895,"peak_working_set_bytes":8835072,"tracks":6194,"assigned":14827,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.01-dp.csv 0.06
+{"input_ms":81.1279,"assembly_ms":17.5086,"serialize_ms":19.2446,"peak_working_set_bytes":17473536,"tracks":5968,"assigned":14677,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":53290}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.025-components.csv 0.06
+{"input_ms":93.0421,"assembly_ms":4.2974,"serialize_ms":42.9839,"peak_working_set_bytes":14495744,"tracks":287,"assigned":31030,"largest":29180,"repeated_layers":235,"oversized":140,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.025-greedy.csv 0.06
+{"input_ms":85.3266,"assembly_ms":14.7874,"serialize_ms":34.0136,"peak_working_set_bytes":10600448,"tracks":8962,"assigned":25893,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.025-dp.csv 0.06
+{"input_ms":88.5578,"assembly_ms":53.3022,"serialize_ms":32.0858,"peak_working_set_bytes":20721664,"tracks":8337,"assigned":25436,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":92169}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.1-components.csv 0.06
+{"input_ms":96.3216,"assembly_ms":6.7224,"serialize_ms":41.8783,"peak_working_set_bytes":19943424,"tracks":1,"assigned":33033,"largest":33033,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.1-greedy.csv 0.06
+{"input_ms":88.9755,"assembly_ms":61.1591,"serialize_ms":39.5489,"peak_working_set_bytes":17453056,"tracks":9186,"assigned":29848,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\A-0.1-dp.csv 0.06
+{"input_ms":87.0199,"assembly_ms":248.166,"serialize_ms":38.084,"peak_working_set_bytes":30117888,"tracks":8762,"assigned":29532,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":304175}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.01-components.csv 0.06
+{"input_ms":90.5854,"assembly_ms":3.6515,"serialize_ms":25.1555,"peak_working_set_bytes":13336576,"tracks":1044,"assigned":18041,"largest":6500,"repeated_layers":634,"oversized":335,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.01-greedy.csv 0.06
+{"input_ms":81.1937,"assembly_ms":6.8785,"serialize_ms":19.7369,"peak_working_set_bytes":8830976,"tracks":6183,"assigned":14699,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.01-dp.csv 0.06
+{"input_ms":80.5199,"assembly_ms":21.7653,"serialize_ms":18.3186,"peak_working_set_bytes":17379328,"tracks":5941,"assigned":14496,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":53370}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.025-components.csv 0.06
+{"input_ms":90.2428,"assembly_ms":4.0239,"serialize_ms":40.1958,"peak_working_set_bytes":14524416,"tracks":292,"assigned":30390,"largest":28730,"repeated_layers":226,"oversized":131,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.025-greedy.csv 0.06
+{"input_ms":82.1232,"assembly_ms":16.4172,"serialize_ms":34.133,"peak_working_set_bytes":10682368,"tracks":8852,"assigned":25376,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.025-dp.csv 0.06
+{"input_ms":82.3275,"assembly_ms":47.6371,"serialize_ms":32.575,"peak_working_set_bytes":20504576,"tracks":8234,"assigned":24914,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":92240}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.1-components.csv 0.06
+{"input_ms":94.1101,"assembly_ms":6.1068,"serialize_ms":42.4397,"peak_working_set_bytes":19763200,"tracks":1,"assigned":33025,"largest":33025,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.1-greedy.csv 0.06
+{"input_ms":87.1029,"assembly_ms":55.5639,"serialize_ms":37.1113,"peak_working_set_bytes":17432576,"tracks":9159,"assigned":29775,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\B-0.1-dp.csv 0.06
+{"input_ms":87.962,"assembly_ms":259.665,"serialize_ms":38.2852,"peak_working_set_bytes":30093312,"tracks":8743,"assigned":29487,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":308174}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.01-components.csv 0.06
+{"input_ms":93.7219,"assembly_ms":4.1104,"serialize_ms":24.6798,"peak_working_set_bytes":13287424,"tracks":576,"assigned":19488,"largest":7331,"repeated_layers":365,"oversized":236,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.01-greedy.csv 0.06
+{"input_ms":80.4392,"assembly_ms":6.5715,"serialize_ms":20.0722,"peak_working_set_bytes":8839168,"tracks":6006,"assigned":15230,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.01-dp.csv 0.06
+{"input_ms":83.9448,"assembly_ms":22.4444,"serialize_ms":20.1747,"peak_working_set_bytes":17530880,"tracks":5731,"assigned":14981,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":53566}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.025-components.csv 0.06
+{"input_ms":89.0772,"assembly_ms":4.2911,"serialize_ms":36.8851,"peak_working_set_bytes":14516224,"tracks":173,"assigned":29643,"largest":28315,"repeated_layers":123,"oversized":79,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.025-greedy.csv 0.06
+{"input_ms":82.8557,"assembly_ms":14.0725,"serialize_ms":30.6367,"peak_working_set_bytes":10272768,"tracks":7713,"assigned":22939,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.025-dp.csv 0.06
+{"input_ms":84.4091,"assembly_ms":51.9781,"serialize_ms":28.6687,"peak_working_set_bytes":20221952,"tracks":7280,"assigned":22574,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":99480}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.1-components.csv 0.06
+{"input_ms":95.4654,"assembly_ms":6.926,"serialize_ms":43.7926,"peak_working_set_bytes":19963904,"tracks":1,"assigned":33097,"largest":33097,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.1-greedy.csv 0.06
+{"input_ms":89.3681,"assembly_ms":53.4019,"serialize_ms":36.5885,"peak_working_set_bytes":17424384,"tracks":8999,"assigned":29584,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyozcids_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyozcids_\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001004\C_plus-0.1-dp.csv 0.06
+{"input_ms":86.4718,"assembly_ms":213.022,"serialize_ms":40.0218,"peak_working_set_bytes":29904896,"tracks":8685,"assigned":29338,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":344074}
+exit=0
+internal event000001004 completed 27 explicit assignment files
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001029-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2693559,"nodes":26010,"isolated":0,"maximum_degree":526,"graph_bytes":33991108,"peak_working_set_bytes":208846848,"pairs":4026723,"motif_visits":0,"csv_ms":120.256,"graph_ms":175.08,"index_ms":1.2484,"enumeration_ms":36.467,"triplet_ms":1442.61,"motif_ms":0,"feature_export_ms":259.855,"export_ms":47.055,"total_ms":2059.31}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.01-components.csv 0.06
+{"input_ms":76.1431,"assembly_ms":2.8388,"serialize_ms":18.0192,"peak_working_set_bytes":11284480,"tracks":748,"assigned":12712,"largest":4189,"repeated_layers":497,"oversized":255,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.01-greedy.csv 0.06
+{"input_ms":66.2634,"assembly_ms":4.2575,"serialize_ms":15.184,"peak_working_set_bytes":7626752,"tracks":4401,"assigned":10356,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.01-dp.csv 0.06
+{"input_ms":64.3507,"assembly_ms":14.0992,"serialize_ms":13.2718,"peak_working_set_bytes":14225408,"tracks":4239,"assigned":10215,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":36563}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.025-components.csv 0.06
+{"input_ms":70.6727,"assembly_ms":3.6145,"serialize_ms":32.0403,"peak_working_set_bytes":11948032,"tracks":450,"assigned":22664,"largest":19822,"repeated_layers":329,"oversized":176,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.025-greedy.csv 0.06
+{"input_ms":66.1282,"assembly_ms":8.7303,"serialize_ms":24.2334,"peak_working_set_bytes":8818688,"tracks":6720,"assigned":18850,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.025-dp.csv 0.06
+{"input_ms":63.8648,"assembly_ms":30.5105,"serialize_ms":24.4213,"peak_working_set_bytes":16244736,"tracks":6268,"assigned":18509,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":57307}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.1-components.csv 0.06
+{"input_ms":72.0995,"assembly_ms":3.8394,"serialize_ms":31.6385,"peak_working_set_bytes":15134720,"tracks":1,"assigned":25351,"largest":25351,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.1-greedy.csv 0.06
+{"input_ms":67.9673,"assembly_ms":30.3101,"serialize_ms":29.7557,"peak_working_set_bytes":12767232,"tracks":7103,"assigned":22865,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\A-0.1-dp.csv 0.06
+{"input_ms":67.2159,"assembly_ms":102.106,"serialize_ms":29.3806,"peak_working_set_bytes":22036480,"tracks":6743,"assigned":22588,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":178330}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.01-components.csv 0.06
+{"input_ms":68.9723,"assembly_ms":2.6859,"serialize_ms":16.6431,"peak_working_set_bytes":11296768,"tracks":852,"assigned":12765,"largest":4138,"repeated_layers":534,"oversized":267,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.01-greedy.csv 0.06
+{"input_ms":65.1941,"assembly_ms":4.7217,"serialize_ms":14.542,"peak_working_set_bytes":7622656,"tracks":4400,"assigned":10304,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.01-dp.csv 0.06
+{"input_ms":62.9969,"assembly_ms":13.2524,"serialize_ms":13.9951,"peak_working_set_bytes":14295040,"tracks":4230,"assigned":10164,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":36666}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.025-components.csv 0.06
+{"input_ms":73.9175,"assembly_ms":3.0674,"serialize_ms":36.0616,"peak_working_set_bytes":11939840,"tracks":338,"assigned":22523,"largest":20702,"repeated_layers":239,"oversized":114,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.025-greedy.csv 0.06
+{"input_ms":65.2915,"assembly_ms":8.6003,"serialize_ms":24.2413,"peak_working_set_bytes":8761344,"tracks":6675,"assigned":18616,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.025-dp.csv 0.06
+{"input_ms":65.7047,"assembly_ms":28.1596,"serialize_ms":23.5978,"peak_working_set_bytes":16338944,"tracks":6202,"assigned":18250,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":57716}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.1-components.csv 0.06
+{"input_ms":76.908,"assembly_ms":4.2303,"serialize_ms":32.1821,"peak_working_set_bytes":15106048,"tracks":1,"assigned":25336,"largest":25336,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.1-greedy.csv 0.06
+{"input_ms":67.7742,"assembly_ms":29.2874,"serialize_ms":29.515,"peak_working_set_bytes":12722176,"tracks":7088,"assigned":22831,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\B-0.1-dp.csv 0.06
+{"input_ms":76.0561,"assembly_ms":130.73,"serialize_ms":30.9765,"peak_working_set_bytes":22147072,"tracks":6734,"assigned":22542,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":181317}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.01-components.csv 0.06
+{"input_ms":69.9318,"assembly_ms":3.9264,"serialize_ms":19.432,"peak_working_set_bytes":11259904,"tracks":698,"assigned":13876,"largest":3922,"repeated_layers":450,"oversized":290,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.01-greedy.csv 0.06
+{"input_ms":64.542,"assembly_ms":4.0117,"serialize_ms":16.4029,"peak_working_set_bytes":7634944,"tracks":4299,"assigned":10712,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.01-dp.csv 0.06
+{"input_ms":63.6416,"assembly_ms":12.2841,"serialize_ms":16.0357,"peak_working_set_bytes":14483456,"tracks":4099,"assigned":10520,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":36611}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.025-components.csv 0.06
+{"input_ms":73.4258,"assembly_ms":3.6535,"serialize_ms":28.6689,"peak_working_set_bytes":11948032,"tracks":188,"assigned":22059,"largest":21009,"repeated_layers":122,"oversized":67,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.025-greedy.csv 0.06
+{"input_ms":65.7898,"assembly_ms":9.4332,"serialize_ms":22.4282,"peak_working_set_bytes":8667136,"tracks":5853,"assigned":17005,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.025-dp.csv 0.06
+{"input_ms":67.6807,"assembly_ms":32.8827,"serialize_ms":23.3059,"peak_working_set_bytes":16297984,"tracks":5510,"assigned":16660,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":61758}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin components C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.1-components.csv 0.06
+{"input_ms":74.5118,"assembly_ms":4.7139,"serialize_ms":33.623,"peak_working_set_bytes":15106048,"tracks":1,"assigned":25366,"largest":25366,"repeated_layers":1,"oversized":1,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin greedy C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.1-greedy.csv 0.06
+{"input_ms":69.4083,"assembly_ms":31.6346,"serialize_ms":30.6841,"peak_working_set_bytes":12734464,"tracks":6976,"assigned":22691,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":0}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpigs73o4w\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpigs73o4w\retained.bin dp C:\Research\TrackGraph\build\phase2\internal-n2o1es6a\event000001029\C_plus-0.1-dp.csv 0.06
+{"input_ms":68.8364,"assembly_ms":112.824,"serialize_ms":31.7521,"peak_working_set_bytes":22110208,"tracks":6698,"assigned":22470,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":202054}
+exit=0
+internal event000001029 completed 27 explicit assignment files
+Organizer score.py SHA-256 83ca2c30215ba02081dde8ef4b7b3c6dbc89f9c527f2ced63b990fc6e5988ab5; synthetic golden fixture scores 0.35, 0, 1 matched independently.
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase1\data\event000001071-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpxaqhrg97\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2284775,"nodes":23943,"isolated":0,"maximum_degree":482,"graph_bytes":33957684,"peak_working_set_bytes":179539968,"pairs":3412788,"motif_visits":0,"csv_ms":106.378,"graph_ms":147.847,"index_ms":1.0323,"enumeration_ms":29.8868,"triplet_ms":1196.27,"motif_ms":0,"feature_export_ms":242.602,"export_ms":46.6955,"total_ms":1753.33}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase1\data\event000001074-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmptrmbxnk4\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2764333,"nodes":26398,"isolated":0,"maximum_degree":493,"graph_bytes":33997808,"peak_working_set_bytes":213254144,"pairs":4133884,"motif_visits":0,"csv_ms":114.403,"graph_ms":180.091,"index_ms":1.2777,"enumeration_ms":38.1816,"triplet_ms":1503.27,"motif_ms":0,"feature_export_ms":234.286,"export_ms":49.9418,"total_ms":2097.16}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase1\data\event000001040-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpjqf7kv_u\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3602796,"nodes":30000,"isolated":0,"maximum_degree":558,"graph_bytes":34051972,"peak_working_set_bytes":276271104,"pairs":5334146,"motif_visits":0,"csv_ms":120.894,"graph_ms":224.226,"index_ms":1.4201,"enumeration_ms":46.1051,"triplet_ms":1891.52,"motif_ms":0,"feature_export_ms":376.033,"export_ms":54.6943,"total_ms":2684.34}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase1\data\event000001095-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmplcgb7bsf\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2780635,"nodes":26523,"isolated":0,"maximum_degree":557,"graph_bytes":34001260,"peak_working_set_bytes":214568960,"pairs":4200800,"motif_visits":0,"csv_ms":115.082,"graph_ms":177.909,"index_ms":1.166,"enumeration_ms":37.6161,"triplet_ms":1501.89,"motif_ms":0,"feature_export_ms":308.35,"export_ms":48.4493,"total_ms":2162.93}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase1\data\event000001046-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpz9t6r47u\graph indexed 2 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2513652,"nodes":25032,"isolated":0,"maximum_degree":500,"graph_bytes":33978752,"peak_working_set_bytes":196153344,"pairs":3733112,"motif_visits":0,"csv_ms":118.598,"graph_ms":162.793,"index_ms":1.1781,"enumeration_ms":34.3017,"triplet_ms":1317.45,"motif_ms":0,"feature_export_ms":273.774,"export_ms":105.127,"total_ms":1993.84}
+exit=0
+Phase 2 infer config=cd6e5622cd0501aae63678d828ae219a0c43b9e340009970848be83324060b1e protocol=8b4dd21768652514130dbed05f73e5cbc1f2a291b532511aa4834e4a7305b681
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp2ch95vbv\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":1228224,"nodes":17606,"isolated":0,"maximum_degree":367,"graph_bytes":17085572,"peak_working_set_bytes":29544448,"pairs":1849202,"motif_visits":0,"csv_ms":80.3087,"graph_ms":76.718,"index_ms":0.7307,"enumeration_ms":17.0812,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":23.9489,"total_ms":185.736}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp2ch95vbv\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp2ch95vbv\retained.bin dp build\phase2\inference-smoke\A-0.1-dp.csv 0.06
+{"input_ms":55.5182,"assembly_ms":46.0202,"serialize_ms":19.7259,"peak_working_set_bytes":14848000,"tracks":4517,"assigned":14955,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":84424}
+exit=0
+Phase 2 infer config=cd6e5622cd0501aae63678d828ae219a0c43b9e340009970848be83324060b1e protocol=8b4dd21768652514130dbed05f73e5cbc1f2a291b532511aa4834e4a7305b681
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmppfaelzmq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":1228224,"nodes":17606,"isolated":0,"maximum_degree":367,"graph_bytes":17085572,"peak_working_set_bytes":29212672,"pairs":1849202,"motif_visits":0,"csv_ms":83.0153,"graph_ms":78.7403,"index_ms":0.7787,"enumeration_ms":16.5812,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":29.227,"total_ms":195.407}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmppfaelzmq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmppfaelzmq\retained.bin dp build\phase2\inference-smoke-verified\A-0.1-dp.csv 0.06
+{"input_ms":52.3531,"assembly_ms":42.9605,"serialize_ms":18.8829,"peak_working_set_bytes":14868480,"tracks":4517,"assigned":14955,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":84424}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpiqjgekw9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":1228224,"nodes":17606,"isolated":0,"maximum_degree":367,"graph_bytes":17085572,"peak_working_set_bytes":29470720,"pairs":1849202,"motif_visits":0,"csv_ms":82.3472,"graph_ms":79.7793,"index_ms":0.7753,"enumeration_ms":17.5704,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":23.7818,"total_ms":191.781}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpiqjgekw9\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpiqjgekw9\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001062\A-0.1-dp.csv 0.06
+{"input_ms":54.957,"assembly_ms":51.8352,"serialize_ms":21.4347,"peak_working_set_bytes":14860288,"tracks":4517,"assigned":14955,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":84424}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001089-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpp7wif9k8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2532607,"nodes":25129,"isolated":0,"maximum_degree":501,"graph_bytes":33978460,"peak_working_set_bytes":48906240,"pairs":3743970,"motif_visits":0,"csv_ms":113.644,"graph_ms":166.619,"index_ms":1.081,"enumeration_ms":34.8897,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":41.8242,"total_ms":334.378}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpp7wif9k8\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpp7wif9k8\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001089\A-0.1-dp.csv 0.06
+{"input_ms":71.8945,"assembly_ms":96.2005,"serialize_ms":27.2335,"peak_working_set_bytes":21442560,"tracks":6479,"assigned":21762,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":168287}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001008-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpxu589k_1\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2801183,"nodes":26561,"isolated":0,"maximum_degree":539,"graph_bytes":34001900,"peak_working_set_bytes":49434624,"pairs":4182201,"motif_visits":0,"csv_ms":104.924,"graph_ms":177.847,"index_ms":1.1523,"enumeration_ms":36.8264,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":44.6485,"total_ms":336.323}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpxu589k_1\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpxu589k_1\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001008\A-0.1-dp.csv 0.06
+{"input_ms":73.8582,"assembly_ms":107.101,"serialize_ms":28.1644,"peak_working_set_bytes":22724608,"tracks":6828,"assigned":22882,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":186065}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001041-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpb018q8ce\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2303024,"nodes":24024,"isolated":0,"maximum_degree":492,"graph_bytes":33960452,"peak_working_set_bytes":48283648,"pairs":3435282,"motif_visits":0,"csv_ms":99.7491,"graph_ms":144.581,"index_ms":1.027,"enumeration_ms":30.1372,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":34.5659,"total_ms":291.244}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpb018q8ce\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpb018q8ce\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001041\A-0.1-dp.csv 0.06
+{"input_ms":73.0284,"assembly_ms":104.902,"serialize_ms":27.0423,"peak_working_set_bytes":20217856,"tracks":6201,"assigned":20798,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":154642}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001066-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpgzqgky8_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3169584,"nodes":28119,"isolated":0,"maximum_degree":564,"graph_bytes":34016128,"peak_working_set_bytes":49057792,"pairs":4707357,"motif_visits":0,"csv_ms":113.032,"graph_ms":197.123,"index_ms":1.2436,"enumeration_ms":41.9861,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":44.837,"total_ms":366.254}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpgzqgky8_\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpgzqgky8_\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001066\A-0.1-dp.csv 0.06
+{"input_ms":79.6019,"assembly_ms":125.067,"serialize_ms":30.1497,"peak_working_set_bytes":24182784,"tracks":7211,"assigned":24391,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":208794}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001093-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmpyfouytph\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3604857,"nodes":30002,"isolated":0,"maximum_degree":582,"graph_bytes":34047572,"peak_working_set_bytes":50548736,"pairs":5343575,"motif_visits":0,"csv_ms":111.344,"graph_ms":221.966,"index_ms":1.326,"enumeration_ms":46.0537,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":50.4195,"total_ms":395.092}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmpyfouytph\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmpyfouytph\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001093\A-0.1-dp.csv 0.06
+{"input_ms":88.5136,"assembly_ms":171.007,"serialize_ms":35.623,"peak_working_set_bytes":25858048,"tracks":7788,"assigned":26211,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":237434}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001085-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmps99qjkda\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":3210402,"nodes":28351,"isolated":0,"maximum_degree":585,"graph_bytes":34019216,"peak_working_set_bytes":49676288,"pairs":4749132,"motif_visits":0,"csv_ms":119.789,"graph_ms":203.578,"index_ms":1.4877,"enumeration_ms":41.4389,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":45.3914,"total_ms":384.29}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmps99qjkda\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmps99qjkda\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001085\A-0.1-dp.csv 0.06
+{"input_ms":82.7053,"assembly_ms":159.536,"serialize_ms":32.3732,"peak_working_set_bytes":24285184,"tracks":7314,"assigned":24677,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":210948}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001065-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmptme6duxq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2560913,"nodes":25279,"isolated":0,"maximum_degree":470,"graph_bytes":33975600,"peak_working_set_bytes":48971776,"pairs":3798023,"motif_visits":0,"csv_ms":105.122,"graph_ms":169.391,"index_ms":1.2559,"enumeration_ms":35.3063,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":39.4771,"total_ms":322.929}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmptme6duxq\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmptme6duxq\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001065\A-0.1-dp.csv 0.06
+{"input_ms":70.2371,"assembly_ms":99.6091,"serialize_ms":30.3478,"peak_working_set_bytes":21336064,"tracks":6514,"assigned":21965,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":169145}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001004-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp7104ixfx\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":4598440,"nodes":33799,"isolated":0,"maximum_degree":636,"graph_bytes":40554272,"peak_working_set_bytes":85360640,"pairs":6770746,"motif_visits":0,"csv_ms":133.517,"graph_ms":292.221,"index_ms":1.6837,"enumeration_ms":59.3334,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":60.8317,"total_ms":502.77}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp7104ixfx\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp7104ixfx\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001004\A-0.1-dp.csv 0.06
+{"input_ms":98.0603,"assembly_ms":210.349,"serialize_ms":39.1868,"peak_working_set_bytes":30121984,"tracks":8762,"assigned":29532,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":304175}
+exit=0
+> build\phase2-native\Release\trackgraph_phase1.exe build\phase2\data\event000001029-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase2\tmp77m8sfvg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550
+{"edges":2693559,"nodes":26010,"isolated":0,"maximum_degree":526,"graph_bytes":33991108,"peak_working_set_bytes":49348608,"pairs":4026723,"motif_visits":0,"csv_ms":109.885,"graph_ms":168.374,"index_ms":1.1687,"enumeration_ms":35.3091,"triplet_ms":0,"motif_ms":0,"feature_export_ms":0,"export_ms":39.9802,"total_ms":330.841}
+exit=0
+> build\phase2-native\Release\trackgraph_phase2.exe C:\Research\TrackGraph\build\phase2\tmp77m8sfvg\graph\nodes.bin C:\Research\TrackGraph\build\phase2\tmp77m8sfvg\retained.bin dp C:\Research\TrackGraph\build\phase2\standalone-xx41xw4o\event000001029\A-0.1-dp.csv 0.06
+{"input_ms":77.9389,"assembly_ms":116.451,"serialize_ms":29.3816,"peak_working_set_bytes":22044672,"tracks":6743,"assigned":22588,"largest":4,"repeated_layers":0,"oversized":0,"dp_recomputations":178330}
+exit=0
+Initial compiler C1075 (missing namespace brace) fixed before execution. Initial standalone wrapper unpack error fixed; assignment written by that attempt was never used for evaluation.
+Verified 270 measured assignment hashes; all ten standalone primary variants matched. Recovered checkpoints matched exact coefficient fingerprint. Verified 24 figure hashes and formats.
+Final suites: Debug and Release CTest 5/5 each, Python unittest 12/12. 100 small residual-path reference tests and exact joint-optimum counterexample passed.

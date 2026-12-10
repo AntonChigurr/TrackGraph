@@ -1,0 +1,15 @@
+# Barrel track metrics and oracle
+
+Eligible truth particles have a nonzero truth ID and at least two measured volume 8 hits. Eligibility includes missing intermediate layers, repeated hits on the same layer, low momentum and transverse displacements. The denominator is the complete selected barrel hit count of that particle, including hits the builder leaves unassigned. Non-barrel hits are outside the evaluation. Hit and particle IDs are joined as uint64, and simulation labels are loaded only after producing and hashing assignment files.
+
+A track matches a particle when strictly more than half the assigned track hits and strictly more than half the particle's selected hits belong to the intersection. Equal halves fail. Disjoint assignments make that match one-to-one. Efficiency divides matched particles by eligible particles. Fake rate divides unmatched reconstructed groups by all reconstructed groups. Duplicate count is the number of additional tracks with a strict reconstructed majority for the same eligible particle after the first such track, whether or not a match passes completeness. Duplicates can also be fake tracks.
+
+Purity and completeness average the hit overlap fractions separately over matched tracks. Merge rate counts groups containing hits from at least two distinct nonzero particles, independent of whether a dominant particle matches. Noise is counted separately. Fragmentation is the fraction of eligible particles appearing in at least two explicitly assigned tracks. A completely unassigned particle has no hit in any assignment. Coverage divides assigned barrel hits by measured barrel hits. The length histogram counts actual groups, including large components.
+
+Strata include exactly two or three barrel hits, hits on all four layers, truth pT, absolute momentum pseudorapidity, and production displacement hypot(vx,vy) ≥2 mm with a complementary stratum. The cuts are diagnostics and never affect inference. Multiple-hit and missing-layer limitations remain in the main denominator.
+
+## Oracle ladder
+
+A pure path must include at least max(2,floor(barrel truth hit count/2)+1) distinct hits to qualify. Under unrestricted adjacency within each particle, its longest consecutive run of occupied ranks bounds the path and is attainable. Under candidate or filtered edges, propagate longest lengths along true edges in topological order. A particle is oracle-feasible if it meets the required length. Truth particles have disjoint hit sets, so one chosen path for each feasible particle can coexist under this pure path criterion.
+
+Report eligible → topology → input → filtered losses separately. Compare each retained oracle-feasible particle to the actual matches and count feasible particles missed by the assembler. A mixed reconstructed path can meet double-majority despite no pure qualifying path. Matches outside the pure oracle are counted separately. The oracle therefore bounds purely true one-hit-per-layer paths, rather than all possible double-majority predictions or component assignments.

@@ -1,0 +1,7 @@
+# TrackML-style barrel-restricted weighted score
+
+The organizer's score applies strict double majority and sums normalized truth weight from matched intersections. Phase 2 uses the same intersection principle over measured volume 8 hits. Normalize by the total original truth weights of all barrel hits in the event, including unassigned hits. This is equivalent to rescaling barrel weights to sum to one when the denominator is positive. A zero denominator returns null.
+
+For TrackGraph the truth-particle denominator includes its entire barrel track, including unassigned or unrepresentable barrel hits. The predicted-track denominator includes all assigned hits, including noise or contaminating truth labels. Noise particle zero is never eligible for credit. Measured TrackML noise weights are checked as zero. Unassigned hits do not form tracks, and no singleton or artificial tracks are submitted for this evaluation.
+
+This barrel-only weighted fraction is neither the official full-event competition score nor comparable to full-detector published scores. Restricting detector hits changes both particle counts and relative weight normalization. Phase 2 independently checked three synthetic fixtures against the inspected organizer scorer, with expected scores 0.35, 0 and 1. The reference source used for the comparison had SHA-256 83ca2c30215ba02081dde8ef4b7b3c6dbc89f9c527f2ced63b990fc6e5988ab5. These fixtures common to both scorers exclude truth-singleton credit. [Organizer score.py](https://raw.githubusercontent.com/LAL/trackml-library/master/trackml/score.py)

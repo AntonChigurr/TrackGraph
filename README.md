@@ -10,6 +10,8 @@ Phase 0.1 completed real-data validation on the prespecified TrackML development
 
 Phase 1 reached 95.58–96.13% eligible input-edge recall on four internal development events. Sparse motifs improved average precision over the triplet model, but the equal-width geometry control achieved higher average precision and better path preservation. The original validation and locked groups remain unopened. [Paired ablation](docs/PHASE1_ABLATION_REPORT.md) · [Mathematical bridge](docs/CUT_COMPLEX_MATHEMATICAL_BRIDGE.md) · [Research decision](docs/PHASE1_RESEARCH_DECISION.md)
 
+Phase 2 produces explicit, truth-free hit-to-track assignments. Its frozen geometry model and DAG-DP operating point reached 20.47% macro barrel efficiency and a barrel-weighted score of 0.21229 on ten fresh development events. [Track experiment](docs/PHASE2_EXPERIMENT_REPORT.md) · [Reproduction](docs/PHASE2_TRACK_REPRESENTATION.md) · [Research decision](docs/PHASE2_RESEARCH_DECISION.md)
+
 ```text
 trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-
 ```

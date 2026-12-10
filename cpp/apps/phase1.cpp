@@ -43,7 +43,8 @@ int main(int argc, char** argv) try {
     const std::filesystem::path dir(argv[3]);
     if (!std::filesystem::create_directory(dir)) throw std::runtime_error("output directory already exists");
     const std::string backend(argv[4]), features(argv[5]);
-    if ((backend != "indexed" && backend != "brute") || (features != "0" && features != "1")) {
+    if ((backend != "indexed" && backend != "brute") ||
+        (features != "0" && features != "1" && features != "2")) {
         throw std::invalid_argument("invalid backend or feature switch");
     }
     const auto max_edges = std::stoull(argv[6]);
@@ -77,7 +78,7 @@ int main(int argc, char** argv) try {
     const double export_ms = elapsed(export_start);
     double motif_ms = 0, triplet_ms = 0, feature_export_ms = 0;
     std::uint64_t visits = 0;
-    if (features == "1") {
+    if (features != "0") {
         auto start = Clock::now();
         {
             const auto triplets = triplet_features(hits, graph.edges, std::stoull(argv[8]));
@@ -88,8 +89,8 @@ int main(int argc, char** argv) try {
             stream.close();
             feature_export_ms += elapsed(start);
         }
-        start = Clock::now();
-        {
+        if (features == "1") {
+            start = Clock::now();
             const auto motifs = count_motifs(graph.ranks, graph.edges, std::stoull(argv[7]));
             motif_ms = elapsed(start);
             visits = motifs.visits;

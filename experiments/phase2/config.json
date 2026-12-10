@@ -1,0 +1,50 @@
+{
+  "seed": 194713,
+  "model_checkpoint": "acab971cf1fac49046f786ee838a5f917cfab0ac",
+  "previous_exposure": [
+    "event000001071",
+    "event000001074",
+    "event000001040",
+    "event000001095",
+    "event000001046",
+    "event000001080",
+    "event000001036",
+    "event000001056",
+    "event000001015",
+    "event000001032"
+  ],
+  "tune": "event000001080",
+  "evaluation": [
+    "event000001062",
+    "event000001089",
+    "event000001008",
+    "event000001041",
+    "event000001066",
+    "event000001093",
+    "event000001085",
+    "event000001065",
+    "event000001004",
+    "event000001029"
+  ],
+  "graph": "longitudinal",
+  "models": [
+    "A",
+    "B",
+    "C_plus"
+  ],
+  "algorithms": [
+    "components",
+    "greedy",
+    "dp"
+  ],
+  "budgets": [
+    0.01,
+    0.025,
+    0.1
+  ],
+  "link_bonus": 0.15,
+  "start_penalty": 0.03,
+  "end_penalty": 0.03,
+  "max_edges": 5000000,
+  "timeout_seconds": 480
+}
