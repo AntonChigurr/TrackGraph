@@ -11,3 +11,5 @@ Phase 3 tests observable physical scores, hit-disjoint local exchanges and bound
 Phase 4 isolates independent edge, contextual triplet and directed interaction-network rankings while preserving physical utility and hit-disjoint selection. Use paired tracking outcomes, pure-path survival and observed work to evaluate the fixed and adaptive budgets.
 
 Further research requires explicit approval. Preserve the negative topology result and original holdout boundaries.
+
+Phase 5 evaluates learned marginal-recovery surrogates, empirical residual normalization, and conventional adaptive allocation under event-specific emission quotas. Keep the strongest contextual baselines and isolate seed recovery as a secondary experiment. Reserve twelve development events for subsequent studies.

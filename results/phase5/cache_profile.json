@@ -1,0 +1,9 @@
+{
+  "event": "event000001080",
+  "depth": 4,
+  "uncached_contexts": 490613,
+  "unique_contexts": 198102,
+  "uncached_ms": 319.97679999039974,
+  "cached_ms": 139.056600004551,
+  "scope": "feature calculation, scoring and cache gather on already selected three-hit prefixes"
+}

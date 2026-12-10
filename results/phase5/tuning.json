@@ -1,0 +1,502 @@
+[
+  {
+    "event": "event000001080",
+    "model": "geometry",
+    "load_ms": 127.805,
+    "graph_ms": 221.866,
+    "graph_export_ms": 52.6763,
+    "feature_ms": 2418.678500063834,
+    "edge_scoring_ms": 130.88399996922817,
+    "edge_filter_ms": 656.3672000047518,
+    "graph_memory_bytes": 34036992,
+    "native_peak_bytes": 49512448,
+    "candidate_edges": 3470777,
+    "pairs": 5164067,
+    "base_ms": 3643.3007000014186,
+    "starts": 61616,
+    "length3": 109606,
+    "length4": 153442,
+    "expanded_states": 88646,
+    "context_evaluations": 840031,
+    "model_batches": 0,
+    "unspent": 0,
+    "candidates": 324664,
+    "generation_ms": 978.3058000029996,
+    "physics_ms": 255.14360000670422,
+    "selection_ms": 2286.448400001973,
+    "physics_evaluations": 324664,
+    "post_graph_ms": 3563.513300003251,
+    "wall_inference_ms": 7206.817600002978,
+    "python_peak_bytes": 1043619840,
+    "tracks": 7527,
+    "matched_particles": 2432,
+    "eligible_particles": 6315,
+    "efficiency": 0.3851148060174188,
+    "fake_tracks": 5095,
+    "fake_rate": 0.67689650591205,
+    "duplicate_tracks": 128,
+    "duplicate_rate": 0.01700544705726053,
+    "track_purity": 0.9642269736842105,
+    "track_completeness": 0.7903420661027569,
+    "merge_tracks": 4408,
+    "merge_rate": 0.5856250830344094,
+    "fragmented_particles": 4166,
+    "fragmentation_rate": 0.6596991290577989,
+    "assigned_hits": 21915,
+    "unassigned_hits": 7581,
+    "unassigned_particles": 249,
+    "hit_coverage": 0.7429820992676973,
+    "assigned_noise": 1420,
+    "barrel_score": 0.3862227658887986,
+    "barrel_weight": 0.37571728289000006,
+    "length_histogram": {
+      "2": 2670,
+      "3": 2853,
+      "4": 2004
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 126,
+        "efficiency": 0.13347457627118645
+      },
+      "three_hits": {
+        "eligible": 913,
+        "matched": 358,
+        "efficiency": 0.39211391018619934
+      },
+      "four_layers": {
+        "eligible": 3743,
+        "matched": 1762,
+        "efficiency": 0.4707453913972749
+      },
+      "pt_lt_0.5": {
+        "eligible": 3469,
+        "matched": 500,
+        "efficiency": 0.14413375612568463
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2623,
+        "matched": 1734,
+        "efficiency": 0.6610751048417842
+      },
+      "pt_ge_2": {
+        "eligible": 223,
+        "matched": 198,
+        "efficiency": 0.8878923766816144
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2536,
+        "matched": 919,
+        "efficiency": 0.36238170347003157
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2270,
+        "matched": 1120,
+        "efficiency": 0.4933920704845815
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1509,
+        "matched": 393,
+        "efficiency": 0.26043737574552683
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 775,
+        "matched": 107,
+        "efficiency": 0.13806451612903226
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5540,
+        "matched": 2325,
+        "efficiency": 0.4196750902527076
+      }
+    },
+    "pure_paths": [
+      11217,
+      6831,
+      2721
+    ],
+    "pool_particles": 3154,
+    "positive_pool_particles": 3125,
+    "tracks_by_length": [
+      2670,
+      2853,
+      2004
+    ]
+  },
+  {
+    "event": "event000001080",
+    "model": "M2",
+    "load_ms": 108.457,
+    "graph_ms": 218.513,
+    "graph_export_ms": 52.9578,
+    "feature_ms": 2428.0139000038616,
+    "edge_scoring_ms": 142.81970002048183,
+    "edge_filter_ms": 660.2532999968389,
+    "graph_memory_bytes": 34036992,
+    "native_peak_bytes": 50040832,
+    "candidate_edges": 3470777,
+    "pairs": 5164067,
+    "base_ms": 3648.505799996201,
+    "starts": 61616,
+    "length3": 109606,
+    "length4": 153571,
+    "expanded_states": 88696,
+    "context_evaluations": 840452,
+    "model_batches": 206,
+    "unspent": 0,
+    "candidates": 324793,
+    "generation_ms": 1073.6575000046287,
+    "physics_ms": 261.55009999638423,
+    "selection_ms": 2280.952100001741,
+    "physics_evaluations": 324793,
+    "post_graph_ms": 3661.3714000122854,
+    "wall_inference_ms": 7309.880400003749,
+    "python_peak_bytes": 1073229824,
+    "tracks": 7546,
+    "matched_particles": 2459,
+    "eligible_particles": 6315,
+    "efficiency": 0.38939034045922405,
+    "fake_tracks": 5087,
+    "fake_rate": 0.6741319904585211,
+    "duplicate_tracks": 127,
+    "duplicate_rate": 0.01683010866684336,
+    "track_purity": 0.9642469838687813,
+    "track_completeness": 0.7885009392126106,
+    "merge_tracks": 4393,
+    "merge_rate": 0.5821627352239597,
+    "fragmented_particles": 4165,
+    "fragmentation_rate": 0.6595407759303247,
+    "assigned_hits": 21922,
+    "unassigned_hits": 7574,
+    "unassigned_particles": 248,
+    "hit_coverage": 0.7432194195823163,
+    "assigned_noise": 1400,
+    "barrel_score": 0.3878398710039174,
+    "barrel_weight": 0.37571728289000006,
+    "length_histogram": {
+      "2": 2742,
+      "3": 2778,
+      "4": 2026
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 125,
+        "efficiency": 0.13241525423728814
+      },
+      "three_hits": {
+        "eligible": 913,
+        "matched": 355,
+        "efficiency": 0.3888280394304491
+      },
+      "four_layers": {
+        "eligible": 3743,
+        "matched": 1793,
+        "efficiency": 0.47902751803366284
+      },
+      "pt_lt_0.5": {
+        "eligible": 3469,
+        "matched": 525,
+        "efficiency": 0.15134044393196885
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2623,
+        "matched": 1736,
+        "efficiency": 0.6618375905451773
+      },
+      "pt_ge_2": {
+        "eligible": 223,
+        "matched": 198,
+        "efficiency": 0.8878923766816144
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2536,
+        "matched": 936,
+        "efficiency": 0.36908517350157727
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2270,
+        "matched": 1130,
+        "efficiency": 0.4977973568281938
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1509,
+        "matched": 393,
+        "efficiency": 0.26043737574552683
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 775,
+        "matched": 104,
+        "efficiency": 0.13419354838709677
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5540,
+        "matched": 2355,
+        "efficiency": 0.4250902527075812
+      }
+    },
+    "pure_paths": [
+      11217,
+      6818,
+      2706
+    ],
+    "pool_particles": 3155,
+    "positive_pool_particles": 3126,
+    "tracks_by_length": [
+      2742,
+      2778,
+      2026
+    ]
+  },
+  {
+    "event": "event000001062",
+    "model": "geometry",
+    "load_ms": 84.3915,
+    "graph_ms": 77.6848,
+    "graph_export_ms": 31.0397,
+    "feature_ms": 874.4250999880023,
+    "edge_scoring_ms": 54.380300018237904,
+    "edge_filter_ms": 223.7602999957744,
+    "graph_memory_bytes": 17085572,
+    "native_peak_bytes": 29229056,
+    "candidate_edges": 1228224,
+    "pairs": 1849202,
+    "base_ms": 1371.995199995581,
+    "starts": 35490,
+    "length3": 63047,
+    "length4": 87593,
+    "expanded_states": 51039,
+    "context_evaluations": 424487,
+    "model_batches": 0,
+    "unspent": 0,
+    "candidates": 186130,
+    "generation_ms": 447.1770999953151,
+    "physics_ms": 127.5446999934502,
+    "selection_ms": 1108.7148999940837,
+    "physics_evaluations": 186130,
+    "post_graph_ms": 1711.5667000034591,
+    "wall_inference_ms": 3083.56559999811,
+    "python_peak_bytes": 1073229824,
+    "tracks": 4427,
+    "matched_particles": 1661,
+    "eligible_particles": 3543,
+    "efficiency": 0.4688117414620378,
+    "fake_tracks": 2766,
+    "fake_rate": 0.6248023492206912,
+    "duplicate_tracks": 116,
+    "duplicate_rate": 0.026202846171222045,
+    "track_purity": 0.981085691350592,
+    "track_completeness": 0.8111335684183365,
+    "merge_tracks": 1930,
+    "merge_rate": 0.43596114750395304,
+    "fragmented_particles": 2011,
+    "fragmentation_rate": 0.5675980807225515,
+    "assigned_hits": 12762,
+    "unassigned_hits": 4844,
+    "unassigned_particles": 166,
+    "hit_coverage": 0.7248665227763262,
+    "assigned_noise": 1248,
+    "barrel_score": 0.44029085920197325,
+    "barrel_weight": 0.36204985947,
+    "length_histogram": {
+      "2": 1658,
+      "3": 1630,
+      "4": 1139
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 554,
+        "matched": 125,
+        "efficiency": 0.22563176895306858
+      },
+      "three_hits": {
+        "eligible": 488,
+        "matched": 226,
+        "efficiency": 0.46311475409836067
+      },
+      "four_layers": {
+        "eligible": 2113,
+        "matched": 1177,
+        "efficiency": 0.5570279223852342
+      },
+      "pt_lt_0.5": {
+        "eligible": 2054,
+        "matched": 522,
+        "efficiency": 0.25413826679649465
+      },
+      "pt_0.5_to_2": {
+        "eligible": 1405,
+        "matched": 1067,
+        "efficiency": 0.7594306049822064
+      },
+      "pt_ge_2": {
+        "eligible": 84,
+        "matched": 72,
+        "efficiency": 0.8571428571428571
+      },
+      "abs_eta_lt_1": {
+        "eligible": 1425,
+        "matched": 638,
+        "efficiency": 0.447719298245614
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 1307,
+        "matched": 761,
+        "efficiency": 0.5822494261667942
+      },
+      "abs_eta_ge_2": {
+        "eligible": 811,
+        "matched": 262,
+        "efficiency": 0.32305795314426633
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 481,
+        "matched": 82,
+        "efficiency": 0.1704781704781705
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 3062,
+        "matched": 1579,
+        "efficiency": 0.515676028739386
+      }
+    },
+    "pure_paths": [
+      7622,
+      4880,
+      2116
+    ],
+    "pool_particles": 2127,
+    "positive_pool_particles": 2071,
+    "tracks_by_length": [
+      1658,
+      1630,
+      1139
+    ]
+  },
+  {
+    "event": "event000001062",
+    "model": "M2",
+    "load_ms": 90.8212,
+    "graph_ms": 79.5758,
+    "graph_export_ms": 29.3065,
+    "feature_ms": 874.1527000092901,
+    "edge_scoring_ms": 41.83140001259744,
+    "edge_filter_ms": 233.1121000024723,
+    "graph_memory_bytes": 17085572,
+    "native_peak_bytes": 29470720,
+    "candidate_edges": 1228224,
+    "pairs": 1849202,
+    "base_ms": 1376.4281000039773,
+    "starts": 35490,
+    "length3": 63047,
+    "length4": 87680,
+    "expanded_states": 51076,
+    "context_evaluations": 424753,
+    "model_batches": 104,
+    "unspent": 0,
+    "candidates": 186217,
+    "generation_ms": 575.9127000055742,
+    "physics_ms": 130.2356999949552,
+    "selection_ms": 1054.86839999503,
+    "physics_evaluations": 186217,
+    "post_graph_ms": 1791.9043000001693,
+    "wall_inference_ms": 3168.336500006262,
+    "python_peak_bytes": 1073229824,
+    "tracks": 4450,
+    "matched_particles": 1669,
+    "eligible_particles": 3543,
+    "efficiency": 0.47106971493084954,
+    "fake_tracks": 2781,
+    "fake_rate": 0.6249438202247191,
+    "duplicate_tracks": 105,
+    "duplicate_rate": 0.02359550561797753,
+    "track_purity": 0.981925304573597,
+    "track_completeness": 0.8098119775171901,
+    "merge_tracks": 1938,
+    "merge_rate": 0.43550561797752807,
+    "fragmented_particles": 2026,
+    "fragmentation_rate": 0.5718317809765735,
+    "assigned_hits": 12778,
+    "unassigned_hits": 4828,
+    "unassigned_particles": 168,
+    "hit_coverage": 0.7257753038736794,
+    "assigned_noise": 1236,
+    "barrel_score": 0.4414948134602019,
+    "barrel_weight": 0.36204985947,
+    "length_histogram": {
+      "2": 1725,
+      "3": 1572,
+      "4": 1153
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 554,
+        "matched": 119,
+        "efficiency": 0.2148014440433213
+      },
+      "three_hits": {
+        "eligible": 488,
+        "matched": 225,
+        "efficiency": 0.4610655737704918
+      },
+      "four_layers": {
+        "eligible": 2113,
+        "matched": 1195,
+        "efficiency": 0.5655466161855183
+      },
+      "pt_lt_0.5": {
+        "eligible": 2054,
+        "matched": 534,
+        "efficiency": 0.2599805258033106
+      },
+      "pt_0.5_to_2": {
+        "eligible": 1405,
+        "matched": 1064,
+        "efficiency": 0.7572953736654804
+      },
+      "pt_ge_2": {
+        "eligible": 84,
+        "matched": 71,
+        "efficiency": 0.8452380952380952
+      },
+      "abs_eta_lt_1": {
+        "eligible": 1425,
+        "matched": 649,
+        "efficiency": 0.4554385964912281
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 1307,
+        "matched": 760,
+        "efficiency": 0.5814843152257078
+      },
+      "abs_eta_ge_2": {
+        "eligible": 811,
+        "matched": 260,
+        "efficiency": 0.3205918618988903
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 481,
+        "matched": 83,
+        "efficiency": 0.17255717255717257
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 3062,
+        "matched": 1586,
+        "efficiency": 0.5179621162638798
+      }
+    },
+    "pure_paths": [
+      7622,
+      4878,
+      2126
+    ],
+    "pool_particles": 2124,
+    "positive_pool_particles": 2068,
+    "tracks_by_length": [
+      1725,
+      1572,
+      1153
+    ]
+  }
+]

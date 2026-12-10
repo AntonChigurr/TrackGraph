@@ -1,0 +1,13 @@
+# Competitor benchmark preparation
+
+| Competitor | Public materials and rights | Inputs and laptop feasibility |
+|---|---|---|
+| Mikado family | Gorbunov's public MIT combinatorial tracker has source, geometry and magnetic-field tables. Verify the exact throughput source revision separately | CPU C++ and Make. Its historic system used 8 GB RAM. ROOT supports analysis and is removable from inference according to the README. No neural checkpoints. Local CPU pilot is feasible after adapting the harness. |
+| FASTrack | Emeliyanov's MIT repository contains C++, module connections, documentation and a CodaLab wrapper | GNU Make produces a Linux shared library. Use a verified local Linux toolchain or port after approval. No neural checkpoint. Its TrackML hit and geometry inputs are available locally. |
+| ACTS | Public MPL-2.0 C++ toolkit and official CKF/GNN API documentation | Pin release, detector geometry, field, propagation and material settings. CKF is a CPU candidate with release-specific build dependencies. Its input geometry adapter is required for this comparison. |
+| ACORN | Public GNN4ITk project and runnable training framework. Check the exact GitLab revision, license and per-model weights before installation | Pin graph construction and data schema, checkpoint, segmentation and target detector. Use region-scale CPU inference to establish compatibility. Full training has unknown suitability under 6 GB VRAM. |
+| HEPTv2 | Public paper and repository landing page document performance. A reproducible public weight download and its license were not verified | Paper timings use A100. Verify code, dependencies, weights, feature preprocessing and actual RTX 4050 peak memory locally before a benchmark. |
+
+[Mikado-family implementation](https://github.com/sgorbuno/TrackML_CombinatorialTracker) · [FASTrack](https://github.com/demelian/fastrack) · [ACTS source](https://github.com/acts-project/acts) · [ACORN](https://gitlab.cern.ch/gnn4itkteam/acorn) · [HEPTv2 source](https://github.com/Graph-COM/HEPTv2)
+
+Use all competitors on the same measured-hit scope, event IDs, matching policy, weights, overlapping-track handling and allowed input features. Report barrel and full-detector studies under separate protocols. Pin CPU threads, native precision, GPU synchronization and transfer inclusion. Validate assignments then record cold and warm runs. An adapter may be needed to preserve a program's expected full detector context. Report if it changes the evaluated task. No competitor runtime or hardware usage is claimed without actually running it. This phase downloaded no competitor dependencies or models.

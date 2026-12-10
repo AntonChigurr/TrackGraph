@@ -1,0 +1,19 @@
+{
+  "training": ["event000001071","event000001074","event000001040"],
+  "tuning": ["event000001080","event000001062"],
+  "evaluation": ["event000001082","event000001084","event000001072","event000001031","event000001033","event000001025","event000001027","event000001049"],
+  "replay": ["event000001099","event000001021"],
+  "seed": 194713,
+  "budgets": [0.5, 0.75, 1.0],
+  "candidate_limit": 800000,
+  "context_limit": 5000000,
+  "fit_rows_per_event": 120000,
+  "ridge": 0.01,
+  "covariance_shrinkage": 0.2,
+  "score_gain": 0.01,
+  "noninferiority": 0.003,
+  "max_work_ratio": 1.10,
+  "max_runtime_ratio": 1.15,
+  "reduced_work_ratio": 0.75,
+  "reduced_runtime_ratio": 0.90
+}

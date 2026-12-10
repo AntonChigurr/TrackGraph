@@ -1,0 +1,37 @@
+# TrackGraph scientific figures
+
+These figures summarize experiments on simulated TrackML collisions. The Kaggle listing puts dataset use under its competition rules. The new gallery uses derived aggregate measurements. Per-hit coordinates, truth exports and reconstructed hit assignments stay local. Plots of Phase 5 trajectories use medians and interquartile ranges across reconstructed tracks. Historical figures remain at their original checkpoint locations. [TrackML data and terms](https://www.kaggle.com/competitions/trackml-particle-identification/data) · [TrackML organizers](https://sites.google.com/site/trackmlparticle/dataset)
+
+## Phase 0 — Graph construction
+
+- [Recall versus purity (PNG)](figures/phase0/recall_purity.png) · [SVG](figures/phase0/recall_purity.svg)
+- [Construction runtime (PNG)](figures/phase0/runtime.png) · [SVG](figures/phase0/runtime.svg)
+
+## Phase 1 — Geometry and topology
+
+- [Feature ablation (PNG)](figures/phase1/ablation.png) · [SVG](figures/phase1/ablation.svg)
+- [Connectivity across budgets (PNG)](figures/phase1/connectivity_budget.png) · [SVG](figures/phase1/connectivity_budget.svg)
+
+## Phase 2 — Track assembly
+
+- [Efficiency versus pT (PNG)](figures/phase2/efficiency_pt.png) · [SVG](figures/phase2/efficiency_pt.svg)
+- [Fake rate across budgets (PNG)](figures/phase2/fake_budget.png) · [SVG](figures/phase2/fake_budget.svg)
+
+## Phase 3 — Physical scoring
+
+- [Barrel score (PNG)](figures/phase3/barrel_score.png) · [SVG](figures/phase3/barrel_score.svg)
+- [Optimization objective versus score (PNG)](figures/phase3/objective_vs_score.png) · [SVG](figures/phase3/objective_vs_score.svg)
+
+## Phase 4 — Contextual continuation
+
+- [Continuation ranking (PNG)](../results/phase4/figures/continuation_ranks.png) · [SVG](../results/phase4/figures/continuation_ranks.svg)
+- [Ablation and compute (PNG)](../results/phase4/figures/ablation_and_cost.png) · [SVG](../results/phase4/figures/ablation_and_cost.svg)
+
+## Phase 5 — Budget allocation
+
+- [Recovery and score versus budget (PNG)](../results/phase5/figures/recovery_budget.png) · [SVG](../results/phase5/figures/recovery_budget.svg)
+- [Score, latency and fake-rate trade-offs (PNG)](../results/phase5/figures/quality_and_cost.png) · [SVG](../results/phase5/figures/quality_and_cost.svg)
+- [Fixed and adaptive branching, redundancy (PNG)](../results/phase5/figures/branching_and_redundancy.png) · [SVG](../results/phase5/figures/branching_and_redundancy.svg)
+- [Seed recovery and memory (PNG)](../results/phase5/figures/seed_and_memory.png) · [SVG](../results/phase5/figures/seed_and_memory.svg)
+- [Empirical normalized residuals (PNG)](../results/phase5/figures/normalized_residuals.png) · [SVG](../results/phase5/figures/normalized_residuals.svg)
+- [Aggregate reconstructed XY and RZ profiles (PNG)](../results/phase5/figures/trajectory_profiles.png) · [SVG](../results/phase5/figures/trajectory_profiles.svg)

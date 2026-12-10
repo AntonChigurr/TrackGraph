@@ -16,6 +16,12 @@ Phase 3 evaluated physics-scored candidates, local conflict repair and bounded e
 
 Phase 4 evaluates learned continuation ranking against the Phase 3 physics-greedy baseline under bounded candidate generation. [Phase 4 experiment](docs/PHASE4_EXPERIMENT_REPORT.md) · [Reproduction](docs/PHASE4_TRAINING_PROTOCOL.md) · [Research decision](docs/PHASE4_RESEARCH_DECISION.md)
 
+Phase 5 compares allocation policies under event-specific budgets and measures losses from seeding through track selection. [Phase 5 experiment](docs/PHASE5_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE5_RESEARCH_DECISION.md) · [Scientific figure gallery](docs/FIGURES.md)
+
+![Phase 5 paired reconstruction quality across measured candidate budgets](results/phase5/figures/recovery_budget.png)
+
+![Phase 4 continuation rank and recall across budgets](results/phase4/figures/continuation_ranks.png)
+
 ```text
 trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-
 ```

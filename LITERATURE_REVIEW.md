@@ -1,5 +1,7 @@
 # Targeted literature review
 
+[Phase 5 literature and novelty matrix](docs/PHASE5_LITERATURE_AND_NOVELTY.md) compares uncertainty-aware branching, allocated search, resource-efficient tracking and structured learning.
+
 [Phase 4 targeted review](docs/PHASE4_LITERATURE_REVIEW.md) covers Exa.TrkX, GNN4ITk Walkthrough and ACORN, triplet tracking, grouped ranking, ACTS ambiguity resolution and object condensation.
 
 The [TrackML organizers](https://sites.google.com/site/trackmlparticle/home) describe the accuracy and throughput phases. The [official challenge](https://www.kaggle.com/competitions/trackml-particle-identification) uses simulated collisions. Its [organizer utilities](https://github.com/LAL/trackml-library) document CSV structure and implement weighted bidirectional-majority scoring. The [organizer presentation](https://indico.stfc.ac.uk/event/46/attachments/184/273/TheTrackML_Seminar_RAL.pdf) distinguishes pixel and strip regions and describes a non-uniform field model. A single constant B therefore serves only the idealized helix derivation.

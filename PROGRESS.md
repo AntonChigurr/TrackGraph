@@ -8,3 +8,5 @@
 2026-12-10. Phase 3 completed all ten fresh internal events, bounded exact comparisons and truth-free timed replays. The physics-scored candidate pool substantially improved barrel reconstruction. Local repair improved objective value while lowering mean barrel score relative to the same-pool greedy builder.
 
 2026-12-11. Phase 4 completed ten fresh internal events. The selected learned contextual triplet ranker improved B3 barrel score by 0.02406 across all ten pairs. Contextual geometry captured most of the gain. Original holdouts remain unopened. [Experiment](docs/PHASE4_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE4_RESEARCH_DECISION.md)
+
+2026-12-11. Phase 5 completed eight fresh paired events. Full BCPAL fell 0.00312 below fixed M2. Halving extension quotas reduced generated work and narrowly missed the CPU latency criterion. The seed lookahead improved M2 by 0.02146 at higher contextual work. [Experiment](docs/PHASE5_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE5_RESEARCH_DECISION.md)
