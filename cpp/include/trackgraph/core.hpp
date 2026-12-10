@@ -4,6 +4,7 @@
 #include <filesystem>
 #include <map>
 #include <optional>
+#include <span>
 #include <vector>
 
 namespace trackgraph {
@@ -41,6 +42,6 @@ Event load_hits(const std::filesystem::path&);
 Geometry load_geometry(const std::filesystem::path&);
 double wrap_phi(double);
 Position cylindrical(double, double, double);
-Graph build(const Event&, const Geometry&, Cuts, Backend);
+Graph build(const Event&, const Geometry&, Cuts, Backend, std::span<const Cuts> pair_cuts = {});
 Stats validate(const Event&, const Graph&);
 }

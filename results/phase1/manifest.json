@@ -1,0 +1,45 @@
+{
+  "phase": 1,
+  "config_sha256": "f5c707c4d805b918ffe3ac8212c1fc9c5817c44b0573aadaf0b7321f33fe08f5",
+  "protocol_sha256": "dc0c7d02a2e39e0b2b4a4a8d64c87c772efdad3d6b46ba5f449d736bdfd8b006",
+  "frozen_model_sha256": "835ac9ac706f05ab8f31264acd85934e844fab4d468b27f91fe42f5aeb714359",
+  "exe_sha256": "36fec150441fc0adb7e01bad3cfa0b393db8657fbb7c7932f63b5e80d9502831",
+  "split_sha256": "6a7c99982815f5ae8d10e563b4834f738d7a4fb92799b067a574f85f58337f4b",
+  "acquisition_sha256": "95949e4c1e391c2ac3100534008001ef6c5e88242b595d9b4f9bc18065a6f0a6",
+  "geometry_sha256": "e01684d65c088794618b916655f989dae6f099de4ecc7a462987e97b4037639a",
+  "threads": 1,
+  "internal_events": [
+    "event000001036",
+    "event000001056",
+    "event000001015",
+    "event000001032"
+  ],
+  "commands": [
+    "python -m trackgraph.phase1 fit --exe C:\\Research\\TrackGraph\\build\\vscode\\Release\\trackgraph_phase1.exe",
+    "python -m trackgraph.phase1 evaluate --exe C:\\Research\\TrackGraph\\build\\vscode\\Release\\trackgraph_phase1.exe"
+  ],
+  "figures": {
+    "high_recall.png": "db0d10bb1898dfc42786fdd0db9d53d881fda4fe8bc15945f148bb0872260d25",
+    "high_recall.svg": "9cdaa92eab8bcb184bfa6b84c4364df98174c9c7a5e14dbbb29f5542ddab6a91",
+    "motif_labels.png": "4bd1e7297320b0746581c9cad2cd46d0867d654a59e33072bc4bbfad89fadd23",
+    "motif_labels.svg": "b5747a509a6d094dcf958e415ee155cd7df2245ac4b20601f05a6e5f9f977808",
+    "triplet_labels.png": "7531a4f208fa4e1413e40a55b22c3e43329e9bb3cdb35eebd5a2a3a5ca31d4c5",
+    "triplet_labels.svg": "cbe762901cec608435b35394dd62dfb22be8cc67faee3cda929a1c719756bcd7",
+    "vertex_cycles.png": "6cf903b7912685155ac1e03a4d0f8a0cda83fa2b783e14c86bbee5962a062fd4",
+    "vertex_cycles.svg": "a0c8a41946ca265fdbe65d7f1cffb5add00ce78dbe83409c4c757953327b5957",
+    "competing_paths.png": "4f9c654074199419acce83b5598eae3be0c66132f7a0bce38c15667883377b48",
+    "competing_paths.svg": "0f10cbfbfece776024779091927e0b6498d8ff7a0e0ba9755f63d6a6ed9bd033",
+    "precision_recall.png": "d0702f1658252fbe409b09c5c62495e4ba62958325b67a5826258c3b3ed70b86",
+    "precision_recall.svg": "a96fa3737921dce48312e0863909958736fc838e4e3a751f915fc42b2c5cd96e",
+    "edge_budget.png": "ea831d92d4b26c26f800a660841b3fff65754dd9a015a2e870e8153b4994552d",
+    "edge_budget.svg": "e8d91d670b6e95a13647c71c011fd56e900edcb1192c4de94b36ae02d35ed585",
+    "connectivity_budget.png": "405a702456acddd48218565ad138bbccfa1aae2a2cf3324c416f060f13e20e14",
+    "connectivity_budget.svg": "a67be5d6f98cf79330b648eb459896a45e66633601161d03ec593c501f5a00e8",
+    "ablation.png": "4d7b29c74a7cc4527cd158aba961986f62fbb95b86c5ee167fbdeffe26e405ae",
+    "ablation.svg": "8173b9e8b687485db628f21d28f58ddd81ff0dfef02b5915eae9b8b8faf5084f",
+    "runtime.png": "c43d930aac406e28aa086180ef55f094e0411ac329961e1298e7e844623cfe47",
+    "runtime.svg": "a0793de22cb5b830577740baf56eda3794f7ef75bbddc6ebb01744df1fbab145",
+    "memory.png": "114d2fd77b9b143315e505c2c2fbeb7c065964a46bb99d51fbd18ee5182aa9b4",
+    "memory.svg": "56f99c3fa4856bb8853bd7f203f5c49b4513c2c51e3e844c563eb9b0d5571125"
+  }
+}

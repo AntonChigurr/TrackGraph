@@ -1,0 +1,9 @@
+# Phase 1 research decision
+
+**Engineering: COMPLETE.** The selected adjacent-layer geometry reached at least 95% eligible input recall on each of four internal development events at 2.12–3.57 million edges within the frozen 5-million-edge, 10-billion-visit and per-child timeout budgets. It met exact full-event brute-force equality on the prespecified reference event. All five models completed on the same four input candidate graphs. The 95% target applies to candidate generation. Additional filtering trades recall for edge volume.
+
+**Topology: NO_ADDITIONAL_VALUE under the tested controls and budget.** D raised macro AP by 0.009275 relative to C, but fell 0.005304 below equal-width conventional C+. At matched 10% retained edges, D also lost 13, 10, 31 and 13 four-layer paths relative to C on the paired events. Against C+, D had lower recall and fewer surviving paths on all four. Exact motif time ranged from 2.54 to 9.66 s across the two measurements. The gain over C on this sample falls short of the preregistered criteria against the stronger control.
+
+The 3-cut bridge remains a valid elementary counting result under triangle-freeness. These four events establish feasibility evidence, with no novelty or population-level conclusion. They do not exclude other feature families, filtered graphs or training objectives. The earlier wide-only selection under a stricter motif work cap is preserved alongside the final development sweep. Both show where resource constraints affect the research question.
+
+If approved for further work, prioritize conventional geometry and connectivity-aware pruning with clustered uncertainty on a broader development sample. A useful residual topology question is whether geometry-conditioned motifs on a much smaller prefiltered graph improve path survival beyond the conventional control at matched compute and edge budgets. Defer a GNN or homology engine until there is additional evidence. Phase 2 remains unopened.

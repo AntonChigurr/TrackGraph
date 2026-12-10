@@ -17,3 +17,5 @@ access_token
 /results/**/*.edges.csv
 /results/phase0/figures/*.png
 /results/phase0/figures/*.svg
+/results/phase1/figures/*.png
+/results/phase1/figures/*.svg

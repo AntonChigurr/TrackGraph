@@ -1,0 +1,86 @@
+{
+  "seed": 194713,
+  "fit": [
+    "event000001071",
+    "event000001074",
+    "event000001040",
+    "event000001095",
+    "event000001046"
+  ],
+  "tune": "event000001080",
+  "evaluation": [
+    "event000001036",
+    "event000001056",
+    "event000001015",
+    "event000001032"
+  ],
+  "max_edges": 5000000,
+  "max_motif_visits": 3200000000,
+  "timeout_seconds": 480,
+  "triplet_neighbors": 8,
+  "min_dr_mm": 0.000001,
+  "target_recall": 0.95,
+  "l2": 0.006,
+  "sample_per_class": 12000,
+  "budgets": [
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "primary_budget": 0.1,
+  "cuts": [
+    {
+      "name": "wide",
+      "slope": [
+        0.0012,
+        0.0012,
+        0.0012
+      ],
+      "z0": [
+        250,
+        250,
+        250
+      ]
+    },
+    {
+      "name": "extended",
+      "slope": [
+        0.0028,
+        0.0028,
+        0.0028
+      ],
+      "z0": [
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "name": "asymmetric",
+      "slope": [
+        0.0048,
+        0.0034,
+        0.0025
+      ],
+      "z0": [
+        610,
+        540,
+        510
+      ]
+    },
+    {
+      "name": "displaced",
+      "slope": [
+        0.0054,
+        0.004,
+        0.003
+      ],
+      "z0": [
+        750,
+        650,
+        590
+      ]
+    }
+  ]
+}

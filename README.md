@@ -1,12 +1,14 @@
 # TrackGraph
 
-Physics-Informed Graph Learning for Efficient Charged Particle Track Reconstruction.
+Algebraic Topology-Guided Graph Sparsification for Charged Particle Track Reconstruction.
 
 Phase 0 implements a single-threaded C++20 graph constructor for the inner pixel barrel of the simulated TrackML detector. The CLI uses hit measurements and detector metadata. Independent Python tooling inventories the training sample, freezes an event-level split, audits data, evaluates graphs and produces figures.
 
 Phase 0.1 completed real-data validation on the prespecified TrackML development event. Both backends produced identical canonical edges across all three frozen cuts. The reference cut retained 45.72% of eligible truth edges at 3.54% edge purity. The report records full-event verification, timing, topology limits and the exact split.
 
 [Phase 0 report](docs/PHASE0_EXPERIMENT_REPORT.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Research rules](AGENTS.md)
+
+Phase 1 reached 95.58–96.13% eligible input-edge recall on four internal development events. Sparse motifs improved average precision over the triplet model, but the equal-width geometry control achieved higher average precision and better path preservation. The original validation and locked groups remain unopened. [Paired ablation](docs/PHASE1_ABLATION_REPORT.md) · [Mathematical bridge](docs/CUT_COMPLEX_MATHEMATICAL_BRIDGE.md) · [Research decision](docs/PHASE1_RESEARCH_DECISION.md)
 
 ```text
 trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-

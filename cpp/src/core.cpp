@@ -126,12 +126,21 @@ Position cylindrical(double x, double y, double z) {
     if (r > 1e-9 && std::isfinite(z / r)) eta = std::asinh(z / r);
     return {r, r == 0 ? 0 : wrap_phi(std::atan2(y, x)), z, eta};
 }
-Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend backend) {
+Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend backend,
+            std::span<const Cuts> pair_cuts) {
     if (event.size() > std::numeric_limits<Index>::max() ||
         !std::isfinite(cuts.slope) || cuts.slope < 0 || !std::isfinite(cuts.z0) || cuts.z0 < 0 ||
         !std::isfinite(cuts.min_dr) || cuts.min_dr < 1e-9 ||
         cuts.max_edges == 0 || cuts.max_edges > 10'000'000) {
         throw std::invalid_argument("invalid graph cuts or limits");
+    }
+    if (!pair_cuts.empty() && (pair_cuts.size() + 1 != geometry.layers.size() ||
+        std::ranges::any_of(pair_cuts, [&](Cuts pair) {
+            return !std::isfinite(pair.slope) || pair.slope < 0 ||
+                   !std::isfinite(pair.z0) || pair.z0 < 0 ||
+                   pair.min_dr != cuts.min_dr || pair.max_edges != cuts.max_edges;
+        }))) {
+        throw std::invalid_argument("invalid layer-pair cuts");
     }
     Graph graph;
     auto start = Clock::now();
@@ -186,17 +195,18 @@ Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend bac
     start = Clock::now();
     for (std::size_t k = 1; k < layers.size(); ++k) {
         const auto& outer = layers[k];
+        const auto pair = pair_cuts.empty() ? cuts : pair_cuts[k - 1];
         for (Index i : layers[k - 1]) {
             const auto& a = positions[i];
             const auto accept = [&](Index j) {
                 ++graph.comparisons;
                 const auto& b = positions[j];
                 const double dr = b.r - a.r;
-                if (a.r <= 1e-9 || dr < cuts.min_dr || std::abs(wrap_phi(b.phi - a.phi) / dr) > cuts.slope) {
+                if (a.r <= 1e-9 || dr < pair.min_dr || std::abs(wrap_phi(b.phi - a.phi) / dr) > pair.slope) {
                     return;
                 }
                 const double z0 = a.z - a.r * ((b.z - a.z) / dr);
-                if (!std::isfinite(z0) || std::abs(z0) > cuts.z0) return;
+                if (!std::isfinite(z0) || std::abs(z0) > pair.z0) return;
                 pending.push_back({i, j});
                 if (pending.size() == pending.capacity()) flush();
             };
@@ -205,12 +215,12 @@ Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend bac
                 continue;
             }
             const double max_dr = maximum_radius[k] - a.r;
-            if (a.r <= 1e-9 || max_dr < cuts.min_dr) continue;
+            if (a.r <= 1e-9 || max_dr < pair.min_dr) continue;
             // Round the quotient bound and product outward. The angular
             // allowance covers subtraction, wrap and endpoint arithmetic.
             constexpr double margin = 1e-12;
             const double infinity = std::numeric_limits<double>::infinity();
-            const double slope_bound = std::nextafter(cuts.slope, infinity);
+            const double slope_bound = std::nextafter(pair.slope, infinity);
             const double width = std::nextafter(slope_bound * max_dr, infinity) + margin;
             if (width >= pi - margin) {
                 for (Index j : outer) accept(j);

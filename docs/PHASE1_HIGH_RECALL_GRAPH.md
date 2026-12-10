@@ -1,0 +1,9 @@
+# High-recall volume 8 candidate construction
+
+Use the same hits, noise inclusion, ranks and eligible truth-edge denominator as Phase 0. Retain only adjacent edges in selected volume 8, with outward positive radial difference of at least 10⁻⁶ mm. Each transition chooses its own slope and longitudinal impact-proxy bound. The shared exact predicate accepts |wrapped Δφ/Δr| within the slope window and |z₀| within the intercept window, using observable hits. The per-source indexed angular bound scales with the maximum possible radial difference on the target layer; it retains wrapped windows and equality with the brute predicate.
+
+A wider intercept accepts more trajectories inconsistent with a small linear extrapolation to the beamline. This is a geometric proxy for displacement and curvature, rather than a production vertex estimate. The focused and longitudinal proposals change layer-pair windows while preserving support for low-momentum and noisy hits. No skipped-layer topology was introduced. Two-dimensional indexing was deferred because candidate generation was not the major measured cost.
+
+The initial sweep reproduced the Phase 0 wide graph on event000001071, with 708,763 edges and 14,195 accepted positives out of 17,883 eligible. On six fitting/tuning events, extended reached 96.57–97.45% at 2.68–4.22 million edges but failed the initial projected motif cap on five events. That development-only result and configuration are archived. The final development iteration broadened the visit budget under the same five-million-edge and 480-second child limits and added narrower layer-dependent alternatives before the internal evaluation data were opened.
+
+See [event metrics](../results/phase1/event_metrics.csv) and [paired ablation](PHASE1_ABLATION_REPORT.md) for the frozen selection, resource failures and internal results. Exact strata retain the same denominators and report pT and particle hit count.

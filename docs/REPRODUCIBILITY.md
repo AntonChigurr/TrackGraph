@@ -34,3 +34,17 @@ $env:PYTHONPATH = 'python'
 & $cmake --build --preset windows-release
 .venv\Scripts\python.exe -m trackgraph.experiment --exe build/vscode/Release/trackgraph.exe --output build/phase02-replay
 ~~~
+
+## Phase 1
+
+With the existing project-local environment, verified raw sample, staged detector geometry and MSVC CMake preset, execute the two isolated stages from the workspace root. The fitting stage stages only six events, fits all classifiers and writes model weights locally under build/phase1. The evaluation stage verifies the frozen protocol and binary hashes, then stages four internal development events and writes compact results.
+
+~~~powershell
+$env:PYTHONPATH = 'python'
+& $cmake --preset windows-msvc
+& $cmake --build --preset windows-release
+.venv\Scripts\python.exe -m trackgraph.phase1 fit --exe build/vscode/Release/trackgraph_phase1.exe
+.venv\Scripts\python.exe -m trackgraph.phase1 evaluate --exe build/vscode/Release/trackgraph_phase1.exe
+~~~
+
+The evaluation regenerates results/phase1 and local figures. The original Phase 0 and Phase 0.2 results remain separate. See [the frozen protocol](../experiments/phase1/protocol.md).
