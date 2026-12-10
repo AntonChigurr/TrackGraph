@@ -97,12 +97,12 @@ def verify_inputs(args):
                       "geometry_sha256":sha256(GEOMETRY),"acquisition_sha256":sha256(ACQUISITION)}
 
 
-def graph_input(hits,root,args,cfg,model):
+def graph_input(hits,root,args,cfg,model,runner=run):
     path=root/"graph"
     cut=model["selected"]
     call=[args.graph_exe,hits,GEOMETRY,path,"indexed",0,cfg["max_edges"],0,8]
     call += [x for pair in zip(cut["slope"],cut["z0"],strict=True) for x in pair]
-    native=run(call,cfg["timeout_seconds"])
+    native=runner(call,cfg["timeout_seconds"])
     t=perf_counter()
     nodes,edges=read_graph(path)
     obs=ObservableGraph(path,nodes,edges,topology=False,triplets=False)

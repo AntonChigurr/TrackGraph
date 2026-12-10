@@ -1,0 +1,377 @@
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 replay
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001038-hits.csv data\processed\detectors.csv build\phase4\replay\event000001038\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 replay
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001038-hits.csv data\processed\detectors.csv build\phase4\replay\event000001038\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 1
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 replay
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001038-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\replay\event000001038\tmpwu5yej4l\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001034-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\replay\event000001034\tmpr8ptgz6l\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 train --device cuda
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001071-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001071\tmp7xt9c0rt\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001074-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001074\tmp_551_8le\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001040-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001040\tmpgexq51i1\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001095-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001095\tmpuxes8a_q\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001046-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001046\tmp9nab6eco\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001036-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\training\event000001036\tmpoxxgy305\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001080-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\tuning\event000001080\tmpq8dxe8dd\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\tuning\event000001062\tmp0gyu1h5j\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+M1 194713 epoch 1 training: 1.28699
+M1 194713 epoch 1 tuning: 1.26258
+M1 194713 epoch 2 training: 1.26651
+M1 194713 epoch 2 tuning: 1.23775
+M1 194713 epoch 3 training: 1.23638
+M1 194713 epoch 3 tuning: 1.20215
+M1 194713 epoch 4 training: 1.19625
+M1 194713 epoch 4 tuning: 1.16165
+M1 194714 epoch 1 training: 1.28974
+M1 194714 epoch 1 tuning: 1.25991
+M1 194714 epoch 2 training: 1.25974
+M1 194714 epoch 2 tuning: 1.22886
+M1 194714 epoch 3 training: 1.22338
+M1 194714 epoch 3 tuning: 1.18854
+M1 194714 epoch 4 training: 1.17795
+M1 194714 epoch 4 tuning: 1.14175
+capacity 194713 epoch 1 training: 1.27873
+capacity 194713 epoch 1 tuning: 1.23727
+capacity 194713 epoch 2 training: 1.22425
+capacity 194713 epoch 2 tuning: 1.17317
+capacity 194713 epoch 3 training: 1.15182
+capacity 194713 epoch 3 tuning: 1.10961
+capacity 194713 epoch 4 training: 1.08430
+capacity 194713 epoch 4 tuning: 1.05655
+capacity 194714 epoch 1 training: 1.26096
+capacity 194714 epoch 1 tuning: 1.21102
+capacity 194714 epoch 2 training: 1.18844
+capacity 194714 epoch 2 tuning: 1.13264
+capacity 194714 epoch 3 training: 1.10838
+capacity 194714 epoch 3 tuning: 1.07351
+capacity 194714 epoch 4 training: 1.04711
+capacity 194714 epoch 4 tuning: 1.02937
+M2 194713 epoch 1 training: 0.82519
+M2 194713 epoch 1 tuning: 0.81393
+M2 194713 epoch 2 training: 0.76324
+M2 194713 epoch 2 tuning: 0.75179
+M2 194713 epoch 3 training: 0.69536
+M2 194713 epoch 3 tuning: 0.67703
+M2 194713 epoch 4 training: 0.61209
+M2 194713 epoch 4 tuning: 0.58321
+M2 194714 epoch 1 training: 0.84370
+M2 194714 epoch 1 tuning: 0.82620
+M2 194714 epoch 2 training: 0.77499
+M2 194714 epoch 2 tuning: 0.75552
+M2 194714 epoch 3 training: 0.69965
+M2 194714 epoch 3 tuning: 0.67390
+M2 194714 epoch 4 training: 0.61257
+M2 194714 epoch 4 tuning: 0.58039
+M3 194713 epoch 1 training: 1.30025
+M3 194713 epoch 1 tuning: 1.25598
+M3 194713 epoch 2 training: 1.25023
+M3 194713 epoch 2 tuning: 1.21482
+M3 194713 epoch 3 training: 1.20990
+M3 194713 epoch 3 tuning: 1.18339
+M3 194713 epoch 4 training: 1.16621
+M3 194713 epoch 4 tuning: 1.14227
+M3 194714 epoch 1 training: 1.26942
+M3 194714 epoch 1 tuning: 1.23801
+M3 194714 epoch 2 training: 1.23379
+M3 194714 epoch 2 tuning: 1.20509
+M3 194714 epoch 3 training: 1.19703
+M3 194714 epoch 3 tuning: 1.17232
+M3 194714 epoch 4 training: 1.15157
+M3 194714 epoch 4 tuning: 1.12455
+M4 194713 epoch 1 training: 1.81344
+M4 194713 epoch 1 tuning: 1.74712
+M4 194713 epoch 2 training: 1.74071
+M4 194713 epoch 2 tuning: 1.70175
+M4 194713 epoch 3 training: 1.70265
+M4 194713 epoch 3 tuning: 1.66821
+M4 194713 epoch 4 training: 1.66076
+M4 194713 epoch 4 tuning: 1.62357
+M4 194714 epoch 1 training: 1.77133
+M4 194714 epoch 1 tuning: 1.72865
+M4 194714 epoch 2 training: 1.72510
+M4 194714 epoch 2 tuning: 1.68896
+M4 194714 epoch 3 training: 1.68423
+M4 194714 epoch 3 tuning: 1.64761
+M4 194714 epoch 4 training: 1.63278
+M4 194714 epoch 4 tuning: 1.58574
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 standalone --event event000001080 --arm M0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001080-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\standalone\event000001080\tmp_8ftu8mq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+Frozen before internal evaluation: ('M2', 194713, 0.0), acceptance 0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase4 evaluate
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M1-194713-k3-t0.0\tmp3q1ejyv4\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M1-194714-k3-t0.0\tmp1i4w0swf\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\capacity-194713-k3-t0.0\tmpf7y_b2sk\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\capacity-194714-k3-t0.0\tmpj8f4ph3s\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k3-t0.0\tmp9lm98j8c\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194714-k3-t0.0\tmpqh8d88bs\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M3-194713-k3-t0.0\tmpke585lx7\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M3-194714-k3-t0.0\tmpz_ag6i7x\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M4-194713-k3-t0.0\tmpi5wzb2e7\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M4-194714-k3-t0.0\tmp9hf0rpcz\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M0-0-k3-t0.0\tmpxjnfoho3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\physics-0-k3-t0.0\tmpjtcidigq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M0-0-k1-t0.0\tmp13qi4thy\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M0-0-k5-t0.0\tmpffzg6ob4\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001099 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M0-0-k10-t0.0\tmpig7jc7rq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001099 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k1-t0.0\tmpfb1cnm7p\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k5-t0.0\tmpybnjo_vl\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001099 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k10-t0.0\tmpd1fv5zb_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001099 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M0-0-k3-t0.0-adaptive\tmpeg_9afm3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k3-t0.25\tmpwv3cgrbr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k3-t0.5\tmp6xmutsty\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001099-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001099\M2-194713-k3-t1.0\tmpwf98c6hh\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001099 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M1-194713-k3-t0.0\tmpl2p3q000\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M1-194714-k3-t0.0\tmpvuo8ta0c\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\capacity-194713-k3-t0.0\tmp2_0x7cu3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\capacity-194714-k3-t0.0\tmpur6wqbv4\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k3-t0.0\tmp9b1sd997\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194714-k3-t0.0\tmpbytb683f\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M3-194713-k3-t0.0\tmpwug23tzg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M3-194714-k3-t0.0\tmp9trv7yo9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M4-194713-k3-t0.0\tmpc_9d8z2d\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M4-194714-k3-t0.0\tmpzjfpdgk6\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M0-0-k3-t0.0\tmp11hb9_hk\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\physics-0-k3-t0.0\tmpusxqhuxt\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M0-0-k1-t0.0\tmp3ucel2eu\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M0-0-k5-t0.0\tmpbdrar7gt\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001021 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M0-0-k10-t0.0\tmpdbhrrvyg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001021 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k1-t0.0\tmpbup12fpg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k5-t0.0\tmpyjbjgm9m\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001021 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k10-t0.0\tmpdncc0_j9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001021 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M0-0-k3-t0.0-adaptive\tmpkkul4qnd\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k3-t0.25\tmps5o1sb_f\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k3-t0.5\tmpq1v3f8e8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001021-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001021\M2-194713-k3-t1.0\tmpolhf_zr3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001021 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M1-194713-k3-t0.0\tmpvwv9c1ct\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M1-194714-k3-t0.0\tmprdg_ht_b\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\capacity-194713-k3-t0.0\tmpxq59rclb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\capacity-194714-k3-t0.0\tmp56uddngh\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k3-t0.0\tmpexg7bo33\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194714-k3-t0.0\tmpjs0g9wxq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M3-194713-k3-t0.0\tmpphtw21sa\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M3-194714-k3-t0.0\tmpxcy3x9o7\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M4-194713-k3-t0.0\tmphq0hurvx\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M4-194714-k3-t0.0\tmp4xnoot5x\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M0-0-k3-t0.0\tmpyahqtreq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\physics-0-k3-t0.0\tmpc8hebtv3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M0-0-k1-t0.0\tmpgpso_x8t\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M0-0-k5-t0.0\tmp4kqxr02k\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001088 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M0-0-k10-t0.0\tmpfj18a_d3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001088 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k1-t0.0\tmpsx3eecin\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k5-t0.0\tmpnltfojkx\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001088 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k10-t0.0\tmpq4rwr26p\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001088 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M0-0-k3-t0.0-adaptive\tmphi5_qsnm\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k3-t0.25\tmp7temp8fn\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k3-t0.5\tmpgtcxo1vy\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001088-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001088\M2-194713-k3-t1.0\tmp9dj_4rw5\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001088 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M1-194713-k3-t0.0\tmp066e3791\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M1-194714-k3-t0.0\tmp49lhykwe\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\capacity-194713-k3-t0.0\tmp_wxyf9zb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\capacity-194714-k3-t0.0\tmpqcboq1fi\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k3-t0.0\tmpp6d42tvv\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194714-k3-t0.0\tmpq366x8d3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M3-194713-k3-t0.0\tmpmaso5t4a\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M3-194714-k3-t0.0\tmp_r7uhvio\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M4-194713-k3-t0.0\tmp5mcebmzo\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M4-194714-k3-t0.0\tmp8g7j0asa\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M0-0-k3-t0.0\tmp8auvu4k8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\physics-0-k3-t0.0\tmpt3ah9o3u\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M0-0-k1-t0.0\tmpcff8ve2u\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M0-0-k5-t0.0\tmp7zlzq9r2\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001045 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M0-0-k10-t0.0\tmpj6k4zrlr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001045 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k1-t0.0\tmp4mecoel6\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k5-t0.0\tmplu7uqeec\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001045 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k10-t0.0\tmpin742lwm\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001045 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M0-0-k3-t0.0-adaptive\tmpjenwpj8h\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k3-t0.25\tmpbqtd0ri8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k3-t0.5\tmpohnccy5x\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001045-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001045\M2-194713-k3-t1.0\tmpaxura00v\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001045 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M1-194713-k3-t0.0\tmp0c8k1yur\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M1-194714-k3-t0.0\tmpolxdyjk8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\capacity-194713-k3-t0.0\tmpvt4gi0nr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\capacity-194714-k3-t0.0\tmp97lyqdph\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k3-t0.0\tmp5oxp6upk\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194714-k3-t0.0\tmpgeh_b19a\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M3-194713-k3-t0.0\tmptq2z8b0r\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M3-194714-k3-t0.0\tmpnjjb0469\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M4-194713-k3-t0.0\tmp2oj53l8_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M4-194714-k3-t0.0\tmp13hkc_r6\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M0-0-k3-t0.0\tmp1seowctd\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\physics-0-k3-t0.0\tmp77u7axzd\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M0-0-k1-t0.0\tmp9faydu7y\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M0-0-k5-t0.0\tmp6ld2ao13\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001003 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M0-0-k10-t0.0\tmpk94tpk_o\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001003 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k1-t0.0\tmptt655nbz\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k5-t0.0\tmp4r9hc0t9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001003 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k10-t0.0\tmpp5yimifj\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001003 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M0-0-k3-t0.0-adaptive\tmp121hlcp5\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k3-t0.25\tmpycub2kdv\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k3-t0.5\tmpdgijfhjj\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001003-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001003\M2-194713-k3-t1.0\tmpd3cfl4y9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001003 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M1-194713-k3-t0.0\tmp32io33rw\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M1-194714-k3-t0.0\tmp0ul_z2sw\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\capacity-194713-k3-t0.0\tmpsoj37g58\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\capacity-194714-k3-t0.0\tmpp4q64kkw\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k3-t0.0\tmp9x5umqit\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194714-k3-t0.0\tmp8_xmthzo\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M3-194713-k3-t0.0\tmpchoi6qix\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M3-194714-k3-t0.0\tmpswhyjus_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M4-194713-k3-t0.0\tmp1xqs9mkr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M4-194714-k3-t0.0\tmpy54il1dp\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M0-0-k3-t0.0\tmp2ly8bhg7\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\physics-0-k3-t0.0\tmptfvmo1w3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M0-0-k1-t0.0\tmptxr6x1zp\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M0-0-k5-t0.0\tmp43ei9ikb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M0-0-k10-t0.0\tmpfsi01cqk\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001001 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k1-t0.0\tmpl8uccy8a\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k5-t0.0\tmp8_686d3e\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k10-t0.0\tmp2ojv0wda\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001001 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M0-0-k3-t0.0-adaptive\tmpo8v2313y\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k3-t0.25\tmpg2xuw3lg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k3-t0.5\tmps2961r_j\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001001-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001001\M2-194713-k3-t1.0\tmp1b_o5qyy\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001001 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M1-194713-k3-t0.0\tmpdzu_y072\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M1-194714-k3-t0.0\tmptnr72u7f\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\capacity-194713-k3-t0.0\tmpl4z4rp72\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\capacity-194714-k3-t0.0\tmp8c08vk8i\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k3-t0.0\tmplrbabl5z\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194714-k3-t0.0\tmpesvcfmkq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M3-194713-k3-t0.0\tmp0f9_rb2z\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M3-194714-k3-t0.0\tmp8equz5ih\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M4-194713-k3-t0.0\tmpjs42q1q7\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M4-194714-k3-t0.0\tmpidobccvy\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M0-0-k3-t0.0\tmpzc5mbkiu\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\physics-0-k3-t0.0\tmp5cg2j1s4\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M0-0-k1-t0.0\tmp0nytq3oq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M0-0-k5-t0.0\tmpqgpae00t\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001063 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M0-0-k10-t0.0\tmp93j9mdlr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001063 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k1-t0.0\tmp_3x1g88_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k5-t0.0\tmpum7bfe8b\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001063 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k10-t0.0\tmp9usg6m3a\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001063 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M0-0-k3-t0.0-adaptive\tmpvv0t7lzq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k3-t0.25\tmpbglukjum\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k3-t0.5\tmph6ezbhd8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001063-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001063\M2-194713-k3-t1.0\tmpwyb2wwdp\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001063 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M1-194713-k3-t0.0\tmps8u7bkyc\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M1-194714-k3-t0.0\tmpx15d5og5\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\capacity-194713-k3-t0.0\tmp3rf9kphe\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\capacity-194714-k3-t0.0\tmpzwpjh5f_\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k3-t0.0\tmpu7lp_q4g\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194714-k3-t0.0\tmp9vu8iehy\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M3-194713-k3-t0.0\tmps2h8p332\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M3-194714-k3-t0.0\tmp__ieva8d\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M4-194713-k3-t0.0\tmpc9_i8p2y\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M4-194714-k3-t0.0\tmpt3xuhpqg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M0-0-k3-t0.0\tmpa20pfbxb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\physics-0-k3-t0.0\tmpvq4_nnep\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M0-0-k1-t0.0\tmpbc93uzef\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M0-0-k5-t0.0\tmpmnmp4dte\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001070 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M0-0-k10-t0.0\tmpmmfh1tyh\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001070 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k1-t0.0\tmp591mwqyv\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k5-t0.0\tmpq2mlryd1\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001070 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k10-t0.0\tmpcnoboay9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001070 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M0-0-k3-t0.0-adaptive\tmpk16sx_qa\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k3-t0.25\tmp47w8kz7y\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k3-t0.5\tmp4d9hugia\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001070-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001070\M2-194713-k3-t1.0\tmp2s0yo9ms\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001070 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M1-194713-k3-t0.0\tmp2_6j3y2e\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M1-194714-k3-t0.0\tmpt7w41v2y\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\capacity-194713-k3-t0.0\tmp9zt3i_dx\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\capacity-194714-k3-t0.0\tmpvvaxxnuf\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k3-t0.0\tmpa7f9_zji\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194714-k3-t0.0\tmp8z9pozp9\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M3-194713-k3-t0.0\tmpm3iiqvf3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M3-194714-k3-t0.0\tmpbn3hgr_c\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M4-194713-k3-t0.0\tmpsn90irxm\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M4-194714-k3-t0.0\tmpviyzdb_8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M0-0-k3-t0.0\tmpbnub2p_8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\physics-0-k3-t0.0\tmpqlao4axb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M0-0-k1-t0.0\tmpb0eidnba\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M0-0-k5-t0.0\tmpqgq67a9w\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001005 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M0-0-k10-t0.0\tmptveb5ybf\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001005 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k1-t0.0\tmptz6k01_6\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k5-t0.0\tmpy_4blkcr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001005 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k10-t0.0\tmpbxhjzvxt\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001005 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M0-0-k3-t0.0-adaptive\tmpri_5vzqa\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k3-t0.25\tmptkea2z7w\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k3-t0.5\tmp0d_aew8m\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001005-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001005\M2-194713-k3-t1.0\tmps3zniigf\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001005 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M1-194713-k3-t0.0\tmpxik5z3b3\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M1-194714-k3-t0.0\tmpj973hf7w\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\capacity-194713-k3-t0.0\tmp7l2a_iu8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\capacity-194714-k3-t0.0\tmp5qfu_8be\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k3-t0.0\tmp8em78ra1\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194714-k3-t0.0\tmp98ccyf1n\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M3-194713-k3-t0.0\tmpi0qzsr7n\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M3-194714-k3-t0.0\tmpdkev_jf8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M4-194713-k3-t0.0\tmpjjono_sq\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M4-194714-k3-t0.0\tmperp_oxzr\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M0-0-k3-t0.0\tmpngvzs485\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\physics-0-k3-t0.0\tmpyy39mwrz\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M0-0-k1-t0.0\tmp3cv9pzls\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M0-0-k5-t0.0\tmp6b_dog55\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001097 M0-0-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M0-0-k10-t0.0\tmpk6rosdn8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001097 M0-0-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k1-t0.0\tmp1r6btroi\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k5-t0.0\tmpdww01phx\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001097 M2-194713-k5-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k10-t0.0\tmpviur1cmz\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001097 M2-194713-k10-t0.0: candidate cap exceeded
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M0-0-k3-t0.0-adaptive\tmpgj2zikxl\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k3-t0.25\tmpd9p7u34q\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k3-t0.5\tmpa3mblosb\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001097-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\evaluation\event000001097\M2-194713-k3-t1.0\tmpprj500ci\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001097 complete
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001080-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\profile\event000001080\M2\tmpdmp6r0g2\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001080-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\profile\event000001080\physics\tmpx9pkygk8\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\profile\event000001062\M2\tmpt_ftck8s\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase4\data\event000001062-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase4\profile\event000001062\physics\tmpy87rs2f1\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+CPU wheel smoke: forward, backward, Adam step and checkpoint round trip passed on torch 2.11.0+cpu.
+CUDA wheel: torch 2.11.0+cu128, CUDA 12.8, RTX 4050 Laptop, 6140 MiB. Initial concurrent import during wheel replacement failed and recovered after installation completed.
+Exposed replay feasibility: retained edge cap exceeded at 298033 edges. Revised cap to 500000 before training. Retry hit an existing native output folder. Isolated subsequent native exports in temporary folders.
+CTest Debug 5/5 and Release 5/5. Python 28/28 with CUDA agreement.
+Verified 10 events, 182 assignments, 38 explicit cap failures, 12 figures and all checkpoint hashes.

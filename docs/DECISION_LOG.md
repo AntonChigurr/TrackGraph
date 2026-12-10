@@ -1,5 +1,7 @@
 # Decision log
 
+- Phase 4 uses B3 as the primary control, freezes event splits and observes all final comparisons with the Phase 3 physical score and greedy hit capacity unchanged. Select the primary learned arm by tuning barrel score, preserve resource failures and report observed candidate expansions.
+
 - Use a native MSVC build and CPU-only graph construction.
 - Restrict candidate topology to adjacent volume 8 layers derived from measured module centres.
 - Freeze development selection by seeded hash and use the first development event for three paired-cut settings. Inspect at most three development events under this protocol.

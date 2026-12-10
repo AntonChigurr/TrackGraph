@@ -6,3 +6,5 @@
 2026-12-10. Phase 1 executed the high-recall sweep and paired internal development ablation, with an archived development-only resource revision. See the Phase 1 report and [decision](docs/PHASE1_RESEARCH_DECISION.md). Original validation and locked data remain unopened.
 2026-12-10. Phase 2 completed all 270 reconstruction settings across ten fresh development events. Verified local assignment hashes, published compact metrics, and documented the gap between edge ranking and track assembly. Phase 3 awaits approval.
 2026-12-10. Phase 3 completed all ten fresh internal events, bounded exact comparisons and truth-free timed replays. The physics-scored candidate pool substantially improved barrel reconstruction. Local repair improved objective value while lowering mean barrel score relative to the same-pool greedy builder.
+
+2026-12-11. Phase 4 completed ten fresh internal events. The selected learned contextual triplet ranker improved B3 barrel score by 0.02406 across all ten pairs. Contextual geometry captured most of the gain. Original holdouts remain unopened. [Experiment](docs/PHASE4_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE4_RESEARCH_DECISION.md)

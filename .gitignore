@@ -1,5 +1,6 @@
 /build/
 /.venv/
+/.venv-ml/
 /data/raw/
 /data/processed/
 __pycache__/

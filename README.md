@@ -14,6 +14,8 @@ Phase 2 produces explicit, truth-free hit-to-track assignments. Its frozen geome
 
 Phase 3 evaluated physics-scored candidates, local conflict repair and bounded exact solvers. On the next ten development events, physics greedy reached 36.93% macro efficiency and 0.37835 barrel score. Exact and local optimization exposed gaps between mathematical utility and physical quality. [Phase 3 experiment](docs/PHASE3_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE3_RESEARCH_DECISION.md)
 
+Phase 4 evaluates learned continuation ranking against the Phase 3 physics-greedy baseline under bounded candidate generation. [Phase 4 experiment](docs/PHASE4_EXPERIMENT_REPORT.md) · [Reproduction](docs/PHASE4_TRAINING_PROTOCOL.md) · [Research decision](docs/PHASE4_RESEARCH_DECISION.md)
+
 ```text
 trackgraph HITS.csv DETECTORS.csv brute|indexed SLOPE Z0 MIN_DR MAX_EDGES EDGES.csv|-
 ```

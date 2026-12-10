@@ -1,5 +1,7 @@
 # Targeted literature review
 
+[Phase 4 targeted review](docs/PHASE4_LITERATURE_REVIEW.md) covers Exa.TrkX, GNN4ITk Walkthrough and ACORN, triplet tracking, grouped ranking, ACTS ambiguity resolution and object condensation.
+
 The [TrackML organizers](https://sites.google.com/site/trackmlparticle/home) describe the accuracy and throughput phases. The [official challenge](https://www.kaggle.com/competitions/trackml-particle-identification) uses simulated collisions. Its [organizer utilities](https://github.com/LAL/trackml-library) document CSV structure and implement weighted bidirectional-majority scoring. The [organizer presentation](https://indico.stfc.ac.uk/event/46/attachments/184/273/TheTrackML_Seminar_RAL.pdf) distinguishes pixel and strip regions and describes a non-uniform field model. A single constant B therefore serves only the idealized helix derivation.
 
 [Elabd et al. (2022)](https://doi.org/10.3389/fdata.2022.828666) use geometric slopes and intercepts to build graphs for edge-classification studies and show sensitivity to graph size and hardware resources. Their reported graph choices motivate the centre of the C++ sweep. TrackGraph's adjacency, unrestricted node input and scalar CPU performance are a distinct configuration.

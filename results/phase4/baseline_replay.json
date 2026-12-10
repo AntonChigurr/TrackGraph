@@ -1,0 +1,242 @@
+[
+  {
+    "event": "event000001038",
+    "sha256": "dde572c77f0a4c5cb26e94744dce0daa4c535b31ba1732e1685054c96095a6cb",
+    "load_ms": 108.772,
+    "graph_ms": 187.524,
+    "graph_export_ms": 47.6562,
+    "feature_ms": 2361.6356999846175,
+    "edge_scoring_ms": 135.61529999424238,
+    "edge_filter_ms": 602.3489000072004,
+    "graph_memory_bytes": 34009932,
+    "native_peak_bytes": 49623040,
+    "candidate_edges": 2980336,
+    "pairs": 4408783,
+    "base_ms": 3481.6721999959555,
+    "feature_extra_ms": 0.0,
+    "neural_ms": 0.0,
+    "generation_ms": 124.98399999458343,
+    "physical_scoring_ms": 279.32389998750295,
+    "selection_ms": 2140.90070000384,
+    "wall_inference_ms": 6080.72070000344,
+    "candidates": 300318,
+    "context_scores": 0,
+    "cpu_peak_bytes": 845365248,
+    "gpu_peak_bytes": null,
+    "tracks": 7053,
+    "matched_particles": 2046,
+    "eligible_particles": 5829,
+    "efficiency": 0.3510036026762738,
+    "fake_tracks": 5007,
+    "fake_rate": 0.709910676307954,
+    "duplicate_tracks": 137,
+    "duplicate_rate": 0.019424358429037288,
+    "track_purity": 0.9716112740306287,
+    "track_completeness": 0.7994006889168179,
+    "merge_tracks": 4149,
+    "merge_rate": 0.5882603147596768,
+    "fragmented_particles": 3915,
+    "fragmentation_rate": 0.6716417910447762,
+    "assigned_hits": 20014,
+    "unassigned_hits": 7243,
+    "unassigned_particles": 256,
+    "hit_coverage": 0.7342700957552188,
+    "assigned_noise": 1424,
+    "barrel_score": 0.36472809233682824,
+    "barrel_weight": 0.36747990746000003,
+    "length_histogram": {
+      "2": 2823,
+      "3": 2552,
+      "4": 1678
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 900,
+        "matched": 128,
+        "efficiency": 0.14222222222222222
+      },
+      "three_hits": {
+        "eligible": 828,
+        "matched": 307,
+        "efficiency": 0.37077294685990336
+      },
+      "four_layers": {
+        "eligible": 3426,
+        "matched": 1430,
+        "efficiency": 0.4173963806187974
+      },
+      "pt_lt_0.5": {
+        "eligible": 3274,
+        "matched": 397,
+        "efficiency": 0.12125839951130116
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2353,
+        "matched": 1473,
+        "efficiency": 0.6260093497662559
+      },
+      "pt_ge_2": {
+        "eligible": 202,
+        "matched": 176,
+        "efficiency": 0.8712871287128713
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2360,
+        "matched": 790,
+        "efficiency": 0.3347457627118644
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2057,
+        "matched": 891,
+        "efficiency": 0.43315508021390375
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1412,
+        "matched": 365,
+        "efficiency": 0.2584985835694051
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 727,
+        "matched": 75,
+        "efficiency": 0.1031636863823934
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5102,
+        "matched": 1971,
+        "efficiency": 0.3863190905527244
+      }
+    },
+    "pure_paths": [
+      10446,
+      5735,
+      2251
+    ],
+    "pool_particles": 2713,
+    "positive_pool_particles": 2680,
+    "tracks_by_length": [
+      2823,
+      2552,
+      1678
+    ]
+  },
+  {
+    "event": "event000001034",
+    "sha256": "83c310aef368ddbea93adec434ac4304b78ca3b359b9e7cd7a74257d78cf8764",
+    "load_ms": 118.393,
+    "graph_ms": 202.885,
+    "graph_export_ms": 95.6277,
+    "feature_ms": 2423.991499992553,
+    "edge_scoring_ms": 151.54210003674962,
+    "edge_filter_ms": 589.7076999972342,
+    "graph_memory_bytes": 34013328,
+    "native_peak_bytes": 49717248,
+    "candidate_edges": 3148818,
+    "pairs": 4657373,
+    "base_ms": 3629.6566000091843,
+    "feature_extra_ms": 0.0,
+    "neural_ms": 0.0,
+    "generation_ms": 122.6254999928642,
+    "physical_scoring_ms": 268.12449999852106,
+    "selection_ms": 2246.9799000100465,
+    "wall_inference_ms": 6317.631300000357,
+    "candidates": 309807,
+    "context_scores": 0,
+    "cpu_peak_bytes": 915259392,
+    "gpu_peak_bytes": null,
+    "tracks": 7239,
+    "matched_particles": 2152,
+    "eligible_particles": 6002,
+    "efficiency": 0.3585471509496834,
+    "fake_tracks": 5087,
+    "fake_rate": 0.7027213703550214,
+    "duplicate_tracks": 145,
+    "duplicate_rate": 0.02003039093797486,
+    "track_purity": 0.9725836431226765,
+    "track_completeness": 0.7988017790759425,
+    "merge_tracks": 4211,
+    "merge_rate": 0.5817101809642216,
+    "fragmented_particles": 3999,
+    "fragmentation_rate": 0.6662779073642119,
+    "assigned_hits": 20536,
+    "unassigned_hits": 7505,
+    "unassigned_particles": 269,
+    "hit_coverage": 0.732356192717806,
+    "assigned_noise": 1398,
+    "barrel_score": 0.36670947388902253,
+    "barrel_weight": 0.37538681829,
+    "length_histogram": {
+      "2": 2895,
+      "3": 2630,
+      "4": 1714
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 130,
+        "efficiency": 0.13771186440677965
+      },
+      "three_hits": {
+        "eligible": 865,
+        "matched": 334,
+        "efficiency": 0.3861271676300578
+      },
+      "four_layers": {
+        "eligible": 3572,
+        "matched": 1530,
+        "efficiency": 0.42833146696528557
+      },
+      "pt_lt_0.5": {
+        "eligible": 3373,
+        "matched": 441,
+        "efficiency": 0.1307441446783279
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2440,
+        "matched": 1553,
+        "efficiency": 0.6364754098360655
+      },
+      "pt_ge_2": {
+        "eligible": 189,
+        "matched": 158,
+        "efficiency": 0.8359788359788359
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2370,
+        "matched": 786,
+        "efficiency": 0.33164556962025316
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2203,
+        "matched": 1020,
+        "efficiency": 0.46300499319110305
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1429,
+        "matched": 346,
+        "efficiency": 0.24212736179146255
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 745,
+        "matched": 85,
+        "efficiency": 0.11409395973154363
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5257,
+        "matched": 2067,
+        "efficiency": 0.3931900323378353
+      }
+    },
+    "pure_paths": [
+      10818,
+      6084,
+      2453
+    ],
+    "pool_particles": 2819,
+    "positive_pool_particles": 2792,
+    "tracks_by_length": [
+      2895,
+      2630,
+      1714
+    ]
+  }
+]

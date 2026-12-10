@@ -8,4 +8,6 @@ Phase 2 uses frozen edge models and three sparse builders to make explicit track
 
 Phase 3 tests observable physical scores, hit-disjoint local exchanges and bounded exact optimizers on matched scopes. Keep the exact objectives separate from physical reconstruction accuracy.
 
-Further research requires explicit approval. Improve continuation ranking and measure candidate coverage before more expensive optimization or a new learning loss. Keep the negative topology result and existing holdout boundaries.
+Phase 4 isolates independent edge, contextual triplet and directed interaction-network rankings while preserving physical utility and hit-disjoint selection. Use paired tracking outcomes, pure-path survival and observed work to evaluate the fixed and adaptive budgets.
+
+Further research requires explicit approval. Preserve the negative topology result and original holdout boundaries.
