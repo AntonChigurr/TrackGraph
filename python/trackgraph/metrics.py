@@ -37,6 +37,17 @@ def evaluate(hits, truth, particles, ranks, edges):
     degree = Counter()
     accepted = Counter()
     observed = set()
+    parent = {}
+
+    def root(hit):
+        trail = []
+        while hit in parent:
+            trail.append(hit)
+            hit = parent[hit]
+        for member in trail:
+            parent[member] = hit
+        return hit
+
     for source, target in edges:
         if source not in selected or target not in selected or selected[target] != selected[source] + 1:
             raise ValueError("invalid candidate edge topology")
@@ -46,6 +57,16 @@ def evaluate(hits, truth, particles, ranks, edges):
         degree.update((source, target))
         if labels[source] and labels[source] == labels[target]:
             accepted[labels[source]] += 1
+            a, b = root(source), root(target)
+            if a != b:
+                parent[max(a, b)] = min(a, b)
+    components = defaultdict(set)
+    for hit in selected:
+        if labels[hit]:
+            components[labels[hit]].add(root(hit))
+    multi_hit = {pid for pid, layers in counts.items() if sum(layers.values()) >= 2}
+    possible = {pid for pid in multi_hit if len(counts[pid]) >= 2
+                and max(counts[pid]) - min(counts[pid]) + 1 == len(counts[pid])}
     totals = defaultdict(lambda: [0, 0])
     for pid, denominator in eligible.items():
         for quantity, group in strata(particles[pid]):
@@ -56,6 +77,8 @@ def evaluate(hits, truth, particles, ranks, edges):
     return {
         "total_hits": len(hits), "selected_hits": len(selected), "truth_particles": len(particles),
         "noise_fraction": ratio(sum(label == 0 for label in labels.values()), len(labels)),
+        "noise_hits": sum(label == 0 for label in labels.values()),
+        "selected_noise_hits": sum(labels[hit] == 0 for hit in selected),
         "selected_noise_fraction": ratio(sum(labels[hit] == 0 for hit in selected), len(selected)),
         "candidate_edges": edge_count, "true_edges": true_count, "false_edges": edge_count-true_count,
         "eligible_truth_edges": eligible_count, "cross_layer_same_particle_pairs": distinct_pairs,
@@ -63,6 +86,11 @@ def evaluate(hits, truth, particles, ranks, edges):
         "topology_pair_coverage": ratio(eligible_count, distinct_pairs),
         "edge_recall": ratio(true_count, eligible_count), "edge_purity": ratio(true_count, edge_count),
         "average_degree": ratio(2 * edge_count, len(selected)),
+        "average_in_degree": ratio(edge_count, len(selected)),
+        "average_out_degree": ratio(edge_count, len(selected)),
+        "multi_hit_barrel_particles": len(multi_hit),
+        "topologically_connectable_particles": len(possible),
+        "connected_by_accepted_truth_edges": sum(len(components[pid]) == 1 for pid in multi_hit),
         "isolated_fraction": ratio(len(selected)-len(degree), len(selected)),
         "maximum_degree": max(degree.values(), default=0),
         "strata": [{"variable": k[0], "bin": k[1], "true_edges": values[0],

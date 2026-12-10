@@ -1,0 +1,2439 @@
+{
+  "inventory_at_utc": "2026-12-10T12:42:54.453188+00:00",
+  "acquisition_date": null,
+  "usage_rules": "https://www.kaggle.com/competitions/trackml-particle-identification/rules",
+  "archives": [
+    {
+      "filename": "train_sample.zip",
+      "source_page": "https://www.kaggle.com/competitions/trackml-particle-identification/data",
+      "api_url": "https://api.kaggle.com/v1/competitions/data/download/trackml-particle-identification/train_sample.zip",
+      "bytes": 903185165,
+      "sha256": "892e9f61e20c56d33edae1c0f3e6f6cebcf4d30944fcee01d614dcfd074c72a4",
+      "upstream_checksum": null,
+      "members": [
+        {
+          "name": "train_100_events/event000001054-particles.csv",
+          "bytes": 811007,
+          "compressed_bytes": 260707,
+          "crc32": "11d19526"
+        },
+        {
+          "name": "train_100_events/event000001092-cells.csv",
+          "bytes": 14012522,
+          "compressed_bytes": 3963032,
+          "crc32": "239daefc"
+        },
+        {
+          "name": "train_100_events/event000001072-particles.csv",
+          "bytes": 824874,
+          "compressed_bytes": 266021,
+          "crc32": "0863040d"
+        },
+        {
+          "name": "train_100_events/event000001062-particles.csv",
+          "bytes": 557733,
+          "compressed_bytes": 180545,
+          "crc32": "4afcf7e6"
+        },
+        {
+          "name": "train_100_events/event000001093-hits.csv",
+          "bytes": 4676360,
+          "compressed_bytes": 1553294,
+          "crc32": "6104a3ed"
+        },
+        {
+          "name": "train_100_events/event000001052-truth.csv",
+          "bytes": 8506613,
+          "compressed_bytes": 3483569,
+          "crc32": "1f7a0691"
+        },
+        {
+          "name": "train_100_events/event000001013-cells.csv",
+          "bytes": 12031041,
+          "compressed_bytes": 3418832,
+          "crc32": "5859ab8f"
+        },
+        {
+          "name": "train_100_events/event000001049-hits.csv",
+          "bytes": 4360779,
+          "compressed_bytes": 1452969,
+          "crc32": "74a7ca78"
+        },
+        {
+          "name": "train_100_events/event000001038-cells.csv",
+          "bytes": 12997660,
+          "compressed_bytes": 3681820,
+          "crc32": "4a78255a"
+        },
+        {
+          "name": "train_100_events/event000001002-cells.csv",
+          "bytes": 14414568,
+          "compressed_bytes": 4078022,
+          "crc32": "5596f0e0"
+        },
+        {
+          "name": "train_100_events/event000001056-truth.csv",
+          "bytes": 8072552,
+          "compressed_bytes": 3308170,
+          "crc32": "ae12b279"
+        },
+        {
+          "name": "train_100_events/event000001082-cells.csv",
+          "bytes": 10650472,
+          "compressed_bytes": 3027468,
+          "crc32": "48cae7c9"
+        },
+        {
+          "name": "train_100_events/event000001043-hits.csv",
+          "bytes": 4105229,
+          "compressed_bytes": 1372629,
+          "crc32": "32e057da"
+        },
+        {
+          "name": "train_100_events/event000001095-truth.csv",
+          "bytes": 9491911,
+          "compressed_bytes": 3880809,
+          "crc32": "136361cd"
+        },
+        {
+          "name": "train_100_events/event000001048-hits.csv",
+          "bytes": 3824117,
+          "compressed_bytes": 1284716,
+          "crc32": "f0dcb9a8"
+        },
+        {
+          "name": "train_100_events/event000001082-truth.csv",
+          "bytes": 7813699,
+          "compressed_bytes": 3203109,
+          "crc32": "4b49d01e"
+        },
+        {
+          "name": "train_100_events/event000001087-cells.csv",
+          "bytes": 15692353,
+          "compressed_bytes": 4437284,
+          "crc32": "d365e902"
+        },
+        {
+          "name": "train_100_events/event000001005-cells.csv",
+          "bytes": 12663135,
+          "compressed_bytes": 3582594,
+          "crc32": "ae1ac23f"
+        },
+        {
+          "name": "train_100_events/event000001023-hits.csv",
+          "bytes": 4860191,
+          "compressed_bytes": 1609774,
+          "crc32": "47e21181"
+        },
+        {
+          "name": "train_100_events/event000001037-cells.csv",
+          "bytes": 13423114,
+          "compressed_bytes": 3804221,
+          "crc32": "8969ffd5"
+        },
+        {
+          "name": "train_100_events/event000001021-hits.csv",
+          "bytes": 3943598,
+          "compressed_bytes": 1322096,
+          "crc32": "412a998a"
+        },
+        {
+          "name": "train_100_events/event000001061-truth.csv",
+          "bytes": 8112178,
+          "compressed_bytes": 3318261,
+          "crc32": "0a887a1b"
+        },
+        {
+          "name": "train_100_events/event000001067-cells.csv",
+          "bytes": 10604840,
+          "compressed_bytes": 3013632,
+          "crc32": "a637b1d4"
+        },
+        {
+          "name": "train_100_events/event000001089-truth.csv",
+          "bytes": 8992948,
+          "compressed_bytes": 3676232,
+          "crc32": "d6bcb9b5"
+        },
+        {
+          "name": "train_100_events/event000001035-particles.csv",
+          "bytes": 751685,
+          "compressed_bytes": 243491,
+          "crc32": "1c7a339b"
+        },
+        {
+          "name": "train_100_events/event000001082-particles.csv",
+          "bytes": 712327,
+          "compressed_bytes": 230403,
+          "crc32": "96ec538a"
+        },
+        {
+          "name": "train_100_events/event000001040-cells.csv",
+          "bytes": 14300372,
+          "compressed_bytes": 4050038,
+          "crc32": "e87d902b"
+        },
+        {
+          "name": "train_100_events/event000001066-hits.csv",
+          "bytes": 4374511,
+          "compressed_bytes": 1459224,
+          "crc32": "6e46b071"
+        },
+        {
+          "name": "train_100_events/event000001056-hits.csv",
+          "bytes": 3621696,
+          "compressed_bytes": 1220750,
+          "crc32": "1f95eba5"
+        },
+        {
+          "name": "train_100_events/event000001027-particles.csv",
+          "bytes": 938967,
+          "compressed_bytes": 303065,
+          "crc32": "bf647f64"
+        },
+        {
+          "name": "train_100_events/event000001004-truth.csv",
+          "bytes": 11923412,
+          "compressed_bytes": 4864295,
+          "crc32": "374e371f"
+        },
+        {
+          "name": "train_100_events/event000001060-hits.csv",
+          "bytes": 4402023,
+          "compressed_bytes": 1465963,
+          "crc32": "51de771c"
+        },
+        {
+          "name": "train_100_events/event000001016-hits.csv",
+          "bytes": 4463392,
+          "compressed_bytes": 1482734,
+          "crc32": "fcf227fb"
+        },
+        {
+          "name": "train_100_events/event000001091-truth.csv",
+          "bytes": 8365424,
+          "compressed_bytes": 3427035,
+          "crc32": "577effeb"
+        },
+        {
+          "name": "train_100_events/event000001039-particles.csv",
+          "bytes": 674352,
+          "compressed_bytes": 218120,
+          "crc32": "d2f35d14"
+        },
+        {
+          "name": "train_100_events/event000001019-hits.csv",
+          "bytes": 4661619,
+          "compressed_bytes": 1549399,
+          "crc32": "4c68c0ab"
+        },
+        {
+          "name": "train_100_events/event000001075-cells.csv",
+          "bytes": 12222754,
+          "compressed_bytes": 3465309,
+          "crc32": "82dedbac"
+        },
+        {
+          "name": "train_100_events/event000001011-particles.csv",
+          "bytes": 939359,
+          "compressed_bytes": 302098,
+          "crc32": "22bca06b"
+        },
+        {
+          "name": "train_100_events/event000001054-truth.csv",
+          "bytes": 8694325,
+          "compressed_bytes": 3563801,
+          "crc32": "abdf0c54"
+        },
+        {
+          "name": "train_100_events/event000001068-truth.csv",
+          "bytes": 8606386,
+          "compressed_bytes": 3528033,
+          "crc32": "58df4d43"
+        },
+        {
+          "name": "train_100_events/event000001084-cells.csv",
+          "bytes": 13639222,
+          "compressed_bytes": 3857208,
+          "crc32": "83cd2af0"
+        },
+        {
+          "name": "train_100_events/event000001060-particles.csv",
+          "bytes": 934019,
+          "compressed_bytes": 301892,
+          "crc32": "f15a7bb3"
+        },
+        {
+          "name": "train_100_events/event000001099-particles.csv",
+          "bytes": 939572,
+          "compressed_bytes": 303068,
+          "crc32": "37c47268"
+        },
+        {
+          "name": "train_100_events/event000001027-hits.csv",
+          "bytes": 4399400,
+          "compressed_bytes": 1465826,
+          "crc32": "902460da"
+        },
+        {
+          "name": "train_100_events/event000001018-truth.csv",
+          "bytes": 7775206,
+          "compressed_bytes": 3186625,
+          "crc32": "7f1d9326"
+        },
+        {
+          "name": "train_100_events/event000001070-truth.csv",
+          "bytes": 8764004,
+          "compressed_bytes": 3593233,
+          "crc32": "a66f7271"
+        },
+        {
+          "name": "train_100_events/event000001053-particles.csv",
+          "bytes": 940120,
+          "compressed_bytes": 302649,
+          "crc32": "3d05762d"
+        },
+        {
+          "name": "train_100_events/event000001085-hits.csv",
+          "bytes": 4402861,
+          "compressed_bytes": 1468864,
+          "crc32": "42315ff9"
+        },
+        {
+          "name": "train_100_events/event000001026-hits.csv",
+          "bytes": 4651670,
+          "compressed_bytes": 1544337,
+          "crc32": "e7b698f9"
+        },
+        {
+          "name": "train_100_events/event000001096-truth.csv",
+          "bytes": 8754630,
+          "compressed_bytes": 3580888,
+          "crc32": "4c90bf80"
+        },
+        {
+          "name": "train_100_events/event000001059-cells.csv",
+          "bytes": 12270278,
+          "compressed_bytes": 3482131,
+          "crc32": "2f3b7c3b"
+        },
+        {
+          "name": "train_100_events/event000001026-truth.csv",
+          "bytes": 10498283,
+          "compressed_bytes": 4285453,
+          "crc32": "9c869039"
+        },
+        {
+          "name": "train_100_events/event000001092-truth.csv",
+          "bytes": 10322283,
+          "compressed_bytes": 4215879,
+          "crc32": "5ea483d2"
+        },
+        {
+          "name": "train_100_events/event000001067-hits.csv",
+          "bytes": 3560741,
+          "compressed_bytes": 1199455,
+          "crc32": "468b2148"
+        },
+        {
+          "name": "train_100_events/event000001009-truth.csv",
+          "bytes": 9238767,
+          "compressed_bytes": 3781886,
+          "crc32": "a2226159"
+        },
+        {
+          "name": "train_100_events/event000001010-hits.csv",
+          "bytes": 3934598,
+          "compressed_bytes": 1320104,
+          "crc32": "e2296a2a"
+        },
+        {
+          "name": "train_100_events/event000001051-truth.csv",
+          "bytes": 10024350,
+          "compressed_bytes": 4099345,
+          "crc32": "5923e9cc"
+        },
+        {
+          "name": "train_100_events/event000001058-hits.csv",
+          "bytes": 4505884,
+          "compressed_bytes": 1496305,
+          "crc32": "c3809aab"
+        },
+        {
+          "name": "train_100_events/event000001055-truth.csv",
+          "bytes": 9091144,
+          "compressed_bytes": 3720956,
+          "crc32": "ab548e4e"
+        },
+        {
+          "name": "train_100_events/event000001064-truth.csv",
+          "bytes": 8995382,
+          "compressed_bytes": 3682100,
+          "crc32": "684256a3"
+        },
+        {
+          "name": "train_100_events/event000001047-cells.csv",
+          "bytes": 10931898,
+          "compressed_bytes": 3103116,
+          "crc32": "47775db5"
+        },
+        {
+          "name": "train_100_events/event000001037-hits.csv",
+          "bytes": 4378908,
+          "compressed_bytes": 1459726,
+          "crc32": "3f95a93f"
+        },
+        {
+          "name": "train_100_events/event000001098-particles.csv",
+          "bytes": 775157,
+          "compressed_bytes": 249330,
+          "crc32": "c286d66e"
+        },
+        {
+          "name": "train_100_events/event000001057-hits.csv",
+          "bytes": 3686576,
+          "compressed_bytes": 1239914,
+          "crc32": "bc104958"
+        },
+        {
+          "name": "train_100_events/event000001028-particles.csv",
+          "bytes": 933488,
+          "compressed_bytes": 301134,
+          "crc32": "02dc49f5"
+        },
+        {
+          "name": "train_100_events/event000001090-particles.csv",
+          "bytes": 775824,
+          "compressed_bytes": 250656,
+          "crc32": "f0142455"
+        },
+        {
+          "name": "train_100_events/event000001002-hits.csv",
+          "bytes": 4764511,
+          "compressed_bytes": 1580229,
+          "crc32": "59045c8f"
+        },
+        {
+          "name": "train_100_events/event000001090-hits.csv",
+          "bytes": 3779131,
+          "compressed_bytes": 1270548,
+          "crc32": "b81131ca"
+        },
+        {
+          "name": "train_100_events/event000001071-truth.csv",
+          "bytes": 8515374,
+          "compressed_bytes": 3488653,
+          "crc32": "5f6bb2d3"
+        },
+        {
+          "name": "train_100_events/event000001003-hits.csv",
+          "bytes": 3945989,
+          "compressed_bytes": 1323540,
+          "crc32": "ae9e6367"
+        },
+        {
+          "name": "train_100_events/event000001036-truth.csv",
+          "bytes": 8945204,
+          "compressed_bytes": 3662002,
+          "crc32": "dcc7fa78"
+        },
+        {
+          "name": "train_100_events/event000001077-hits.csv",
+          "bytes": 3625619,
+          "compressed_bytes": 1220363,
+          "crc32": "749de12a"
+        },
+        {
+          "name": "train_100_events/event000001031-truth.csv",
+          "bytes": 10456759,
+          "compressed_bytes": 4264114,
+          "crc32": "7d362c45"
+        },
+        {
+          "name": "train_100_events/event000001094-particles.csv",
+          "bytes": 935117,
+          "compressed_bytes": 301825,
+          "crc32": "45630ff8"
+        },
+        {
+          "name": "train_100_events/event000001014-truth.csv",
+          "bytes": 10794463,
+          "compressed_bytes": 4412374,
+          "crc32": "bc943fdf"
+        },
+        {
+          "name": "train_100_events/event000001096-particles.csv",
+          "bytes": 814273,
+          "compressed_bytes": 263114,
+          "crc32": "b40eca19"
+        },
+        {
+          "name": "train_100_events/event000001053-truth.csv",
+          "bytes": 9972283,
+          "compressed_bytes": 4076714,
+          "crc32": "fae89284"
+        },
+        {
+          "name": "train_100_events/event000001023-particles.csv",
+          "bytes": 1051953,
+          "compressed_bytes": 338329,
+          "crc32": "30459a16"
+        },
+        {
+          "name": "train_100_events/event000001098-hits.csv",
+          "bytes": 3789619,
+          "compressed_bytes": 1273039,
+          "crc32": "41315ae0"
+        },
+        {
+          "name": "train_100_events/event000001093-truth.csv",
+          "bytes": 10538914,
+          "compressed_bytes": 4307596,
+          "crc32": "6279cb6c"
+        },
+        {
+          "name": "train_100_events/event000001087-truth.csv",
+          "bytes": 11777328,
+          "compressed_bytes": 4809926,
+          "crc32": "d9d34318"
+        },
+        {
+          "name": "train_100_events/event000001092-particles.csv",
+          "bytes": 981774,
+          "compressed_bytes": 317631,
+          "crc32": "f1a09b63"
+        },
+        {
+          "name": "train_100_events/event000001080-truth.csv",
+          "bytes": 10309341,
+          "compressed_bytes": 4218041,
+          "crc32": "a2cb55db"
+        },
+        {
+          "name": "train_100_events/event000001067-truth.csv",
+          "bytes": 7938611,
+          "compressed_bytes": 3245750,
+          "crc32": "4a7473c2"
+        },
+        {
+          "name": "train_100_events/event000001048-particles.csv",
+          "bytes": 796217,
+          "compressed_bytes": 257022,
+          "crc32": "c3a304c3"
+        },
+        {
+          "name": "train_100_events/event000001034-truth.csv",
+          "bytes": 9775838,
+          "compressed_bytes": 4001508,
+          "crc32": "218c663e"
+        },
+        {
+          "name": "train_100_events/event000001072-truth.csv",
+          "bytes": 8889073,
+          "compressed_bytes": 3638646,
+          "crc32": "b21bb15d"
+        },
+        {
+          "name": "train_100_events/event000001033-cells.csv",
+          "bytes": 10854138,
+          "compressed_bytes": 3085446,
+          "crc32": "9259fc25"
+        },
+        {
+          "name": "train_100_events/event000001010-truth.csv",
+          "bytes": 8810095,
+          "compressed_bytes": 3604326,
+          "crc32": "146f9ef1"
+        },
+        {
+          "name": "train_100_events/event000001037-truth.csv",
+          "bytes": 9846199,
+          "compressed_bytes": 4033031,
+          "crc32": "5e5e1c02"
+        },
+        {
+          "name": "train_100_events/event000001014-particles.csv",
+          "bytes": 1024698,
+          "compressed_bytes": 329550,
+          "crc32": "b27062dd"
+        },
+        {
+          "name": "train_100_events/event000001063-particles.csv",
+          "bytes": 747557,
+          "compressed_bytes": 241285,
+          "crc32": "cab87ddd"
+        },
+        {
+          "name": "train_100_events/event000001024-particles.csv",
+          "bytes": 937988,
+          "compressed_bytes": 301851,
+          "crc32": "5329e3a9"
+        },
+        {
+          "name": "train_100_events/event000001063-hits.csv",
+          "bytes": 3639890,
+          "compressed_bytes": 1226657,
+          "crc32": "8b7480e2"
+        },
+        {
+          "name": "train_100_events/event000001023-truth.csv",
+          "bytes": 10975500,
+          "compressed_bytes": 4480402,
+          "crc32": "d00f18f8"
+        },
+        {
+          "name": "train_100_events/event000001083-cells.csv",
+          "bytes": 12164173,
+          "compressed_bytes": 3451260,
+          "crc32": "cfc62e66"
+        },
+        {
+          "name": "train_100_events/event000001045-cells.csv",
+          "bytes": 12576465,
+          "compressed_bytes": 3562534,
+          "crc32": "6497582c"
+        },
+        {
+          "name": "train_100_events/event000001008-truth.csv",
+          "bytes": 9509021,
+          "compressed_bytes": 3889943,
+          "crc32": "9d0a4ff2"
+        },
+        {
+          "name": "train_100_events/event000001099-truth.csv",
+          "bytes": 10015209,
+          "compressed_bytes": 4098476,
+          "crc32": "aa3a6c18"
+        },
+        {
+          "name": "train_100_events/event000001069-hits.csv",
+          "bytes": 4174722,
+          "compressed_bytes": 1394704,
+          "crc32": "e8a3fe59"
+        },
+        {
+          "name": "train_100_events/event000001056-cells.csv",
+          "bytes": 10799018,
+          "compressed_bytes": 3071155,
+          "crc32": "e63b7575"
+        },
+        {
+          "name": "train_100_events/event000001022-particles.csv",
+          "bytes": 821865,
+          "compressed_bytes": 265411,
+          "crc32": "17874de9"
+        },
+        {
+          "name": "train_100_events/event000001082-hits.csv",
+          "bytes": 3510854,
+          "compressed_bytes": 1183128,
+          "crc32": "f89d933f"
+        },
+        {
+          "name": "train_100_events/event000001034-particles.csv",
+          "bytes": 931528,
+          "compressed_bytes": 300416,
+          "crc32": "877f368e"
+        },
+        {
+          "name": "train_100_events/event000001000-cells.csv",
+          "bytes": 13896647,
+          "compressed_bytes": 3932132,
+          "crc32": "2517f47a"
+        },
+        {
+          "name": "train_100_events/event000001069-particles.csv",
+          "bytes": 892131,
+          "compressed_bytes": 287781,
+          "crc32": "201c94b8"
+        },
+        {
+          "name": "train_100_events/event000001025-cells.csv",
+          "bytes": 13882174,
+          "compressed_bytes": 3928368,
+          "crc32": "5dd1c801"
+        },
+        {
+          "name": "train_100_events/event000001073-truth.csv",
+          "bytes": 9845469,
+          "compressed_bytes": 4029772,
+          "crc32": "e7a41c83"
+        },
+        {
+          "name": "train_100_events/event000001038-hits.csv",
+          "bytes": 4312054,
+          "compressed_bytes": 1438684,
+          "crc32": "3b5a2dfc"
+        },
+        {
+          "name": "train_100_events/event000001030-truth.csv",
+          "bytes": 9702688,
+          "compressed_bytes": 3964400,
+          "crc32": "be57418b"
+        },
+        {
+          "name": "train_100_events/event000001010-cells.csv",
+          "bytes": 11961296,
+          "compressed_bytes": 3391712,
+          "crc32": "9e4e51e5"
+        },
+        {
+          "name": "train_100_events/event000001043-truth.csv",
+          "bytes": 9196876,
+          "compressed_bytes": 3768605,
+          "crc32": "2f0edaaa"
+        },
+        {
+          "name": "train_100_events/event000001033-hits.csv",
+          "bytes": 3623656,
+          "compressed_bytes": 1219452,
+          "crc32": "45597714"
+        },
+        {
+          "name": "train_100_events/event000001077-particles.csv",
+          "bytes": 755498,
+          "compressed_bytes": 244311,
+          "crc32": "9eff13cb"
+        },
+        {
+          "name": "train_100_events/event000001081-cells.csv",
+          "bytes": 12219584,
+          "compressed_bytes": 3471461,
+          "crc32": "115ac3d3"
+        },
+        {
+          "name": "train_100_events/event000001013-truth.csv",
+          "bytes": 9031605,
+          "compressed_bytes": 3693496,
+          "crc32": "148d5de3"
+        },
+        {
+          "name": "train_100_events/event000001035-truth.csv",
+          "bytes": 8130352,
+          "compressed_bytes": 3327836,
+          "crc32": "c769c10f"
+        },
+        {
+          "name": "train_100_events/event000001086-particles.csv",
+          "bytes": 972817,
+          "compressed_bytes": 311779,
+          "crc32": "8f13800b"
+        },
+        {
+          "name": "train_100_events/event000001024-hits.csv",
+          "bytes": 4444193,
+          "compressed_bytes": 1478438,
+          "crc32": "e1795a00"
+        },
+        {
+          "name": "train_100_events/event000001025-particles.csv",
+          "bytes": 969017,
+          "compressed_bytes": 310919,
+          "crc32": "f1f7814e"
+        },
+        {
+          "name": "train_100_events/event000001089-particles.csv",
+          "bytes": 838314,
+          "compressed_bytes": 271505,
+          "crc32": "b56c2515"
+        },
+        {
+          "name": "train_100_events/event000001084-particles.csv",
+          "bytes": 954720,
+          "compressed_bytes": 308796,
+          "crc32": "e65b271a"
+        },
+        {
+          "name": "train_100_events/event000001083-truth.csv",
+          "bytes": 9068154,
+          "compressed_bytes": 3711807,
+          "crc32": "da19d7ba"
+        },
+        {
+          "name": "train_100_events/event000001079-truth.csv",
+          "bytes": 10108654,
+          "compressed_bytes": 4127731,
+          "crc32": "ce5cf021"
+        },
+        {
+          "name": "train_100_events/event000001009-particles.csv",
+          "bytes": 868309,
+          "compressed_bytes": 279923,
+          "crc32": "6133f1b5"
+        },
+        {
+          "name": "train_100_events/event000001093-cells.csv",
+          "bytes": 14154016,
+          "compressed_bytes": 4012335,
+          "crc32": "6ad6b0da"
+        },
+        {
+          "name": "train_100_events/event000001069-cells.csv",
+          "bytes": 12603790,
+          "compressed_bytes": 3573269,
+          "crc32": "76dd8d28"
+        },
+        {
+          "name": "train_100_events/event000001044-hits.csv",
+          "bytes": 3545103,
+          "compressed_bytes": 1195932,
+          "crc32": "340c3bdc"
+        },
+        {
+          "name": "train_100_events/event000001022-truth.csv",
+          "bytes": 8853855,
+          "compressed_bytes": 3624824,
+          "crc32": "e9127964"
+        },
+        {
+          "name": "train_100_events/event000001055-cells.csv",
+          "bytes": 12310087,
+          "compressed_bytes": 3492270,
+          "crc32": "b321b34b"
+        },
+        {
+          "name": "train_100_events/event000001071-particles.csv",
+          "bytes": 786372,
+          "compressed_bytes": 253692,
+          "crc32": "8e2a4318"
+        },
+        {
+          "name": "train_100_events/event000001003-cells.csv",
+          "bytes": 11937888,
+          "compressed_bytes": 3387905,
+          "crc32": "4f51499f"
+        },
+        {
+          "name": "train_100_events/event000001000-hits.csv",
+          "bytes": 4586133,
+          "compressed_bytes": 1524108,
+          "crc32": "1f4d2a26"
+        },
+        {
+          "name": "train_100_events/event000001042-truth.csv",
+          "bytes": 9157878,
+          "compressed_bytes": 3746274,
+          "crc32": "abcfe1b2"
+        },
+        {
+          "name": "train_100_events/event000001076-cells.csv",
+          "bytes": 11493262,
+          "compressed_bytes": 3265506,
+          "crc32": "96405df1"
+        },
+        {
+          "name": "train_100_events/event000001088-particles.csv",
+          "bytes": 964436,
+          "compressed_bytes": 311619,
+          "crc32": "d57f94d6"
+        },
+        {
+          "name": "train_100_events/event000001015-cells.csv",
+          "bytes": 14060665,
+          "compressed_bytes": 3975325,
+          "crc32": "7548ebd6"
+        },
+        {
+          "name": "train_100_events/event000001085-particles.csv",
+          "bytes": 925610,
+          "compressed_bytes": 297687,
+          "crc32": "a741ee23"
+        },
+        {
+          "name": "train_100_events/event000001012-cells.csv",
+          "bytes": 12678540,
+          "compressed_bytes": 3599833,
+          "crc32": "c59c690e"
+        },
+        {
+          "name": "train_100_events/event000001076-truth.csv",
+          "bytes": 8463078,
+          "compressed_bytes": 3466261,
+          "crc32": "eae8721c"
+        },
+        {
+          "name": "train_100_events/event000001094-cells.csv",
+          "bytes": 13284131,
+          "compressed_bytes": 3767241,
+          "crc32": "ea78be28"
+        },
+        {
+          "name": "train_100_events/event000001016-particles.csv",
+          "bytes": 953675,
+          "compressed_bytes": 307019,
+          "crc32": "33dfed93"
+        },
+        {
+          "name": "train_100_events/event000001030-particles.csv",
+          "bytes": 903652,
+          "compressed_bytes": 292081,
+          "crc32": "f8d081cc"
+        },
+        {
+          "name": "train_100_events/event000001065-hits.csv",
+          "bytes": 3981104,
+          "compressed_bytes": 1334049,
+          "crc32": "cd9c5cfe"
+        },
+        {
+          "name": "train_100_events/event000001064-cells.csv",
+          "bytes": 12034847,
+          "compressed_bytes": 3419151,
+          "crc32": "1f41f022"
+        },
+        {
+          "name": "train_100_events/event000001049-truth.csv",
+          "bytes": 9808609,
+          "compressed_bytes": 4008219,
+          "crc32": "493bf249"
+        },
+        {
+          "name": "train_100_events/event000001088-truth.csv",
+          "bytes": 10155407,
+          "compressed_bytes": 4149257,
+          "crc32": "8a1ef09b"
+        },
+        {
+          "name": "train_100_events/event000001019-cells.csv",
+          "bytes": 14224734,
+          "compressed_bytes": 4027196,
+          "crc32": "e8d0a6d7"
+        },
+        {
+          "name": "train_100_events/event000001074-truth.csv",
+          "bytes": 9415129,
+          "compressed_bytes": 3851913,
+          "crc32": "39e86b24"
+        },
+        {
+          "name": "train_100_events/event000001067-particles.csv",
+          "bytes": 727092,
+          "compressed_bytes": 235207,
+          "crc32": "c7937c5a"
+        },
+        {
+          "name": "train_100_events/event000001008-cells.csv",
+          "bytes": 12763100,
+          "compressed_bytes": 3615926,
+          "crc32": "96970c8f"
+        },
+        {
+          "name": "train_100_events/event000001013-hits.csv",
+          "bytes": 4028737,
+          "compressed_bytes": 1347817,
+          "crc32": "69459c88"
+        },
+        {
+          "name": "train_100_events/event000001074-particles.csv",
+          "bytes": 880928,
+          "compressed_bytes": 284033,
+          "crc32": "5a938208"
+        },
+        {
+          "name": "train_100_events/event000001024-cells.csv",
+          "bytes": 13374956,
+          "compressed_bytes": 3791516,
+          "crc32": "ccde610b"
+        },
+        {
+          "name": "train_100_events/event000001072-cells.csv",
+          "bytes": 11907307,
+          "compressed_bytes": 3381205,
+          "crc32": "f43d68d0"
+        },
+        {
+          "name": "train_100_events/event000001036-cells.csv",
+          "bytes": 11939829,
+          "compressed_bytes": 3394342,
+          "crc32": "b803fdb3"
+        },
+        {
+          "name": "train_100_events/event000001078-hits.csv",
+          "bytes": 3766822,
+          "compressed_bytes": 1264041,
+          "crc32": "07c90c63"
+        },
+        {
+          "name": "train_100_events/event000001099-cells.csv",
+          "bytes": 13429143,
+          "compressed_bytes": 3800211,
+          "crc32": "462891f0"
+        },
+        {
+          "name": "train_100_events/event000001094-truth.csv",
+          "bytes": 9896390,
+          "compressed_bytes": 4051519,
+          "crc32": "3ab8c972"
+        },
+        {
+          "name": "train_100_events/event000001072-hits.csv",
+          "bytes": 3968561,
+          "compressed_bytes": 1329897,
+          "crc32": "fcc46971"
+        },
+        {
+          "name": "train_100_events/event000001006-particles.csv",
+          "bytes": 951759,
+          "compressed_bytes": 306653,
+          "crc32": "9c8a1911"
+        },
+        {
+          "name": "train_100_events/event000001097-cells.csv",
+          "bytes": 13884515,
+          "compressed_bytes": 3937534,
+          "crc32": "d148af11"
+        },
+        {
+          "name": "train_100_events/event000001005-truth.csv",
+          "bytes": 9345057,
+          "compressed_bytes": 3826539,
+          "crc32": "12e88ef7"
+        },
+        {
+          "name": "train_100_events/event000001045-hits.csv",
+          "bytes": 4186562,
+          "compressed_bytes": 1400678,
+          "crc32": "5ba5b919"
+        },
+        {
+          "name": "train_100_events/event000001031-particles.csv",
+          "bytes": 992061,
+          "compressed_bytes": 320973,
+          "crc32": "7e550e14"
+        },
+        {
+          "name": "train_100_events/event000001009-cells.csv",
+          "bytes": 12362231,
+          "compressed_bytes": 3506432,
+          "crc32": "06849bde"
+        },
+        {
+          "name": "train_100_events/event000001046-cells.csv",
+          "bytes": 12026729,
+          "compressed_bytes": 3411751,
+          "crc32": "7a4df40d"
+        },
+        {
+          "name": "train_100_events/event000001098-truth.csv",
+          "bytes": 8474766,
+          "compressed_bytes": 3469115,
+          "crc32": "04d530c5"
+        },
+        {
+          "name": "train_100_events/event000001062-hits.csv",
+          "bytes": 2908922,
+          "compressed_bytes": 988509,
+          "crc32": "482fb9ab"
+        },
+        {
+          "name": "train_100_events/event000001053-hits.csv",
+          "bytes": 4432303,
+          "compressed_bytes": 1476658,
+          "crc32": "f6f5f8e1"
+        },
+        {
+          "name": "train_100_events/event000001032-cells.csv",
+          "bytes": 11411755,
+          "compressed_bytes": 3243879,
+          "crc32": "c19c8f27"
+        },
+        {
+          "name": "train_100_events/event000001020-particles.csv",
+          "bytes": 730959,
+          "compressed_bytes": 236972,
+          "crc32": "4445d43a"
+        },
+        {
+          "name": "train_100_events/event000001078-cells.csv",
+          "bytes": 11303300,
+          "compressed_bytes": 3218530,
+          "crc32": "deb0cfd1"
+        },
+        {
+          "name": "train_100_events/event000001086-cells.csv",
+          "bytes": 13776059,
+          "compressed_bytes": 3910498,
+          "crc32": "123c829f"
+        },
+        {
+          "name": "train_100_events/event000001028-hits.csv",
+          "bytes": 4410274,
+          "compressed_bytes": 1470168,
+          "crc32": "e30d5dd5"
+        },
+        {
+          "name": "train_100_events/event000001042-cells.csv",
+          "bytes": 12237604,
+          "compressed_bytes": 3469807,
+          "crc32": "9b966b49"
+        },
+        {
+          "name": "train_100_events/event000001044-truth.csv",
+          "bytes": 7889746,
+          "compressed_bytes": 3236563,
+          "crc32": "76d3c901"
+        },
+        {
+          "name": "train_100_events/event000001021-cells.csv",
+          "bytes": 11842072,
+          "compressed_bytes": 3358338,
+          "crc32": "60ce7d8a"
+        },
+        {
+          "name": "train_100_events/event000001052-cells.csv",
+          "bytes": 11512312,
+          "compressed_bytes": 3268124,
+          "crc32": "a40a6b14"
+        },
+        {
+          "name": "train_100_events/event000001039-truth.csv",
+          "bytes": 7393127,
+          "compressed_bytes": 3024474,
+          "crc32": "6d0f8846"
+        },
+        {
+          "name": "train_100_events/event000001054-hits.csv",
+          "bytes": 3883536,
+          "compressed_bytes": 1303326,
+          "crc32": "dc8e6aea"
+        },
+        {
+          "name": "train_100_events/event000001051-particles.csv",
+          "bytes": 948382,
+          "compressed_bytes": 306111,
+          "crc32": "48148e24"
+        },
+        {
+          "name": "train_100_events/event000001018-hits.csv",
+          "bytes": 3491699,
+          "compressed_bytes": 1177569,
+          "crc32": "efeb6463"
+        },
+        {
+          "name": "train_100_events/event000001057-truth.csv",
+          "bytes": 8237058,
+          "compressed_bytes": 3371438,
+          "crc32": "6ae5d867"
+        },
+        {
+          "name": "train_100_events/event000001050-particles.csv",
+          "bytes": 895760,
+          "compressed_bytes": 288886,
+          "crc32": "d926e46a"
+        },
+        {
+          "name": "train_100_events/event000001019-particles.csv",
+          "bytes": 998219,
+          "compressed_bytes": 322921,
+          "crc32": "ee653881"
+        },
+        {
+          "name": "train_100_events/event000001030-cells.csv",
+          "bytes": 13120172,
+          "compressed_bytes": 3717045,
+          "crc32": "e5657e25"
+        },
+        {
+          "name": "train_100_events/event000001059-truth.csv",
+          "bytes": 9119758,
+          "compressed_bytes": 3733217,
+          "crc32": "e371fd03"
+        },
+        {
+          "name": "train_100_events/event000001073-particles.csv",
+          "bytes": 922584,
+          "compressed_bytes": 297393,
+          "crc32": "64051afe"
+        },
+        {
+          "name": "train_100_events/event000001039-cells.csv",
+          "bytes": 9915533,
+          "compressed_bytes": 2816660,
+          "crc32": "c48db2b7"
+        },
+        {
+          "name": "train_100_events/event000001050-truth.csv",
+          "bytes": 9529988,
+          "compressed_bytes": 3897308,
+          "crc32": "e1ed32bc"
+        },
+        {
+          "name": "train_100_events/event000001066-truth.csv",
+          "bytes": 9832269,
+          "compressed_bytes": 4027229,
+          "crc32": "e5c42a94"
+        },
+        {
+          "name": "train_100_events/event000001005-hits.csv",
+          "bytes": 4165261,
+          "compressed_bytes": 1391585,
+          "crc32": "c0ead4c8"
+        },
+        {
+          "name": "train_100_events/event000001056-particles.csv",
+          "bytes": 729830,
+          "compressed_bytes": 235008,
+          "crc32": "f01d8507"
+        },
+        {
+          "name": "train_100_events/event000001026-cells.csv",
+          "bytes": 14239761,
+          "compressed_bytes": 4035408,
+          "crc32": "8b0a51aa"
+        },
+        {
+          "name": "train_100_events/event000001021-truth.csv",
+          "bytes": 8835697,
+          "compressed_bytes": 3612449,
+          "crc32": "8fd38ef3"
+        },
+        {
+          "name": "train_100_events/event000001008-particles.csv",
+          "bytes": 900620,
+          "compressed_bytes": 290042,
+          "crc32": "4646f139"
+        },
+        {
+          "name": "train_100_events/event000001046-truth.csv",
+          "bytes": 8993520,
+          "compressed_bytes": 3672120,
+          "crc32": "056f8be9"
+        },
+        {
+          "name": "train_100_events/event000001042-hits.csv",
+          "bytes": 4078879,
+          "compressed_bytes": 1364925,
+          "crc32": "5f81a7e5"
+        },
+        {
+          "name": "train_100_events/event000001086-truth.csv",
+          "bytes": 10262393,
+          "compressed_bytes": 4197690,
+          "crc32": "5c22aba9"
+        },
+        {
+          "name": "train_100_events/event000001087-hits.csv",
+          "bytes": 5209873,
+          "compressed_bytes": 1720428,
+          "crc32": "4ac0718b"
+        },
+        {
+          "name": "train_100_events/event000001019-truth.csv",
+          "bytes": 10492085,
+          "compressed_bytes": 4292549,
+          "crc32": "6c5b27f7"
+        },
+        {
+          "name": "train_100_events/event000001045-truth.csv",
+          "bytes": 9406756,
+          "compressed_bytes": 3855138,
+          "crc32": "8c2c0485"
+        },
+        {
+          "name": "train_100_events/event000001057-cells.csv",
+          "bytes": 10968493,
+          "compressed_bytes": 3118658,
+          "crc32": "e0a281fb"
+        },
+        {
+          "name": "train_100_events/event000001038-truth.csv",
+          "bytes": 9694085,
+          "compressed_bytes": 3964378,
+          "crc32": "efc8a418"
+        },
+        {
+          "name": "train_100_events/event000001051-cells.csv",
+          "bytes": 13354114,
+          "compressed_bytes": 3786195,
+          "crc32": "016384b2"
+        },
+        {
+          "name": "train_100_events/event000001014-cells.csv",
+          "bytes": 14529562,
+          "compressed_bytes": 4113578,
+          "crc32": "956841bb"
+        },
+        {
+          "name": "train_100_events/event000001041-cells.csv",
+          "bytes": 11464382,
+          "compressed_bytes": 3260029,
+          "crc32": "718ceb40"
+        },
+        {
+          "name": "train_100_events/event000001075-hits.csv",
+          "bytes": 4052010,
+          "compressed_bytes": 1356583,
+          "crc32": "3e8e16d7"
+        },
+        {
+          "name": "train_100_events/event000001017-truth.csv",
+          "bytes": 10631105,
+          "compressed_bytes": 4342916,
+          "crc32": "ade4caf2"
+        },
+        {
+          "name": "train_100_events/event000001078-particles.csv",
+          "bytes": 793848,
+          "compressed_bytes": 257064,
+          "crc32": "d1de23cd"
+        },
+        {
+          "name": "train_100_events/event000001051-hits.csv",
+          "bytes": 4453192,
+          "compressed_bytes": 1481561,
+          "crc32": "73c2338e"
+        },
+        {
+          "name": "train_100_events/event000001065-truth.csv",
+          "bytes": 8914645,
+          "compressed_bytes": 3651859,
+          "crc32": "0bf24288"
+        },
+        {
+          "name": "train_100_events/event000001032-hits.csv",
+          "bytes": 3827843,
+          "compressed_bytes": 1285113,
+          "crc32": "a137e6a9"
+        },
+        {
+          "name": "train_100_events/event000001029-particles.csv",
+          "bytes": 864099,
+          "compressed_bytes": 279095,
+          "crc32": "9eb8323c"
+        },
+        {
+          "name": "train_100_events/event000001068-particles.csv",
+          "bytes": 801963,
+          "compressed_bytes": 258304,
+          "crc32": "09ec078e"
+        },
+        {
+          "name": "train_100_events/event000001004-cells.csv",
+          "bytes": 16007839,
+          "compressed_bytes": 4524668,
+          "crc32": "faf63741"
+        },
+        {
+          "name": "train_100_events/event000001053-cells.csv",
+          "bytes": 13474582,
+          "compressed_bytes": 3817901,
+          "crc32": "1479eb34"
+        },
+        {
+          "name": "train_100_events/event000001095-hits.csv",
+          "bytes": 4227292,
+          "compressed_bytes": 1410410,
+          "crc32": "3af9ea79"
+        },
+        {
+          "name": "train_100_events/event000001081-truth.csv",
+          "bytes": 9068938,
+          "compressed_bytes": 3710031,
+          "crc32": "5d22f476"
+        },
+        {
+          "name": "train_100_events/event000001063-cells.csv",
+          "bytes": 10992285,
+          "compressed_bytes": 3120941,
+          "crc32": "7e239f3a"
+        },
+        {
+          "name": "train_100_events/event000001004-hits.csv",
+          "bytes": 5267923,
+          "compressed_bytes": 1738619,
+          "crc32": "6a81dfff"
+        },
+        {
+          "name": "train_100_events/event000001010-particles.csv",
+          "bytes": 818648,
+          "compressed_bytes": 265524,
+          "crc32": "4c90631a"
+        },
+        {
+          "name": "train_100_events/event000001070-cells.csv",
+          "bytes": 11828173,
+          "compressed_bytes": 3355820,
+          "crc32": "a52dac94"
+        },
+        {
+          "name": "train_100_events/event000001061-cells.csv",
+          "bytes": 10876601,
+          "compressed_bytes": 3088557,
+          "crc32": "edf6e4a0"
+        },
+        {
+          "name": "train_100_events/event000001011-hits.csv",
+          "bytes": 4456634,
+          "compressed_bytes": 1483601,
+          "crc32": "f44f9e5d"
+        },
+        {
+          "name": "train_100_events/event000001073-hits.csv",
+          "bytes": 4379505,
+          "compressed_bytes": 1459985,
+          "crc32": "dd770c0a"
+        },
+        {
+          "name": "train_100_events/event000001031-hits.csv",
+          "bytes": 4634138,
+          "compressed_bytes": 1538044,
+          "crc32": "187b8ae2"
+        },
+        {
+          "name": "train_100_events/event000001002-particles.csv",
+          "bytes": 1033629,
+          "compressed_bytes": 332461,
+          "crc32": "94d6dad2"
+        },
+        {
+          "name": "train_100_events/event000001098-cells.csv",
+          "bytes": 11299333,
+          "compressed_bytes": 3216247,
+          "crc32": "7a8573ff"
+        },
+        {
+          "name": "train_100_events/event000001034-hits.csv",
+          "bytes": 4347903,
+          "compressed_bytes": 1450961,
+          "crc32": "e01cc4e8"
+        },
+        {
+          "name": "train_100_events/event000001077-truth.csv",
+          "bytes": 8098590,
+          "compressed_bytes": 3314688,
+          "crc32": "6f24d6e0"
+        },
+        {
+          "name": "train_100_events/event000001029-hits.csv",
+          "bytes": 4129240,
+          "compressed_bytes": 1380043,
+          "crc32": "fa0a7254"
+        },
+        {
+          "name": "train_100_events/event000001006-truth.csv",
+          "bytes": 10105967,
+          "compressed_bytes": 4133894,
+          "crc32": "28646873"
+        },
+        {
+          "name": "train_100_events/event000001003-particles.csv",
+          "bytes": 831293,
+          "compressed_bytes": 267992,
+          "crc32": "3d7ff6b1"
+        },
+        {
+          "name": "train_100_events/event000001097-hits.csv",
+          "bytes": 4573917,
+          "compressed_bytes": 1519610,
+          "crc32": "2100954c"
+        },
+        {
+          "name": "train_100_events/event000001089-cells.csv",
+          "bytes": 11964914,
+          "compressed_bytes": 3393182,
+          "crc32": "80ce87fb"
+        },
+        {
+          "name": "train_100_events/event000001020-hits.csv",
+          "bytes": 3550448,
+          "compressed_bytes": 1196849,
+          "crc32": "a47d5037"
+        },
+        {
+          "name": "train_100_events/event000001090-cells.csv",
+          "bytes": 11323428,
+          "compressed_bytes": 3221088,
+          "crc32": "3c00bc1d"
+        },
+        {
+          "name": "train_100_events/event000001043-cells.csv",
+          "bytes": 12427954,
+          "compressed_bytes": 3524476,
+          "crc32": "4d8b134d"
+        },
+        {
+          "name": "train_100_events/event000001004-particles.csv",
+          "bytes": 1148166,
+          "compressed_bytes": 368398,
+          "crc32": "34a4297c"
+        },
+        {
+          "name": "train_100_events/event000001096-hits.csv",
+          "bytes": 3907250,
+          "compressed_bytes": 1310782,
+          "crc32": "a851d06c"
+        },
+        {
+          "name": "train_100_events/event000001047-truth.csv",
+          "bytes": 8150026,
+          "compressed_bytes": 3335692,
+          "crc32": "c8d6c3cd"
+        },
+        {
+          "name": "train_100_events/event000001007-cells.csv",
+          "bytes": 12715579,
+          "compressed_bytes": 3604589,
+          "crc32": "02255ba3"
+        },
+        {
+          "name": "train_100_events/event000001007-truth.csv",
+          "bytes": 9471660,
+          "compressed_bytes": 3870331,
+          "crc32": "6bdf5c76"
+        },
+        {
+          "name": "train_100_events/event000001078-truth.csv",
+          "bytes": 8434365,
+          "compressed_bytes": 3447297,
+          "crc32": "4907e536"
+        },
+        {
+          "name": "train_100_events/event000001050-cells.csv",
+          "bytes": 12800540,
+          "compressed_bytes": 3628811,
+          "crc32": "2b68895a"
+        },
+        {
+          "name": "train_100_events/event000001097-truth.csv",
+          "bytes": 10308973,
+          "compressed_bytes": 4209138,
+          "crc32": "d7b94ea2"
+        },
+        {
+          "name": "train_100_events/event000001041-particles.csv",
+          "bytes": 786070,
+          "compressed_bytes": 254496,
+          "crc32": "687804d4"
+        },
+        {
+          "name": "train_100_events/event000001050-hits.csv",
+          "bytes": 4242551,
+          "compressed_bytes": 1415128,
+          "crc32": "0510291d"
+        },
+        {
+          "name": "train_100_events/event000001034-cells.csv",
+          "bytes": 13296828,
+          "compressed_bytes": 3760014,
+          "crc32": "1207f579"
+        },
+        {
+          "name": "train_100_events/event000001054-cells.csv",
+          "bytes": 11742014,
+          "compressed_bytes": 3338051,
+          "crc32": "0c682600"
+        },
+        {
+          "name": "train_100_events/event000001040-hits.csv",
+          "bytes": 4718482,
+          "compressed_bytes": 1566153,
+          "crc32": "5bcf030d"
+        },
+        {
+          "name": "train_100_events/event000001006-hits.csv",
+          "bytes": 4493848,
+          "compressed_bytes": 1495411,
+          "crc32": "803439cd"
+        },
+        {
+          "name": "train_100_events/event000001032-particles.csv",
+          "bytes": 790110,
+          "compressed_bytes": 254352,
+          "crc32": "86432c6a"
+        },
+        {
+          "name": "train_100_events/event000001048-truth.csv",
+          "bytes": 8549931,
+          "compressed_bytes": 3503990,
+          "crc32": "2115ac1f"
+        },
+        {
+          "name": "train_100_events/event000001030-hits.csv",
+          "bytes": 4315225,
+          "compressed_bytes": 1438029,
+          "crc32": "91d7c2e2"
+        },
+        {
+          "name": "train_100_events/event000001091-hits.csv",
+          "bytes": 3743954,
+          "compressed_bytes": 1258812,
+          "crc32": "648f2b61"
+        },
+        {
+          "name": "train_100_events/event000001012-particles.csv",
+          "bytes": 879831,
+          "compressed_bytes": 283726,
+          "crc32": "86429597"
+        },
+        {
+          "name": "train_100_events/event000001060-cells.csv",
+          "bytes": 13264399,
+          "compressed_bytes": 3753225,
+          "crc32": "6303cdc2"
+        },
+        {
+          "name": "train_100_events/event000001009-hits.csv",
+          "bytes": 4115095,
+          "compressed_bytes": 1375471,
+          "crc32": "9d7b843e"
+        },
+        {
+          "name": "train_100_events/event000001043-particles.csv",
+          "bytes": 864660,
+          "compressed_bytes": 279866,
+          "crc32": "51da9157"
+        },
+        {
+          "name": "train_100_events/event000001099-hits.csv",
+          "bytes": 4450580,
+          "compressed_bytes": 1481780,
+          "crc32": "502ff18b"
+        },
+        {
+          "name": "train_100_events/event000001063-truth.csv",
+          "bytes": 8112442,
+          "compressed_bytes": 3327317,
+          "crc32": "ea7e4027"
+        },
+        {
+          "name": "train_100_events/event000001006-cells.csv",
+          "bytes": 13613426,
+          "compressed_bytes": 3858414,
+          "crc32": "5f0e2f35"
+        },
+        {
+          "name": "train_100_events/event000001037-particles.csv",
+          "bytes": 934612,
+          "compressed_bytes": 301060,
+          "crc32": "6ba95847"
+        },
+        {
+          "name": "train_100_events/event000001044-particles.csv",
+          "bytes": 725349,
+          "compressed_bytes": 234758,
+          "crc32": "d481cd4b"
+        },
+        {
+          "name": "train_100_events/event000001077-cells.csv",
+          "bytes": 10873241,
+          "compressed_bytes": 3090813,
+          "crc32": "2470288c"
+        },
+        {
+          "name": "train_100_events/event000001008-hits.csv",
+          "bytes": 4234281,
+          "compressed_bytes": 1412451,
+          "crc32": "9c2d5d5b"
+        },
+        {
+          "name": "train_100_events/event000001076-particles.csv",
+          "bytes": 785482,
+          "compressed_bytes": 254078,
+          "crc32": "cea16465"
+        },
+        {
+          "name": "train_100_events/event000001047-particles.csv",
+          "bytes": 748743,
+          "compressed_bytes": 241615,
+          "crc32": "25aa410b"
+        },
+        {
+          "name": "train_100_events/event000001005-particles.csv",
+          "bytes": 883778,
+          "compressed_bytes": 285933,
+          "crc32": "840bf6d1"
+        },
+        {
+          "name": "train_100_events/event000001071-cells.csv",
+          "bytes": 11499205,
+          "compressed_bytes": 3270461,
+          "crc32": "9ec89235"
+        },
+        {
+          "name": "train_100_events/event000001025-hits.csv",
+          "bytes": 4550834,
+          "compressed_bytes": 1514898,
+          "crc32": "30ce558c"
+        },
+        {
+          "name": "train_100_events/event000001073-cells.csv",
+          "bytes": 13179437,
+          "compressed_bytes": 3730479,
+          "crc32": "f69e527f"
+        },
+        {
+          "name": "train_100_events/event000001096-cells.csv",
+          "bytes": 11719427,
+          "compressed_bytes": 3329770,
+          "crc32": "df32b478"
+        },
+        {
+          "name": "train_100_events/event000001080-particles.csv",
+          "bytes": 977169,
+          "compressed_bytes": 315295,
+          "crc32": "4d3c09cb"
+        },
+        {
+          "name": "train_100_events/event000001022-cells.csv",
+          "bytes": 11926389,
+          "compressed_bytes": 3383605,
+          "crc32": "88911a7a"
+        },
+        {
+          "name": "train_100_events/event000001042-particles.csv",
+          "bytes": 863302,
+          "compressed_bytes": 278427,
+          "crc32": "1fdaa40a"
+        },
+        {
+          "name": "train_100_events/event000001071-hits.csv",
+          "bytes": 3805860,
+          "compressed_bytes": 1278607,
+          "crc32": "5863ca96"
+        },
+        {
+          "name": "train_100_events/event000001091-cells.csv",
+          "bytes": 11322868,
+          "compressed_bytes": 3213361,
+          "crc32": "5670e862"
+        },
+        {
+          "name": "train_100_events/event000001016-truth.csv",
+          "bytes": 10057863,
+          "compressed_bytes": 4104863,
+          "crc32": "af67163a"
+        },
+        {
+          "name": "train_100_events/event000001000-truth.csv",
+          "bytes": 10333730,
+          "compressed_bytes": 4225385,
+          "crc32": "3ecf391a"
+        },
+        {
+          "name": "train_100_events/event000001061-particles.csv",
+          "bytes": 754082,
+          "compressed_bytes": 243798,
+          "crc32": "7e4d4eb4"
+        },
+        {
+          "name": "train_100_events/event000001001-cells.csv",
+          "bytes": 10708751,
+          "compressed_bytes": 3044324,
+          "crc32": "117e3a42"
+        },
+        {
+          "name": "train_100_events/event000001055-hits.csv",
+          "bytes": 4051901,
+          "compressed_bytes": 1356949,
+          "crc32": "6ab6aacd"
+        },
+        {
+          "name": "train_100_events/event000001041-hits.csv",
+          "bytes": 3832023,
+          "compressed_bytes": 1286840,
+          "crc32": "9be24aa0"
+        },
+        {
+          "name": "train_100_events/event000001079-particles.csv",
+          "bytes": 944033,
+          "compressed_bytes": 305244,
+          "crc32": "6ee552e8"
+        },
+        {
+          "name": "train_100_events/event000001018-particles.csv",
+          "bytes": 711016,
+          "compressed_bytes": 230172,
+          "crc32": "0ca230f7"
+        },
+        {
+          "name": "train_100_events/event000001041-truth.csv",
+          "bytes": 8570985,
+          "compressed_bytes": 3516492,
+          "crc32": "e13eda86"
+        },
+        {
+          "name": "train_100_events/event000001015-truth.csv",
+          "bytes": 10469908,
+          "compressed_bytes": 4279045,
+          "crc32": "a384cc7f"
+        },
+        {
+          "name": "train_100_events/event000001020-cells.csv",
+          "bytes": 10578376,
+          "compressed_bytes": 3008624,
+          "crc32": "1c3c7367"
+        },
+        {
+          "name": "train_100_events/event000001079-cells.csv",
+          "bytes": 13519223,
+          "compressed_bytes": 3832676,
+          "crc32": "7617a2da"
+        },
+        {
+          "name": "train_100_events/event000001033-truth.csv",
+          "bytes": 8077929,
+          "compressed_bytes": 3306050,
+          "crc32": "b01200c8"
+        },
+        {
+          "name": "train_100_events/event000001062-cells.csv",
+          "bytes": 8562186,
+          "compressed_bytes": 2427680,
+          "crc32": "16aaf648"
+        },
+        {
+          "name": "train_100_events/event000001040-truth.csv",
+          "bytes": 10631204,
+          "compressed_bytes": 4349084,
+          "crc32": "e67c415c"
+        },
+        {
+          "name": "train_100_events/event000001059-particles.csv",
+          "bytes": 842477,
+          "compressed_bytes": 272500,
+          "crc32": "61893712"
+        },
+        {
+          "name": "train_100_events/event000001059-hits.csv",
+          "bytes": 4068443,
+          "compressed_bytes": 1359960,
+          "crc32": "bdae928c"
+        },
+        {
+          "name": "train_100_events/event000001022-hits.csv",
+          "bytes": 3950459,
+          "compressed_bytes": 1324328,
+          "crc32": "9832e0b7"
+        },
+        {
+          "name": "train_100_events/event000001062-truth.csv",
+          "bytes": 6401373,
+          "compressed_bytes": 2619417,
+          "crc32": "3a2f5428"
+        },
+        {
+          "name": "train_100_events/event000001012-truth.csv",
+          "bytes": 9396042,
+          "compressed_bytes": 3845301,
+          "crc32": "65abb6be"
+        },
+        {
+          "name": "train_100_events/event000001060-truth.csv",
+          "bytes": 9896938,
+          "compressed_bytes": 4044754,
+          "crc32": "0e4c8dfe"
+        },
+        {
+          "name": "train_100_events/event000001048-cells.csv",
+          "bytes": 11527798,
+          "compressed_bytes": 3279507,
+          "crc32": "5574ded6"
+        },
+        {
+          "name": "train_100_events/event000001095-cells.csv",
+          "bytes": 12892277,
+          "compressed_bytes": 3654084,
+          "crc32": "e4043142"
+        },
+        {
+          "name": "train_100_events/event000001085-cells.csv",
+          "bytes": 13280973,
+          "compressed_bytes": 3757895,
+          "crc32": "023ebd11"
+        },
+        {
+          "name": "train_100_events/event000001012-hits.csv",
+          "bytes": 4179733,
+          "compressed_bytes": 1396228,
+          "crc32": "95acd9c1"
+        },
+        {
+          "name": "train_100_events/event000001087-particles.csv",
+          "bytes": 1128915,
+          "compressed_bytes": 364229,
+          "crc32": "e9265c03"
+        },
+        {
+          "name": "train_100_events/event000001065-cells.csv",
+          "bytes": 11984884,
+          "compressed_bytes": 3398408,
+          "crc32": "7086ddac"
+        },
+        {
+          "name": "train_100_events/event000001086-hits.csv",
+          "bytes": 4558502,
+          "compressed_bytes": 1515538,
+          "crc32": "345a5e47"
+        },
+        {
+          "name": "train_100_events/event000001079-hits.csv",
+          "bytes": 4489168,
+          "compressed_bytes": 1493319,
+          "crc32": "3552b5e0"
+        },
+        {
+          "name": "train_100_events/event000001070-particles.csv",
+          "bytes": 816566,
+          "compressed_bytes": 264303,
+          "crc32": "3d433131"
+        },
+        {
+          "name": "train_100_events/event000001038-particles.csv",
+          "bytes": 919742,
+          "compressed_bytes": 296630,
+          "crc32": "33675107"
+        },
+        {
+          "name": "train_100_events/event000001017-hits.csv",
+          "bytes": 4712230,
+          "compressed_bytes": 1563438,
+          "crc32": "fac72844"
+        },
+        {
+          "name": "train_100_events/event000001021-particles.csv",
+          "bytes": 831466,
+          "compressed_bytes": 270150,
+          "crc32": "bfb61349"
+        },
+        {
+          "name": "train_100_events/event000001036-particles.csv",
+          "bytes": 829580,
+          "compressed_bytes": 267769,
+          "crc32": "540e300f"
+        },
+        {
+          "name": "train_100_events/event000001002-truth.csv",
+          "bytes": 10741949,
+          "compressed_bytes": 4393214,
+          "crc32": "8f84bd98"
+        },
+        {
+          "name": "train_100_events/event000001011-truth.csv",
+          "bytes": 10028334,
+          "compressed_bytes": 4097424,
+          "crc32": "3ec3f307"
+        },
+        {
+          "name": "train_100_events/event000001076-hits.csv",
+          "bytes": 3786292,
+          "compressed_bytes": 1272126,
+          "crc32": "0e445b13"
+        },
+        {
+          "name": "train_100_events/event000001001-particles.csv",
+          "bytes": 722442,
+          "compressed_bytes": 233445,
+          "crc32": "7ca44522"
+        },
+        {
+          "name": "train_100_events/event000001068-hits.csv",
+          "bytes": 3847315,
+          "compressed_bytes": 1291673,
+          "crc32": "3333e4ea"
+        },
+        {
+          "name": "train_100_events/event000001039-hits.csv",
+          "bytes": 3329640,
+          "compressed_bytes": 1124571,
+          "crc32": "743f6758"
+        },
+        {
+          "name": "train_100_events/event000001090-truth.csv",
+          "bytes": 8445613,
+          "compressed_bytes": 3464338,
+          "crc32": "1bc7e4a8"
+        },
+        {
+          "name": "train_100_events/event000001095-particles.csv",
+          "bytes": 882384,
+          "compressed_bytes": 283978,
+          "crc32": "ed75cbf4"
+        },
+        {
+          "name": "train_100_events/event000001066-cells.csv",
+          "bytes": 13263362,
+          "compressed_bytes": 3756444,
+          "crc32": "d77d6b71"
+        },
+        {
+          "name": "train_100_events/event000001069-truth.csv",
+          "bytes": 9366885,
+          "compressed_bytes": 3835203,
+          "crc32": "e73d484c"
+        },
+        {
+          "name": "train_100_events/event000001017-particles.csv",
+          "bytes": 1003125,
+          "compressed_bytes": 323654,
+          "crc32": "542aa34b"
+        },
+        {
+          "name": "train_100_events/event000001029-cells.csv",
+          "bytes": 12435306,
+          "compressed_bytes": 3526549,
+          "crc32": "72723101"
+        },
+        {
+          "name": "train_100_events/event000001025-truth.csv",
+          "bytes": 10246504,
+          "compressed_bytes": 4193168,
+          "crc32": "36057ca2"
+        },
+        {
+          "name": "train_100_events/event000001013-particles.csv",
+          "bytes": 834833,
+          "compressed_bytes": 269877,
+          "crc32": "07826f50"
+        },
+        {
+          "name": "train_100_events/event000001068-cells.csv",
+          "bytes": 11605415,
+          "compressed_bytes": 3299817,
+          "crc32": "d485c261"
+        },
+        {
+          "name": "train_100_events/event000001061-hits.csv",
+          "bytes": 3632425,
+          "compressed_bytes": 1222434,
+          "crc32": "65a74e39"
+        },
+        {
+          "name": "train_100_events/event000001032-truth.csv",
+          "bytes": 8554936,
+          "compressed_bytes": 3506090,
+          "crc32": "08a19ee6"
+        },
+        {
+          "name": "train_100_events/event000001094-hits.csv",
+          "bytes": 4404826,
+          "compressed_bytes": 1466180,
+          "crc32": "f46dffe6"
+        },
+        {
+          "name": "train_100_events/event000001081-particles.csv",
+          "bytes": 849507,
+          "compressed_bytes": 273020,
+          "crc32": "cf0e5c01"
+        },
+        {
+          "name": "train_100_events/event000001080-cells.csv",
+          "bytes": 13888355,
+          "compressed_bytes": 3934066,
+          "crc32": "97c854b6"
+        },
+        {
+          "name": "train_100_events/event000001000-particles.csv",
+          "bytes": 991329,
+          "compressed_bytes": 319903,
+          "crc32": "6db9f43c"
+        },
+        {
+          "name": "train_100_events/event000001007-particles.csv",
+          "bytes": 885978,
+          "compressed_bytes": 285289,
+          "crc32": "fe9eec09"
+        },
+        {
+          "name": "train_100_events/event000001018-cells.csv",
+          "bytes": 10453282,
+          "compressed_bytes": 2970394,
+          "crc32": "8d225958"
+        },
+        {
+          "name": "train_100_events/event000001058-truth.csv",
+          "bytes": 10154172,
+          "compressed_bytes": 4142921,
+          "crc32": "8a2a4674"
+        },
+        {
+          "name": "train_100_events/event000001047-hits.csv",
+          "bytes": 3656061,
+          "compressed_bytes": 1231284,
+          "crc32": "3241e734"
+        },
+        {
+          "name": "train_100_events/event000001058-particles.csv",
+          "bytes": 956342,
+          "compressed_bytes": 308109,
+          "crc32": "729038c5"
+        },
+        {
+          "name": "train_100_events/event000001046-particles.csv",
+          "bytes": 845565,
+          "compressed_bytes": 274578,
+          "crc32": "bd5f8b30"
+        },
+        {
+          "name": "train_100_events/event000001007-hits.csv",
+          "bytes": 4214633,
+          "compressed_bytes": 1407590,
+          "crc32": "b8f07753"
+        },
+        {
+          "name": "train_100_events/event000001001-truth.csv",
+          "bytes": 7887586,
+          "compressed_bytes": 3227009,
+          "crc32": "4d1b865e"
+        },
+        {
+          "name": "train_100_events/event000001033-particles.csv",
+          "bytes": 740363,
+          "compressed_bytes": 240229,
+          "crc32": "9d0c4ff7"
+        },
+        {
+          "name": "train_100_events/event000001084-hits.csv",
+          "bytes": 4495869,
+          "compressed_bytes": 1496790,
+          "crc32": "ec352961"
+        },
+        {
+          "name": "train_100_events/event000001074-hits.csv",
+          "bytes": 4196409,
+          "compressed_bytes": 1401133,
+          "crc32": "c08b29b9"
+        },
+        {
+          "name": "train_100_events/event000001017-cells.csv",
+          "bytes": 14122876,
+          "compressed_bytes": 4010126,
+          "crc32": "444a1c51"
+        },
+        {
+          "name": "train_100_events/event000001027-truth.csv",
+          "bytes": 9896477,
+          "compressed_bytes": 4047107,
+          "crc32": "7025b6df"
+        },
+        {
+          "name": "train_100_events/event000001091-particles.csv",
+          "bytes": 771911,
+          "compressed_bytes": 249255,
+          "crc32": "58b14998"
+        },
+        {
+          "name": "train_100_events/event000001075-truth.csv",
+          "bytes": 9092970,
+          "compressed_bytes": 3721396,
+          "crc32": "83bbc71c"
+        },
+        {
+          "name": "train_100_events/event000001083-hits.csv",
+          "bytes": 4043885,
+          "compressed_bytes": 1353537,
+          "crc32": "7c9b0c11"
+        },
+        {
+          "name": "train_100_events/event000001029-truth.csv",
+          "bytes": 9271172,
+          "compressed_bytes": 3791259,
+          "crc32": "8fb6a18a"
+        },
+        {
+          "name": "train_100_events/event000001049-particles.csv",
+          "bytes": 930579,
+          "compressed_bytes": 300539,
+          "crc32": "392765a7"
+        },
+        {
+          "name": "train_100_events/event000001015-hits.csv",
+          "bytes": 4641410,
+          "compressed_bytes": 1543516,
+          "crc32": "842eadbd"
+        },
+        {
+          "name": "train_100_events/event000001027-cells.csv",
+          "bytes": 13344235,
+          "compressed_bytes": 3778062,
+          "crc32": "16d2777e"
+        },
+        {
+          "name": "train_100_events/event000001045-particles.csv",
+          "bytes": 880648,
+          "compressed_bytes": 284058,
+          "crc32": "88c95942"
+        },
+        {
+          "name": "train_100_events/event000001064-particles.csv",
+          "bytes": 837161,
+          "compressed_bytes": 269828,
+          "crc32": "c85fdd8b"
+        },
+        {
+          "name": "train_100_events/event000001085-truth.csv",
+          "bytes": 9907734,
+          "compressed_bytes": 4056175,
+          "crc32": "b21ddc42"
+        },
+        {
+          "name": "train_100_events/event000001064-hits.csv",
+          "bytes": 4013748,
+          "compressed_bytes": 1343543,
+          "crc32": "02e5a76e"
+        },
+        {
+          "name": "train_100_events/event000001031-cells.csv",
+          "bytes": 13904238,
+          "compressed_bytes": 3942129,
+          "crc32": "19c45712"
+        },
+        {
+          "name": "train_100_events/event000001081-hits.csv",
+          "bytes": 4042271,
+          "compressed_bytes": 1352474,
+          "crc32": "52b7f136"
+        },
+        {
+          "name": "train_100_events/event000001084-truth.csv",
+          "bytes": 10099420,
+          "compressed_bytes": 4136193,
+          "crc32": "ff68a937"
+        },
+        {
+          "name": "train_100_events/event000001083-particles.csv",
+          "bytes": 847595,
+          "compressed_bytes": 274324,
+          "crc32": "7570a075"
+        },
+        {
+          "name": "train_100_events/event000001052-hits.csv",
+          "bytes": 3801020,
+          "compressed_bytes": 1277564,
+          "crc32": "4216a236"
+        },
+        {
+          "name": "train_100_events/event000001065-particles.csv",
+          "bytes": 828929,
+          "compressed_bytes": 268512,
+          "crc32": "30b8a57a"
+        },
+        {
+          "name": "train_100_events/event000001088-hits.csv",
+          "bytes": 4513170,
+          "compressed_bytes": 1500893,
+          "crc32": "06d60375"
+        },
+        {
+          "name": "train_100_events/event000001016-cells.csv",
+          "bytes": 13365717,
+          "compressed_bytes": 3791032,
+          "crc32": "3ee8896e"
+        },
+        {
+          "name": "train_100_events/event000001014-hits.csv",
+          "bytes": 4789202,
+          "compressed_bytes": 1588517,
+          "crc32": "5ece2d3e"
+        },
+        {
+          "name": "train_100_events/event000001074-cells.csv",
+          "bytes": 12573919,
+          "compressed_bytes": 3565896,
+          "crc32": "50f17606"
+        },
+        {
+          "name": "train_100_events/event000001057-particles.csv",
+          "bytes": 753453,
+          "compressed_bytes": 242650,
+          "crc32": "f9b9f447"
+        },
+        {
+          "name": "train_100_events/event000001023-cells.csv",
+          "bytes": 14654846,
+          "compressed_bytes": 4150744,
+          "crc32": "c345bfc0"
+        },
+        {
+          "name": "train_100_events/event000001092-hits.csv",
+          "bytes": 4582400,
+          "compressed_bytes": 1522396,
+          "crc32": "c3f185c1"
+        },
+        {
+          "name": "train_100_events/event000001015-particles.csv",
+          "bytes": 995164,
+          "compressed_bytes": 321435,
+          "crc32": "e49a1cc8"
+        },
+        {
+          "name": "train_100_events/event000001093-particles.csv",
+          "bytes": 1011702,
+          "compressed_bytes": 324988,
+          "crc32": "1d3b4060"
+        },
+        {
+          "name": "train_100_events/event000001089-hits.csv",
+          "bytes": 4007871,
+          "compressed_bytes": 1341554,
+          "crc32": "ad5897f8"
+        },
+        {
+          "name": "train_100_events/event000001070-hits.csv",
+          "bytes": 3914430,
+          "compressed_bytes": 1313067,
+          "crc32": "47bcf1a4"
+        },
+        {
+          "name": "train_100_events/event000001075-particles.csv",
+          "bytes": 856251,
+          "compressed_bytes": 277335,
+          "crc32": "b9f41cdb"
+        },
+        {
+          "name": "train_100_events/event000001036-hits.csv",
+          "bytes": 3988186,
+          "compressed_bytes": 1335112,
+          "crc32": "933fa26b"
+        },
+        {
+          "name": "train_100_events/event000001028-truth.csv",
+          "bytes": 9920547,
+          "compressed_bytes": 4058251,
+          "crc32": "0c6b8c74"
+        },
+        {
+          "name": "train_100_events/event000001088-cells.csv",
+          "bytes": 13696255,
+          "compressed_bytes": 3882211,
+          "crc32": "e414274a"
+        },
+        {
+          "name": "train_100_events/event000001035-cells.csv",
+          "bytes": 11153965,
+          "compressed_bytes": 3163414,
+          "crc32": "f50defbd"
+        },
+        {
+          "name": "train_100_events/event000001011-cells.csv",
+          "bytes": 13507353,
+          "compressed_bytes": 3824478,
+          "crc32": "214af66e"
+        },
+        {
+          "name": "train_100_events/event000001024-truth.csv",
+          "bytes": 9998373,
+          "compressed_bytes": 4087232,
+          "crc32": "bb604032"
+        },
+        {
+          "name": "train_100_events/event000001046-hits.csv",
+          "bytes": 4007645,
+          "compressed_bytes": 1341287,
+          "crc32": "25f0b86d"
+        },
+        {
+          "name": "train_100_events/event000001028-cells.csv",
+          "bytes": 13313199,
+          "compressed_bytes": 3769998,
+          "crc32": "b6866cb6"
+        },
+        {
+          "name": "train_100_events/event000001066-particles.csv",
+          "bytes": 926766,
+          "compressed_bytes": 299912,
+          "crc32": "48e91dba"
+        },
+        {
+          "name": "train_100_events/event000001026-particles.csv",
+          "bytes": 998441,
+          "compressed_bytes": 321954,
+          "crc32": "65f56ffd"
+        },
+        {
+          "name": "train_100_events/event000001001-hits.csv",
+          "bytes": 3535721,
+          "compressed_bytes": 1190287,
+          "crc32": "b25fc047"
+        },
+        {
+          "name": "train_100_events/event000001035-hits.csv",
+          "bytes": 3647132,
+          "compressed_bytes": 1228238,
+          "crc32": "cd1bf1f6"
+        },
+        {
+          "name": "train_100_events/event000001040-particles.csv",
+          "bytes": 1008495,
+          "compressed_bytes": 326415,
+          "crc32": "03d36014"
+        },
+        {
+          "name": "train_100_events/event000001049-cells.csv",
+          "bytes": 13323987,
+          "compressed_bytes": 3771121,
+          "crc32": "c7369075"
+        },
+        {
+          "name": "train_100_events/event000001080-hits.csv",
+          "bytes": 4576479,
+          "compressed_bytes": 1522116,
+          "crc32": "bacf873d"
+        },
+        {
+          "name": "train_100_events/event000001044-cells.csv",
+          "bytes": 10655915,
+          "compressed_bytes": 3022757,
+          "crc32": "01775d40"
+        },
+        {
+          "name": "train_100_events/event000001055-particles.csv",
+          "bytes": 844279,
+          "compressed_bytes": 272168,
+          "crc32": "ccdd4f40"
+        },
+        {
+          "name": "train_100_events/event000001020-truth.csv",
+          "bytes": 7917382,
+          "compressed_bytes": 3240866,
+          "crc32": "88c4fa24"
+        },
+        {
+          "name": "train_100_events/event000001003-truth.csv",
+          "bytes": 8846236,
+          "compressed_bytes": 3622123,
+          "crc32": "9dda07d0"
+        },
+        {
+          "name": "train_100_events/event000001097-particles.csv",
+          "bytes": 965384,
+          "compressed_bytes": 310881,
+          "crc32": "9454ca43"
+        },
+        {
+          "name": "train_100_events/event000001052-particles.csv",
+          "bytes": 788050,
+          "compressed_bytes": 253794,
+          "crc32": "e972cbe0"
+        },
+        {
+          "name": "train_100_events/event000001058-cells.csv",
+          "bytes": 13546138,
+          "compressed_bytes": 3839958,
+          "crc32": "1ed4b606"
+        }
+      ]
+    }
+  ],
+  "compressed_bytes": 903185165,
+  "event_count": 100,
+  "extracted_bytes": 84273815,
+  "extracted": [
+    "detectors.csv",
+    "event000001040-cells.csv",
+    "event000001040-hits.csv",
+    "event000001040-particles.csv",
+    "event000001040-truth.csv",
+    "event000001071-cells.csv",
+    "event000001071-hits.csv",
+    "event000001071-particles.csv",
+    "event000001071-truth.csv",
+    "event000001074-cells.csv",
+    "event000001074-hits.csv",
+    "event000001074-particles.csv",
+    "event000001074-truth.csv"
+  ],
+  "direct_detector_provenance": "detector_geometry.json",
+  "procedure": "Inventory ZIP central directories and CRC-check each selectively extracted ZIP member.",
+  "zip_integrity_scope": "Central directory for all members; decompression and CRC only for selected development files and any selected geometry ZIP member.",
+  "blacklist_policy": "Inventory only. Retain affected particles in the primary metrics."
+}

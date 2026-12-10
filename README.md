@@ -4,6 +4,8 @@ Physics-Informed Graph Learning for Efficient Charged Particle Track Reconstruct
 
 Phase 0 implements a single-threaded C++20 graph constructor for the inner pixel barrel of the simulated TrackML detector. The CLI uses hit measurements and detector metadata. Independent Python tooling inventories the training sample, freezes an event-level split, audits data, evaluates graphs and produces figures.
 
+Phase 0.1 completed real-data validation on the prespecified TrackML development event. Both backends produced identical canonical edges across all three frozen cuts. The reference cut retained 45.72% of eligible truth edges at 3.54% edge purity. The report records full-event verification, timing, topology limits and the exact split.
+
 [Phase 0 report](docs/PHASE0_EXPERIMENT_REPORT.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Research rules](AGENTS.md)
 
 ```text

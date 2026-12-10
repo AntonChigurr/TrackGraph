@@ -17,7 +17,13 @@ PHASE = Path("experiments/phase0/config.json")
 METADATA = Path("data/metadata")
 DATA = Path("data/processed")
 OUTPUT = Path("results/phase0")
-TIMINGS = ("csv_ms", "geometry_ms", "index_ms", "enumeration_ms", "storage_ms", "build_ms")
+BUILD_TIMINGS = ("geometry_ms", "index_ms", "enumeration_ms", "storage_ms")
+TIMINGS = ("csv_ms", *BUILD_TIMINGS, "build_ms", "export_ms")
+
+
+def summarize(values):
+    median = statistics.median(values)
+    return median, statistics.median(abs(value - median) for value in values)
 
 
 def edges_from(path):
@@ -67,8 +73,8 @@ def main():
                                    str(cut["z0_mm"]), str(config["min_dr_mm"]), str(config["max_edges"])]
                         samples = []
                         total = config["warmups"] + config["repeats"]
-                        for trial in range(total + 1):
-                            call = command + [str(export) if trial == total else "-"]
+                        for trial in range(total):
+                            call = command + [str(export)]
                             commands.append(call)
                             log.write(subprocess.list2cmdline(call) + "\n")
                             log.flush()
@@ -77,48 +83,65 @@ def main():
                             log.flush()
                             run.check_returncode()
                             sample = json.loads(run.stdout)
-                            sample["build_ms"] = sum(sample[k] for k in TIMINGS[1:-1])
-                            if config["warmups"] <= trial < total:
+                            sample["build_ms"] = sum(sample[k] for k in BUILD_TIMINGS)
+                            if config["warmups"] <= trial:
                                 samples.append(sample)
-                            if trial == total:
-                                geometry_stats[backend] = sample
+                        geometry_stats[backend] = sample
                         exports[backend] = export
                         numbers = {"event": event, "cut": cut["name"], "backend": backend,
                                    "repeats": len(samples), "threads": 1}
                         for key in TIMINGS:
                             values = [sample[key] for sample in samples]
-                            med = statistics.median(values)
-                            numbers[key + "_median"] = med
-                            numbers[key + "_mad"] = statistics.median(abs(v - med) for v in values)
+                            numbers[key + "_median"], numbers[key + "_mad"] = summarize(values)
+                        peaks = [s["peak_working_set_bytes"] for s in samples if s["peak_working_set_bytes"] is not None]
+                        numbers["max_peak_working_set_bytes"] = max(peaks, default=None)
                         benchmarks.append({**numbers, **{k: geometry_stats[backend][k]
                                           for k in ("edges", "edge_bytes", "retained_bytes", "comparisons")}})
                     if sha256(exports["brute"]) != sha256(exports["indexed"]):
                         raise ValueError(f"canonical edge mismatch: {event} {cut['name']}")
                     stats = geometry_stats["indexed"]
                     ranks = {layer: i for i, layer in enumerate(stats["layers"])}
-                    start = perf_counter()
-                    measured = evaluate(*event_data, ranks, edges_from(exports["indexed"]))
-                    evaluation_ms = (perf_counter() - start) * 1000
+                    samples = []
+                    for trial in range(config["warmups"] + config["repeats"]):
+                        start = perf_counter()
+                        measured = evaluate(*event_data, ranks, edges_from(exports["indexed"]))
+                        if trial >= config["warmups"]:
+                            samples.append((perf_counter() - start) * 1000)
+                    evaluation_median, evaluation_mad = summarize(samples)
                     event_metrics.append({"event": event, "cut": cut["name"], **measured,
-                                          "evaluation_ms": evaluation_ms, "canonical_match": True})
+                                          "evaluation_ms_median": evaluation_median,
+                                          "evaluation_ms_mad": evaluation_mad,
+                                          "evaluation_ms_samples": samples,
+                                          "edge_bytes": stats["edge_bytes"], "retained_bytes": stats["retained_bytes"],
+                                          "canonical_sha256": sha256(exports["indexed"]), "canonical_match": True})
                     if plot_inputs is None and cut["name"] == "reference":
                         plot_inputs = (event, event_data, ranks, exports["indexed"])
                         plot_path = Path(work) / "plot.csv"
-                        plot_path.write_bytes(exports["indexed"].read_bytes())
+                        exports["indexed"].replace(plot_path)
                         plot_inputs = (*plot_inputs[:3], plot_path)
             from .figures import plot
             figures = plot(*plot_inputs, event_metrics, benchmarks, OUTPUT / "figures")
     hashes = {name: sha256(OUTPUT / "figures" / name) for name in figures}
     write_csv(OUTPUT / "event_metrics.csv", event_metrics,
-              [k for k in event_metrics[0] if k != "strata"])
+              [k for k in event_metrics[0] if k not in {"strata", "evaluation_ms_samples"}])
     write_csv(OUTPUT / "benchmark_metrics.csv", benchmarks)
     save_json(OUTPUT / "metrics.json", {"status": "measured", "event_metrics": event_metrics})
     save_json(OUTPUT / "manifest.json", {
-        "events": events, "config_sha256": sha256(PHASE), "exe_sha256": sha256(args.exe),
+        "phase": "0.1", "status": "complete", "events": events,
+        "canonical_comparison_scope": "Full volume 8 event for each frozen cut",
+        "config_sha256": sha256(PHASE), "exe_sha256": sha256(args.exe),
         "split_sha256": sha256(METADATA / "split.json"), "thread_settings": threads,
+        "acquisition_sha256": sha256(METADATA / "acquisition.json"),
+        "integrity_sha256": sha256(METADATA / "integrity.json"),
         "commands": commands, "figures": hashes,
     })
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as exc:
+        save_json(OUTPUT / "incomplete_attempt.json",
+                  {"status": "incomplete", "error": type(exc).__name__,
+                   "detail": str(exc), "log": "run_log.txt"})
+        raise

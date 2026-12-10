@@ -1,0 +1,72 @@
+{
+  "detector_modules": 18728,
+  "volume_8_layers": [
+    {
+      "layer": 2,
+      "modules": 224,
+      "mean_radius_mm": 31.999995783801214
+    },
+    {
+      "layer": 4,
+      "modules": 448,
+      "mean_radius_mm": 71.99999846589259
+    },
+    {
+      "layer": 6,
+      "modules": 728,
+      "mean_radius_mm": 115.99997150915276
+    },
+    {
+      "layer": 8,
+      "modules": 1092,
+      "mean_radius_mm": 171.999932931027
+    }
+  ],
+  "events": [
+    {
+      "event": "event000001071",
+      "hits": 100813,
+      "truth": 100813,
+      "particles": 9712,
+      "noise_hits": 17718,
+      "hits_without_cells": 0,
+      "duplicate_cell_rows": 6,
+      "cells": 554623,
+      "truth_weight_sum": 0.99999998478,
+      "zero_truth_weights": 19445,
+      "nonzero_noise_weights": 0,
+      "particles_without_truth_hits": 1305,
+      "particle_nhits_disagreements": 0
+    },
+    {
+      "event": "event000001074",
+      "hits": 110844,
+      "truth": 110844,
+      "particles": 10903,
+      "noise_hits": 17840,
+      "hits_without_cells": 0,
+      "duplicate_cell_rows": 5,
+      "cells": 604461,
+      "truth_weight_sum": 1.0000000811,
+      "zero_truth_weights": 19741,
+      "nonzero_noise_weights": 0,
+      "particles_without_truth_hits": 1507,
+      "particle_nhits_disagreements": 0
+    },
+    {
+      "event": "event000001040",
+      "hits": 124385,
+      "truth": 124385,
+      "particles": 12494,
+      "noise_hits": 17792,
+      "hits_without_cells": 0,
+      "duplicate_cell_rows": 8,
+      "cells": 683364,
+      "truth_weight_sum": 0.99999995046,
+      "zero_truth_weights": 20060,
+      "nonzero_noise_weights": 0,
+      "particles_without_truth_hits": 1640,
+      "particle_nhits_disagreements": 0
+    }
+  ]
+}

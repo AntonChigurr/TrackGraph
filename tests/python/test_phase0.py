@@ -67,6 +67,12 @@ class PhaseZero(unittest.TestCase):
         self.assertEqual(result["edge_purity"], 2/3)
         self.assertEqual(result["noise_fraction"], 1/5)
         self.assertEqual(result["isolated_fraction"], 1/5)
+        self.assertEqual(result["average_in_degree"], 3/5)
+        self.assertEqual(result["average_out_degree"], 3/5)
+        self.assertEqual(result["topologically_connectable_particles"], 1)
+        self.assertEqual(result["connected_by_accepted_truth_edges"], 0)
+        connected = evaluate(hits, truth, particles, ranks, [(1,3),(2,3),(3,5)])
+        self.assertEqual(connected["connected_by_accepted_truth_edges"], 1)
         self.assertIsNone(evaluate({}, {}, {}, ranks, [])["edge_recall"])
         self.assertIsNone(evaluate(hits, truth, particles, ranks, [])["edge_purity"])
         with self.assertRaises(ValueError):

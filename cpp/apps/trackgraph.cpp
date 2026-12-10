@@ -4,6 +4,12 @@
 #include <iostream>
 #include <stdexcept>
 #include <string>
+#ifdef _WIN32
+#define WIN32_LEAN_AND_MEAN
+#define NOMINMAX
+#include <windows.h>
+#include <psapi.h>
+#endif
 
 using namespace trackgraph;
 int main(int argc, char** argv) {
@@ -30,6 +36,7 @@ int main(int argc, char** argv) {
         const Cuts cuts{parse(argv[4]), parse(argv[5]), parse(argv[6]), static_cast<std::size_t>(limit)};
         const auto graph = build(event, geometry, cuts, backend == "brute" ? Backend::brute : Backend::indexed);
         const auto stats = validate(event, graph);
+        const auto export_start = std::chrono::steady_clock::now();
         if (std::string(argv[8]) != "-") {
             std::ofstream out(argv[8]);
             out.exceptions(std::ios::badbit | std::ios::failbit);
@@ -37,7 +44,18 @@ int main(int argc, char** argv) {
             for (auto [i, j] : graph.edges) out << i << ',' << j << ',' << event[i].id << ',' << event[j].id << '\n';
             out.close();
         }
+        const auto export_ms = std::chrono::duration<double, std::milli>(
+            std::chrono::steady_clock::now() - export_start).count();
+        std::size_t peak_working_set = 0;
+#ifdef _WIN32
+        PROCESS_MEMORY_COUNTERS memory{};
+        if (K32GetProcessMemoryInfo(GetCurrentProcess(), &memory, sizeof(memory))) {
+            peak_working_set = memory.PeakWorkingSetSize;
+        }
+#endif
         std::cout << "{\"hits\":" << event.size() << ",\"nodes\":" << stats.nodes
+                  << ",\"export_ms\":" << export_ms << ",\"peak_working_set_bytes\":"
+                  << (peak_working_set ? std::to_string(peak_working_set) : "null")
                   << ",\"edges\":" << graph.edges.size() << ",\"isolated\":" << stats.isolated
                   << ",\"max_degree\":" << stats.max_degree << ",\"retained_bytes\":" << stats.bytes
                   << ",\"edge_bytes\":" << graph.edges.size() * sizeof(Edge)

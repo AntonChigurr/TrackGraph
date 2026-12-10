@@ -1,28 +1,45 @@
 # Phase 0 experiment report
 
-**PARTIAL.** Engineering checks passed and the TrackML event experiment is blocked at acquisition.
+**COMPLETE after Phase 0.1.** The frozen experiment ran on the prespecified TrackML development event. Validation and locked truth remain unopened.
 
-## Data and geometry
+## Acquisition and audit
 
-Unauthenticated Kaggle GET requests for the sample and file listing returned HTTP 401. The official sample archive sizes, checksums, inventory and current competition rule text were unavailable. Earlier HEAD probes returned HTTP 404. No events were staged, and validation or locked truth was never opened. The organizers describe a 100-event convenience sample, and the frozen protocol derives membership only from a verified archive listing. The current count of available local sample events is zero.
+The initial checkpoint was partial because the Kaggle endpoint required authentication. Phase 0.1 found a locally supplied 903,185,165-byte training sample with 100 complete events. Frozen seed 194713 split these 60/20/20. Staging verified the central directory and the CRC of each of twelve selected development CSVs. The first three development events were audited. The organizer's separate Zenodo detector CSV supplied geometry. See the [integrity report](DATA_INTEGRITY_REPORT.md) for provenance, SHA-256, inventory and audit findings.
 
-The [accuracy-phase Zenodo release](https://doi.org/10.5281/zenodo.4730167) supplied detectors.csv under CC BY 4.0. The downloaded CSV is 1,942,066 bytes and its MD5 matched Zenodo. All 18,728 detector module keys were unique and required numeric fields parsed as finite values. Python-derived mean radii for volume 8 are about 32, 72, 116 and 172 mm for layers 2, 4, 6 and 8 respectively. The C++ CLI independently read the file and confirmed the layer order with empty hits. All five training archives listed by Zenodo are roughly 16 GB each and exceed the authorized compressed cap.
+## TrackML graph
 
-## Verified software
+Event000001071 contains 100,813 hits and 9,712 particle rows. Volume 8 contains 23,943 hits, including 2,185 of the event's 17,718 noise hits. Candidate edges follow layers 2 → 4 → 6 → 8. The eligible truth denominator is 17,883 under all cuts.
 
-MSVC compiled x64 Debug and Release. CTest passed 1/1 for each configuration. It tested parsing including a maximum uint64 identifier, geometry, periodic boundary handling, radius edge cases, graph validation, the edge budget and 250 seeded paired comparisons. Python unit tests covered exact IDs, evaluation including noise, split properties and ZIP staging. An isolated temporary synthetic integration run also exercised audit, CLI, timed experiment, graph equality, metrics and 22 figure files. Temporary fixture outputs are excluded from measured results.
+| Cut | Candidates | True | False | Recall | Purity | Mean in/out degree each | Max total degree | Isolates |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| tight | 79,334 | 2,637 | 76,697 | 14.75% | 3.32% | 3.31 | 42 | 8.25% |
+| reference | 230,690 | 8,176 | 222,514 | 45.72% | 3.54% | 9.63 | 86 | 2.17% |
+| wide | 708,763 | 14,195 | 694,568 | 79.38% | 2.00% | 29.60 | 195 | 0.64% |
 
-## Synthetic smoke benchmark
+The topology permits 17,883 of 33,480 same-particle distinct-layer pairs (53.41%), with 15,597 nonadjacent pairs outside the denominator. There are also 4,490 same-layer pairs. Of 5,043 particles with at least two barrel hits, 4,753 could connect all selected hits under topology alone. At the three cuts, 627, 2,035 and 3,629 particles respectively had all selected hits connected by accepted truth edges. These are truth-assisted connectivity counts. No track assignments or full tracking efficiency were measured. The [metrics JSON](../results/phase0/metrics.json) records recall by transverse momentum, absolute pseudorapidity and hit count.
 
-A deterministic uniform fixture used 4,000 artificial hits evenly divided across four artificial barrel layers and the reference cuts. Single-thread Release runs used one warm-up and five timed repetitions per backend. Canonical edge exports matched exactly. Both produced 1,257 edges, 2,313 isolated nodes and maximum total degree 7. Retained graph vector payload was 26,056 bytes, including 10,056 bytes of live edge payload. There is no measured peak RSS.
+## CPU measurements
 
-| Backend | Predicate visits | Build median (ms) | MAD (ms) |
-|---|---:|---:|---:|
-| Brute force | 3,000,000 | 14.1191 | 0.0218 |
-| Sorted φ | 11,422 | 0.8257 | 0.0330 |
+Release, one CPU thread, one warm-up and three timed samples per backend and cut. Build combines geometry, index, enumeration and storage. CSV input, export and truth evaluation have separate timers. The table reports build and evaluation median ± MAD in ms. The [benchmark CSV](../results/phase0/benchmark_metrics.csv) reports median and MAD for every CLI stage. The [run log](../results/phase0/run_log.txt) retains per-invocation data.
 
-This smoke fixture does not model particle occupancy or provide TrackML edge recall and purity. It demonstrates the effect of rejecting candidates before predicate visits under one controlled distribution. The first smoke invocation failed because the output directory had not been created. The runner now creates it and the successful retry is archived.
+| Cut | Brute build | Indexed build | Brute predicate visits | Indexed predicate visits | Indexed export median | Truth evaluation |
+|---|---:|---:|---:|---:|---:|---:|
+| tight | 438.80 ± 1.16 | 16.23 ± 0.41 | 105,867,107 | 481,620 | 54.18 | 572.15 ± 3.50 |
+| reference | 449.48 ± 1.71 | 27.60 ± 0.62 | 105,867,107 | 966,647 | 151.35 | 1,315.85 ± 51.89 |
+| wide | 463.36 ± 0.84 | 61.36 ± 0.13 | 105,867,107 | 1,933,982 | 455.10 | 3,162.16 ± 54.49 |
 
-## Experiment status
+Indexed-run CSV medians were 102.27, 106.09 and 102.65 ms. Retained graph-vector payloads were 1,451,828, 2,500,404 and 8,791,860 bytes in cut order. Live edge payloads were 634,672, 1,845,520 and 5,670,104 bytes. Windows indexed peak working-set maxima were 17,846,272, 17,846,272 and 23,388,160 bytes. Peak working set includes input, transient buffers and export overhead. The independent Python evaluator is outside this process measurement.
 
-Event metrics and real performance rows are empty. Real event graph construction, truth evaluation, timing, recall and purity trade-offs and TrackML figures remain pending. The main engineering task is to obtain the official sample under the source terms, then execute the frozen pipeline on the prespecified development event. See [reproduction](REPRODUCIBILITY.md).
+The reference build ratio was 16.3× on this event. The preserved synthetic smoke benchmark used 4,000 uniform artificial hits and obtained 14.1191 ms brute force and 0.8257 ms indexed, a 17.1× ratio in that fixture. The real-event ratios range from 7.6× to 27.0× across cuts. Generalizing these ratios requires more events and occupancy regimes.
+
+## Correctness and figures
+
+Canonical exports matched by SHA-256 across the full event for all three cuts. No edge or time limit interrupted processing. Debug and Release each passed CTest 1/1, including 250 seeded comparisons and the added exact-boundary cases on both sides of the azimuth branch cut. All four Python tests passed. The [window analysis](GRAPH_CONSTRUCTION_BASELINE.md) derives the conservative bound and its floating-point assumptions.
+
+The experiment generated 11 figures as 22 local PNG and SVG files. The [manifest](../results/phase0/manifest.json) records filenames and SHA-256 values. Figures cover event XY and RZ, barrel layers, truth trajectories, candidate and labeled edges, recall trade-offs, runtime and node degree.
+
+## Engineering diagnosis
+
+Low purity and candidate volume are the main graph-quality bottleneck. Moving from reference to wide gains 6,019 eligible truth edges and adds 472,054 false edges. In the indexed path, graph export and truth evaluation both take longer than construction, with additional CSV-loading cost. The optimized enumerator has moved the dominant measured cost downstream.
+
+Subject to explicit Phase 1 approval, evaluate a geometry-only triplet consistency filter on frozen development events. Measure candidate reduction at matched eligible-edge recall and truth-assisted connectivity. Before a broader sweep, profile per-edge parsing and memory use in the evaluation pipeline. This run establishes a single-event baseline.

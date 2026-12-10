@@ -1,8 +1,299 @@
 {
-  "status": "blocked",
-  "dataset": "TrackML official training sample",
-  "events_processed": 0,
-  "event_metrics": [],
-  "synthetic_results": "synthetic_benchmark.json",
-  "reason": "The official sample archive was unavailable to the unauthenticated Kaggle session."
+  "status": "measured",
+  "event_metrics": [
+    {
+      "event": "event000001071",
+      "cut": "tight",
+      "total_hits": 100813,
+      "selected_hits": 23943,
+      "truth_particles": 9712,
+      "noise_fraction": 0.17575114320573734,
+      "noise_hits": 17718,
+      "selected_noise_hits": 2185,
+      "selected_noise_fraction": 0.09125840537944284,
+      "candidate_edges": 79334,
+      "true_edges": 2637,
+      "false_edges": 76697,
+      "eligible_truth_edges": 17883,
+      "cross_layer_same_particle_pairs": 33480,
+      "nonadjacent_cross_layer_pairs": 15597,
+      "same_layer_pairs": 4490,
+      "topology_pair_coverage": 0.5341397849462366,
+      "edge_recall": 0.1474584801207851,
+      "edge_purity": 0.03323921647717246,
+      "average_degree": 6.626905567389216,
+      "average_in_degree": 3.313452783694608,
+      "average_out_degree": 3.313452783694608,
+      "multi_hit_barrel_particles": 5043,
+      "topologically_connectable_particles": 4753,
+      "connected_by_accepted_truth_edges": 627,
+      "isolated_fraction": 0.08252934051706136,
+      "maximum_degree": 42,
+      "strata": [
+        {
+          "variable": "abs_eta",
+          "bin": "1\u20132",
+          "true_edges": 1233,
+          "eligible_truth_edges": 7365,
+          "edge_recall": 0.16741344195519348
+        },
+        {
+          "variable": "abs_eta",
+          "bin": "<1",
+          "true_edges": 1146,
+          "eligible_truth_edges": 8629,
+          "edge_recall": 0.13280797311391818
+        },
+        {
+          "variable": "abs_eta",
+          "bin": ">=2",
+          "true_edges": 258,
+          "eligible_truth_edges": 1889,
+          "edge_recall": 0.13658020116463737
+        },
+        {
+          "variable": "nhits",
+          "bin": "<8",
+          "true_edges": 200,
+          "eligible_truth_edges": 1745,
+          "edge_recall": 0.11461318051575932
+        },
+        {
+          "variable": "nhits",
+          "bin": ">=8",
+          "true_edges": 2437,
+          "eligible_truth_edges": 16138,
+          "edge_recall": 0.15101003841863925
+        },
+        {
+          "variable": "pt",
+          "bin": "0.5\u20132",
+          "true_edges": 2154,
+          "eligible_truth_edges": 7747,
+          "edge_recall": 0.2780431134632761
+        },
+        {
+          "variable": "pt",
+          "bin": "<0.5",
+          "true_edges": 61,
+          "eligible_truth_edges": 9714,
+          "edge_recall": 0.006279596458719374
+        },
+        {
+          "variable": "pt",
+          "bin": ">=2",
+          "true_edges": 422,
+          "eligible_truth_edges": 422,
+          "edge_recall": 1.0
+        }
+      ],
+      "evaluation_ms_median": 572.148199993535,
+      "evaluation_ms_mad": 3.4961000055773184,
+      "evaluation_ms_samples": [
+        566.7238000023644,
+        575.6442999991123,
+        572.148199993535
+      ],
+      "edge_bytes": 634672,
+      "retained_bytes": 1451828,
+      "canonical_sha256": "9acb5d9010d122eec668f5d51476a8634e750eec17c7fa6022c71ecd701c5f53",
+      "canonical_match": true
+    },
+    {
+      "event": "event000001071",
+      "cut": "reference",
+      "total_hits": 100813,
+      "selected_hits": 23943,
+      "truth_particles": 9712,
+      "noise_fraction": 0.17575114320573734,
+      "noise_hits": 17718,
+      "selected_noise_hits": 2185,
+      "selected_noise_fraction": 0.09125840537944284,
+      "candidate_edges": 230690,
+      "true_edges": 8176,
+      "false_edges": 222514,
+      "eligible_truth_edges": 17883,
+      "cross_layer_same_particle_pairs": 33480,
+      "nonadjacent_cross_layer_pairs": 15597,
+      "same_layer_pairs": 4490,
+      "topology_pair_coverage": 0.5341397849462366,
+      "edge_recall": 0.4571939831124532,
+      "edge_purity": 0.03544150158220989,
+      "average_degree": 19.269932756964458,
+      "average_in_degree": 9.634966378482229,
+      "average_out_degree": 9.634966378482229,
+      "multi_hit_barrel_particles": 5043,
+      "topologically_connectable_particles": 4753,
+      "connected_by_accepted_truth_edges": 2035,
+      "isolated_fraction": 0.02167648164390427,
+      "maximum_degree": 86,
+      "strata": [
+        {
+          "variable": "abs_eta",
+          "bin": "1\u20132",
+          "true_edges": 3576,
+          "eligible_truth_edges": 7365,
+          "edge_recall": 0.4855397148676171
+        },
+        {
+          "variable": "abs_eta",
+          "bin": "<1",
+          "true_edges": 3720,
+          "eligible_truth_edges": 8629,
+          "edge_recall": 0.43110441534360877
+        },
+        {
+          "variable": "abs_eta",
+          "bin": ">=2",
+          "true_edges": 880,
+          "eligible_truth_edges": 1889,
+          "edge_recall": 0.46585494970884067
+        },
+        {
+          "variable": "nhits",
+          "bin": "<8",
+          "true_edges": 655,
+          "eligible_truth_edges": 1745,
+          "edge_recall": 0.3753581661891118
+        },
+        {
+          "variable": "nhits",
+          "bin": ">=8",
+          "true_edges": 7521,
+          "eligible_truth_edges": 16138,
+          "edge_recall": 0.4660428801586318
+        },
+        {
+          "variable": "pt",
+          "bin": "0.5\u20132",
+          "true_edges": 7412,
+          "eligible_truth_edges": 7747,
+          "edge_recall": 0.9567574544985156
+        },
+        {
+          "variable": "pt",
+          "bin": "<0.5",
+          "true_edges": 342,
+          "eligible_truth_edges": 9714,
+          "edge_recall": 0.035206917850525016
+        },
+        {
+          "variable": "pt",
+          "bin": ">=2",
+          "true_edges": 422,
+          "eligible_truth_edges": 422,
+          "edge_recall": 1.0
+        }
+      ],
+      "evaluation_ms_median": 1315.852800005814,
+      "evaluation_ms_mad": 51.8891999963671,
+      "evaluation_ms_samples": [
+        1315.852800005814,
+        1367.7420000021812,
+        1122.1722999907797
+      ],
+      "edge_bytes": 1845520,
+      "retained_bytes": 2500404,
+      "canonical_sha256": "f59a2cbb26a4f609881c837b106fbeef378aff6d776c93b85548bc13a1f4fb03",
+      "canonical_match": true
+    },
+    {
+      "event": "event000001071",
+      "cut": "wide",
+      "total_hits": 100813,
+      "selected_hits": 23943,
+      "truth_particles": 9712,
+      "noise_fraction": 0.17575114320573734,
+      "noise_hits": 17718,
+      "selected_noise_hits": 2185,
+      "selected_noise_fraction": 0.09125840537944284,
+      "candidate_edges": 708763,
+      "true_edges": 14195,
+      "false_edges": 694568,
+      "eligible_truth_edges": 17883,
+      "cross_layer_same_particle_pairs": 33480,
+      "nonadjacent_cross_layer_pairs": 15597,
+      "same_layer_pairs": 4490,
+      "topology_pair_coverage": 0.5341397849462366,
+      "edge_recall": 0.7937706201420344,
+      "edge_purity": 0.02002785134099833,
+      "average_degree": 59.20419329240279,
+      "average_in_degree": 29.602096646201396,
+      "average_out_degree": 29.602096646201396,
+      "multi_hit_barrel_particles": 5043,
+      "topologically_connectable_particles": 4753,
+      "connected_by_accepted_truth_edges": 3629,
+      "isolated_fraction": 0.006390176669590277,
+      "maximum_degree": 195,
+      "strata": [
+        {
+          "variable": "abs_eta",
+          "bin": "1\u20132",
+          "true_edges": 6042,
+          "eligible_truth_edges": 7365,
+          "edge_recall": 0.8203665987780041
+        },
+        {
+          "variable": "abs_eta",
+          "bin": "<1",
+          "true_edges": 6600,
+          "eligible_truth_edges": 8629,
+          "edge_recall": 0.764862672383822
+        },
+        {
+          "variable": "abs_eta",
+          "bin": ">=2",
+          "true_edges": 1553,
+          "eligible_truth_edges": 1889,
+          "edge_recall": 0.8221281101111699
+        },
+        {
+          "variable": "nhits",
+          "bin": "<8",
+          "true_edges": 1133,
+          "eligible_truth_edges": 1745,
+          "edge_recall": 0.6492836676217765
+        },
+        {
+          "variable": "nhits",
+          "bin": ">=8",
+          "true_edges": 13062,
+          "eligible_truth_edges": 16138,
+          "edge_recall": 0.8093939769488164
+        },
+        {
+          "variable": "pt",
+          "bin": "0.5\u20132",
+          "true_edges": 7673,
+          "eligible_truth_edges": 7747,
+          "edge_recall": 0.9904479153220601
+        },
+        {
+          "variable": "pt",
+          "bin": "<0.5",
+          "true_edges": 6100,
+          "eligible_truth_edges": 9714,
+          "edge_recall": 0.6279596458719374
+        },
+        {
+          "variable": "pt",
+          "bin": ">=2",
+          "true_edges": 422,
+          "eligible_truth_edges": 422,
+          "edge_recall": 1.0
+        }
+      ],
+      "evaluation_ms_median": 3162.160899999435,
+      "evaluation_ms_mad": 54.48840001190547,
+      "evaluation_ms_samples": [
+        3107.6724999875296,
+        3162.160899999435,
+        3240.8793000067817
+      ],
+      "edge_bytes": 5670104,
+      "retained_bytes": 8791860,
+      "canonical_sha256": "24cc9a62da387ae36c5657da155acfd1d09b5848300df9b5782c09cff04f8656",
+      "canonical_match": true
+    }
+  ]
 }

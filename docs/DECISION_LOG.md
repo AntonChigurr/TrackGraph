@@ -6,3 +6,6 @@
 - Keep all hits in volume 8, including noise. Treat the optional simulator blacklist as provenance and preserve a primary inclusive evaluation.
 - Use whole-event brute-force equality when running the initial experiment, with a timeout and hard edge budget. Preserve failures if those limits prevent a reference result.
 - Keep the synthetic performance smoke run separate from the blocked TrackML experiment.
+- Phase 0.1 found a locally supplied sample archive and retained the original frozen configuration and hash-ranked split. ZIP CRC verification covers the twelve selected event CSVs. Leave validation and locked truth entries unopened.
+- Harden the index window with outward floating-point rounding and a full-layer fallback for widths within the roundoff allowance of π. Keep the exact shared predicate and cut values.
+- Measure export and Windows peak working set separately from graph-vector capacity. Publish compact aggregate results and figure hashes. Keep rendered figures and data local.

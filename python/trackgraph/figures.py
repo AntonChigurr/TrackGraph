@@ -1,6 +1,8 @@
 """Figures drawn directly from development data and timed benchmark results."""
 from collections import Counter, defaultdict
+import hashlib
 import math
+import random
 
 import matplotlib
 matplotlib.use("Agg")
@@ -13,7 +15,8 @@ from .experiment import edges_from
 
 def plot(event, event_data, ranks, edges_path, metrics, timings, output):
     output.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False})
+    plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
+                         "svg.hashsalt": event})
     outputs = []
 
     def save(name, title, xlabel, ylabel, draw):
@@ -22,7 +25,7 @@ def plot(event, event_data, ranks, edges_path, metrics, timings, output):
         ax.set(title=title, xlabel=xlabel, ylabel=ylabel)
         for extension in ("png", "svg"):
             path = output / f"{name}.{extension}"
-            fig.savefig(path, dpi=240)
+            fig.savefig(path, dpi=240, metadata={"Date": None} if extension == "svg" else None)
             outputs.append(path.name)
         plt.close(fig)
 
@@ -60,28 +63,43 @@ def plot(event, event_data, ranks, edges_path, metrics, timings, output):
          lambda ax: trajectories(ax, particles))
     degree = Counter()
     sector = {h["hit_id"] for h in barrel if abs(math.atan2(h["y"], h["x"])) < .15 and abs(h["z"]) < 100}
-    segment_rows = []
+    by_transition = defaultdict(list)
+    by_label = defaultdict(list)
     for a, b in edges_from(edges_path):
         degree.update((a, b))
-        if a in sector and b in sector and len(segment_rows) < 1000:
+        if a in sector and b in sector:
             pid = truth[a]["particle_id"]
-            segment_rows.append((a, b, bool(pid and pid == truth[b]["particle_id"])))
+            positive = bool(pid and pid == truth[b]["particle_id"])
+            transition = ranks[hits[a]["layer_id"]]
+            by_transition[transition].append((a, b, positive))
+            by_label[transition, positive].append((a, b, positive))
+
+    def sample(groups, limit):
+        rng = random.Random(int.from_bytes(hashlib.sha256(event.encode()).digest()[:8]))
+        return [row for key in sorted(groups)
+                for row in rng.sample(groups[key], min(limit, len(groups[key])))]
+
+    candidates = sample(by_transition, 150)
+    labeled_edges = sample(by_label, 60)
 
     def candidate(ax, labeled):
         xy = {i: (hits[i]["x"], hits[i]["y"]) for i in sector}
         if xy:
             ax.scatter(*zip(*xy.values()), s=3, color="#555555")
-        colors = ["#176d8a" if same or not labeled else "#d96c39" for _, _, same in segment_rows]
-        ax.add_collection(LineCollection([(xy[a], xy[b]) for a, b, _ in segment_rows],
-                                         colors=colors, linewidths=.5, alpha=.45))
         if labeled:
-            ax.plot([], [], color="#176d8a", label="Same nonzero particle")
-            ax.plot([], [], color="#d96c39", label="Other edge")
+            for positive, color, name in ((False, "#d96c39", "Other edge"),
+                                          (True, "#176d8a", "Same nonzero particle")):
+                segments = [(xy[a], xy[b]) for a, b, same in labeled_edges if same == positive]
+                ax.add_collection(LineCollection(segments, colors=color, linewidths=.6, alpha=.6))
+                ax.plot([], [], color=color, label=f"{name} ({len(segments)} shown)")
             ax.legend()
+        else:
+            ax.add_collection(LineCollection([(xy[a], xy[b]) for a, b, _ in candidates],
+                                             colors="#176d8a", linewidths=.5, alpha=.45))
         ax.set_aspect("equal")
     save("candidate", f"TrackML {event} · barrel sector", "x [mm]", "y [mm]",
          lambda ax: candidate(ax, False))
-    save("candidate_truth", f"TrackML {event} · truth-labeled candidate edges", "x [mm]", "y [mm]",
+    save("candidate_truth", f"TrackML {event} · stratified truth-labeled edge sample", "x [mm]", "y [mm]",
          lambda ax: candidate(ax, True))
 
     def curve(ax, metric):
@@ -89,6 +107,9 @@ def plot(event, event_data, ranks, edges_path, metrics, timings, output):
             rows = [m for m in metrics if m["event"] == name
                     and m[metric] is not None and m["edge_recall"] is not None]
             ax.plot([m[metric] for m in rows], [m["edge_recall"] for m in rows], "o-", label=name)
+            for row in rows:
+                ax.annotate(row["cut"], (row[metric], row["edge_recall"]),
+                            xytext=(-5, 7), textcoords="offset points", ha="right")
         ax.set_ylim(0, 1.02)
         ax.legend()
     save("recall_edges", "Volume 8 geometric cut sweep", "Candidate edges", "Eligible edge recall",

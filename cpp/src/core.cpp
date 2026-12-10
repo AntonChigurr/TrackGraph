@@ -194,8 +194,19 @@ Graph build(const Event& event, const Geometry& geometry, Cuts cuts, Backend bac
                 pending.push_back({i, j});
                 if (pending.size() == pending.capacity()) flush();
             };
-            const double width = cuts.slope * std::max(0.0, maximum_radius[k] - a.r) + 1e-12;
-            if (backend == Backend::brute || width >= pi) {
+            if (backend == Backend::brute) {
+                for (Index j : outer) accept(j);
+                continue;
+            }
+            const double max_dr = maximum_radius[k] - a.r;
+            if (a.r <= 1e-9 || max_dr < cuts.min_dr) continue;
+            // Round the quotient bound and product outward. The angular
+            // allowance covers subtraction, wrap and endpoint arithmetic.
+            constexpr double margin = 1e-12;
+            const double infinity = std::numeric_limits<double>::infinity();
+            const double slope_bound = std::nextafter(cuts.slope, infinity);
+            const double width = std::nextafter(slope_bound * max_dr, infinity) + margin;
+            if (width >= pi - margin) {
                 for (Index j : outer) accept(j);
                 continue;
             }

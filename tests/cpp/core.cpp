@@ -58,6 +58,28 @@ int main() {
     invalid.edges = {{0,4}};
     rejects([&] { validate(event, invalid); });
     rejects([&] { build(event, geometry, Cuts{.015, 20, 1e-6, 1}, Backend::indexed); });
+    // Exercise inclusive slope and intercept boundaries with the actual rounded
+    // Cartesian-to-cylindrical values, including pairs across the branch cut.
+    for (double sign : {-1., 1.}) {
+        Event boundary{hit(1, 10, sign * (pi - .01), 20, 0),
+                       hit(2, 19.5, -sign * (pi - .02), 20, 1),
+                       hit(3, 30, sign * 1.2, 20, 1)};
+        const auto a = cylindrical(boundary[0].x, boundary[0].y, boundary[0].z);
+        const auto b = cylindrical(boundary[1].x, boundary[1].y, boundary[1].z);
+        const double delta = b.r - a.r;
+        const double slope = std::abs(wrap_phi(b.phi - a.phi) / delta);
+        for (Cuts cut : {Cuts{slope, 20, delta, 20},
+                         Cuts{std::nextafter(slope, 0.), 20, delta, 20},
+                         Cuts{slope, std::nextafter(20., 0.), delta, 20},
+                         Cuts{slope, 20, std::nextafter(delta, 20.), 20}}) {
+            const auto reference = build(boundary, geometry, cut, Backend::brute);
+            const auto indexed = build(boundary, geometry, cut, Backend::indexed);
+            check(reference.edges == indexed.edges);
+            const bool expected = cut.slope == slope && cut.z0 == 20 && cut.min_dr == delta;
+            const bool contains = !indexed.edges.empty() && indexed.edges.front() == Edge{0, 1};
+            check(expected == contains);
+        }
+    }
     std::mt19937 random(122);
     std::uniform_real_distribution<double> uniform(0, 1);
     for (int trial = 0; trial < 50; ++trial) {

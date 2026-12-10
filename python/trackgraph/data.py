@@ -118,7 +118,8 @@ def stage(raw, processed, metadata, config):
         "usage_rules": COMPETITION + "/rules", "archives": inventory, "compressed_bytes": compressed,
         "event_count": len(events), "extracted_bytes": expected, "extracted": extract,
         "direct_detector_provenance": "detector_geometry.json" if direct_geometry else None,
-        "procedure": "Inventory ZIP central directories and extract only geometry and selected development events.",
+        "procedure": "Inventory ZIP central directories and CRC-check each selectively extracted ZIP member.",
+        "zip_integrity_scope": "Central directory for all members; decompression and CRC only for selected development files and any selected geometry ZIP member.",
         "blacklist_policy": "Inventory only. Retain affected particles in the primary metrics.",
     })
 
@@ -186,6 +187,9 @@ def audit(directory, event, detectors):
         raise ValueError(f"{len(missing_particles)} hit labels lack particle records")
     if any(detector_key(row) not in detectors for row in hits.values()):
         raise ValueError("hit references unknown detector module")
+    if any(row["weight"] < 0 for row in truth.values()):
+        raise ValueError("negative truth weight")
+    weights = [row["weight"] for row in truth.values()]
     cell_keys = set()
     cell_hits = set()
     repeated_cells = 0
@@ -199,6 +203,8 @@ def audit(directory, event, detectors):
     return {"event": event, "hits": len(hits), "truth": len(truth), "particles": len(particles),
             "noise_hits": counts[0], "hits_without_cells": len(hits.keys() - cell_hits),
             "duplicate_cell_rows": repeated_cells, "cells": len(cell_keys) + repeated_cells,
+            "truth_weight_sum": math.fsum(weights), "zero_truth_weights": weights.count(0),
+            "nonzero_noise_weights": sum(row["particle_id"] == 0 and row["weight"] != 0 for row in truth.values()),
             "particles_without_truth_hits": len(particles.keys() - counts.keys()),
             "particle_nhits_disagreements": sum(row["nhits"] != counts[pid] for pid, row in particles.items())}
 
