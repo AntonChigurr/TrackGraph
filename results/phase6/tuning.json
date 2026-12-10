@@ -1,0 +1,596 @@
+[
+  {
+    "event": "event000001080",
+    "threshold": 0.0,
+    "tracks": 7778,
+    "matched_particles": 2526,
+    "eligible_particles": 6315,
+    "efficiency": 0.4,
+    "fake_tracks": 5252,
+    "fake_rate": 0.6752378503471329,
+    "duplicate_tracks": 135,
+    "duplicate_rate": 0.017356646952944203,
+    "track_purity": 0.9616323568223805,
+    "track_completeness": 0.7905977830562153,
+    "merge_tracks": 4542,
+    "merge_rate": 0.5839547441501671,
+    "fragmented_particles": 4266,
+    "fragmentation_rate": 0.6755344418052257,
+    "assigned_hits": 22535,
+    "unassigned_hits": 6961,
+    "unassigned_particles": 231,
+    "hit_coverage": 0.764001898562517,
+    "assigned_noise": 1446,
+    "barrel_score": 0.39285839694314617,
+    "barrel_weight": 0.37571728289000006,
+    "length_histogram": {
+      "2": 3059,
+      "3": 2459,
+      "4": 2260
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 136,
+        "efficiency": 0.1440677966101695
+      },
+      "three_hits": {
+        "eligible": 913,
+        "matched": 357,
+        "efficiency": 0.3910186199342826
+      },
+      "four_layers": {
+        "eligible": 3743,
+        "matched": 1855,
+        "efficiency": 0.49559177130643867
+      },
+      "pt_lt_0.5": {
+        "eligible": 3469,
+        "matched": 562,
+        "efficiency": 0.16200634188526952
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2623,
+        "matched": 1773,
+        "efficiency": 0.6759435760579489
+      },
+      "pt_ge_2": {
+        "eligible": 223,
+        "matched": 191,
+        "efficiency": 0.8565022421524664
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2536,
+        "matched": 975,
+        "efficiency": 0.38446372239747634
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2270,
+        "matched": 1145,
+        "efficiency": 0.5044052863436124
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1509,
+        "matched": 406,
+        "efficiency": 0.2690523525513585
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 775,
+        "matched": 103,
+        "efficiency": 0.1329032258064516
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5540,
+        "matched": 2423,
+        "efficiency": 0.43736462093862816
+      }
+    },
+    "pure_paths": [
+      11327,
+      6969,
+      2828
+    ],
+    "pool_particles": 3170,
+    "positive_pool_particles": 3147,
+    "tracks_by_length": [
+      3059,
+      2459,
+      2260
+    ]
+  },
+  {
+    "event": "event000001080",
+    "threshold": 0.25,
+    "tracks": 7564,
+    "matched_particles": 2507,
+    "eligible_particles": 6315,
+    "efficiency": 0.39699129057798893,
+    "fake_tracks": 5057,
+    "fake_rate": 0.6685616076150185,
+    "duplicate_tracks": 130,
+    "duplicate_rate": 0.01718667371760973,
+    "track_purity": 0.9610756548331338,
+    "track_completeness": 0.7900079776625447,
+    "merge_tracks": 4403,
+    "merge_rate": 0.5820994182971972,
+    "fragmented_particles": 4154,
+    "fragmentation_rate": 0.6577988915281077,
+    "assigned_hits": 22128,
+    "unassigned_hits": 7368,
+    "unassigned_particles": 280,
+    "hit_coverage": 0.7502034174125305,
+    "assigned_noise": 1409,
+    "barrel_score": 0.3915227170240861,
+    "barrel_weight": 0.37571728289000006,
+    "length_histogram": {
+      "2": 2826,
+      "3": 2476,
+      "4": 2262
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 128,
+        "efficiency": 0.13559322033898305
+      },
+      "three_hits": {
+        "eligible": 913,
+        "matched": 349,
+        "efficiency": 0.3822562979189485
+      },
+      "four_layers": {
+        "eligible": 3743,
+        "matched": 1852,
+        "efficiency": 0.49479027518033664
+      },
+      "pt_lt_0.5": {
+        "eligible": 3469,
+        "matched": 540,
+        "efficiency": 0.1556644566157394
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2623,
+        "matched": 1776,
+        "efficiency": 0.6770873046130385
+      },
+      "pt_ge_2": {
+        "eligible": 223,
+        "matched": 191,
+        "efficiency": 0.8565022421524664
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2536,
+        "matched": 972,
+        "efficiency": 0.3832807570977918
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2270,
+        "matched": 1143,
+        "efficiency": 0.5035242290748899
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1509,
+        "matched": 392,
+        "efficiency": 0.2597746852220013
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 775,
+        "matched": 102,
+        "efficiency": 0.13161290322580646
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5540,
+        "matched": 2405,
+        "efficiency": 0.434115523465704
+      }
+    },
+    "pure_paths": [
+      11327,
+      6969,
+      2828
+    ],
+    "pool_particles": 3170,
+    "positive_pool_particles": 3147,
+    "tracks_by_length": [
+      2826,
+      2476,
+      2262
+    ]
+  },
+  {
+    "event": "event000001080",
+    "threshold": 0.5,
+    "tracks": 6978,
+    "matched_particles": 2450,
+    "eligible_particles": 6315,
+    "efficiency": 0.38796516231195566,
+    "fake_tracks": 4528,
+    "fake_rate": 0.648896531957581,
+    "duplicate_tracks": 121,
+    "duplicate_rate": 0.017340212095156207,
+    "track_purity": 0.95921768707483,
+    "track_completeness": 0.7885442176870747,
+    "merge_tracks": 3984,
+    "merge_rate": 0.5709372312983663,
+    "fragmented_particles": 3822,
+    "fragmentation_rate": 0.6052256532066508,
+    "assigned_hits": 21024,
+    "unassigned_hits": 8472,
+    "unassigned_particles": 437,
+    "hit_coverage": 0.7127746135069162,
+    "assigned_noise": 1337,
+    "barrel_score": 0.3881662711605904,
+    "barrel_weight": 0.37571728289000006,
+    "length_histogram": {
+      "2": 2186,
+      "3": 2516,
+      "4": 2276
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 944,
+        "matched": 98,
+        "efficiency": 0.1038135593220339
+      },
+      "three_hits": {
+        "eligible": 913,
+        "matched": 319,
+        "efficiency": 0.3493975903614458
+      },
+      "four_layers": {
+        "eligible": 3743,
+        "matched": 1855,
+        "efficiency": 0.49559177130643867
+      },
+      "pt_lt_0.5": {
+        "eligible": 3469,
+        "matched": 519,
+        "efficiency": 0.14961083885846066
+      },
+      "pt_0.5_to_2": {
+        "eligible": 2623,
+        "matched": 1739,
+        "efficiency": 0.6629813191002669
+      },
+      "pt_ge_2": {
+        "eligible": 223,
+        "matched": 192,
+        "efficiency": 0.8609865470852018
+      },
+      "abs_eta_lt_1": {
+        "eligible": 2536,
+        "matched": 974,
+        "efficiency": 0.3840694006309148
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 2270,
+        "matched": 1145,
+        "efficiency": 0.5044052863436124
+      },
+      "abs_eta_ge_2": {
+        "eligible": 1509,
+        "matched": 331,
+        "efficiency": 0.219350563286945
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 775,
+        "matched": 102,
+        "efficiency": 0.13161290322580646
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 5540,
+        "matched": 2348,
+        "efficiency": 0.42382671480144407
+      }
+    },
+    "pure_paths": [
+      11327,
+      6969,
+      2828
+    ],
+    "pool_particles": 3170,
+    "positive_pool_particles": 3147,
+    "tracks_by_length": [
+      2186,
+      2516,
+      2276
+    ]
+  },
+  {
+    "event": "event000001062",
+    "threshold": 0.0,
+    "tracks": 4567,
+    "matched_particles": 1726,
+    "eligible_particles": 3543,
+    "efficiency": 0.48715777589613324,
+    "fake_tracks": 2841,
+    "fake_rate": 0.6220713816509744,
+    "duplicate_tracks": 104,
+    "duplicate_rate": 0.022772060433544995,
+    "track_purity": 0.9786597141753574,
+    "track_completeness": 0.810522540418253,
+    "merge_tracks": 1962,
+    "merge_rate": 0.4296036785636085,
+    "fragmented_particles": 2055,
+    "fragmentation_rate": 0.5800169348010161,
+    "assigned_hits": 13049,
+    "unassigned_hits": 4557,
+    "unassigned_particles": 164,
+    "hit_coverage": 0.7411677837100988,
+    "assigned_noise": 1274,
+    "barrel_score": 0.45115759467249483,
+    "barrel_weight": 0.36204985947,
+    "length_histogram": {
+      "2": 1900,
+      "3": 1419,
+      "4": 1248
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 554,
+        "matched": 126,
+        "efficiency": 0.22743682310469315
+      },
+      "three_hits": {
+        "eligible": 488,
+        "matched": 228,
+        "efficiency": 0.4672131147540984
+      },
+      "four_layers": {
+        "eligible": 2113,
+        "matched": 1233,
+        "efficiency": 0.583530525319451
+      },
+      "pt_lt_0.5": {
+        "eligible": 2054,
+        "matched": 580,
+        "efficiency": 0.28237585199610515
+      },
+      "pt_0.5_to_2": {
+        "eligible": 1405,
+        "matched": 1075,
+        "efficiency": 0.7651245551601423
+      },
+      "pt_ge_2": {
+        "eligible": 84,
+        "matched": 71,
+        "efficiency": 0.8452380952380952
+      },
+      "abs_eta_lt_1": {
+        "eligible": 1425,
+        "matched": 673,
+        "efficiency": 0.47228070175438597
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 1307,
+        "matched": 782,
+        "efficiency": 0.5983167559296098
+      },
+      "abs_eta_ge_2": {
+        "eligible": 811,
+        "matched": 271,
+        "efficiency": 0.33415536374845867
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 481,
+        "matched": 79,
+        "efficiency": 0.16424116424116425
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 3062,
+        "matched": 1647,
+        "efficiency": 0.5378837361201829
+      }
+    },
+    "pure_paths": [
+      7680,
+      4958,
+      2206
+    ],
+    "pool_particles": 2131,
+    "positive_pool_particles": 2077,
+    "tracks_by_length": [
+      1900,
+      1419,
+      1248
+    ]
+  },
+  {
+    "event": "event000001062",
+    "threshold": 0.25,
+    "tracks": 4324,
+    "matched_particles": 1705,
+    "eligible_particles": 3543,
+    "efficiency": 0.4812305955405024,
+    "fake_tracks": 2619,
+    "fake_rate": 0.6056891766882516,
+    "duplicate_tracks": 96,
+    "duplicate_rate": 0.022201665124884366,
+    "track_purity": 0.9777126099706744,
+    "track_completeness": 0.8087753107107947,
+    "merge_tracks": 1829,
+    "merge_rate": 0.42298797409805733,
+    "fragmented_particles": 1939,
+    "fragmentation_rate": 0.5472763195032458,
+    "assigned_hits": 12593,
+    "unassigned_hits": 5013,
+    "unassigned_particles": 224,
+    "hit_coverage": 0.7152675224355334,
+    "assigned_noise": 1206,
+    "barrel_score": 0.44868343517050996,
+    "barrel_weight": 0.36204985947,
+    "length_histogram": {
+      "2": 1634,
+      "3": 1435,
+      "4": 1255
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 554,
+        "matched": 111,
+        "efficiency": 0.2003610108303249
+      },
+      "three_hits": {
+        "eligible": 488,
+        "matched": 223,
+        "efficiency": 0.4569672131147541
+      },
+      "four_layers": {
+        "eligible": 2113,
+        "matched": 1233,
+        "efficiency": 0.583530525319451
+      },
+      "pt_lt_0.5": {
+        "eligible": 2054,
+        "matched": 560,
+        "efficiency": 0.2726387536514119
+      },
+      "pt_0.5_to_2": {
+        "eligible": 1405,
+        "matched": 1074,
+        "efficiency": 0.7644128113879004
+      },
+      "pt_ge_2": {
+        "eligible": 84,
+        "matched": 71,
+        "efficiency": 0.8452380952380952
+      },
+      "abs_eta_lt_1": {
+        "eligible": 1425,
+        "matched": 673,
+        "efficiency": 0.47228070175438597
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 1307,
+        "matched": 781,
+        "efficiency": 0.5975516449885233
+      },
+      "abs_eta_ge_2": {
+        "eligible": 811,
+        "matched": 251,
+        "efficiency": 0.3094944512946979
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 481,
+        "matched": 77,
+        "efficiency": 0.1600831600831601
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 3062,
+        "matched": 1628,
+        "efficiency": 0.5316786414108425
+      }
+    },
+    "pure_paths": [
+      7680,
+      4958,
+      2206
+    ],
+    "pool_particles": 2131,
+    "positive_pool_particles": 2077,
+    "tracks_by_length": [
+      1634,
+      1435,
+      1255
+    ]
+  },
+  {
+    "event": "event000001062",
+    "threshold": 0.5,
+    "tracks": 3906,
+    "matched_particles": 1649,
+    "eligible_particles": 3543,
+    "efficiency": 0.4654247812588202,
+    "fake_tracks": 2257,
+    "fake_rate": 0.5778289810547875,
+    "duplicate_tracks": 84,
+    "duplicate_rate": 0.021505376344086023,
+    "track_purity": 0.9767535880331513,
+    "track_completeness": 0.805758179560484,
+    "merge_tracks": 1597,
+    "merge_rate": 0.40885816692268306,
+    "fragmented_particles": 1724,
+    "fragmentation_rate": 0.4865932825289303,
+    "assigned_hits": 11800,
+    "unassigned_hits": 5806,
+    "unassigned_particles": 361,
+    "hit_coverage": 0.6702260592979666,
+    "assigned_noise": 1124,
+    "barrel_score": 0.4414859167021568,
+    "barrel_weight": 0.36204985947,
+    "length_histogram": {
+      "2": 1176,
+      "3": 1472,
+      "4": 1258
+    },
+    "strata": {
+      "two_hits": {
+        "eligible": 554,
+        "matched": 70,
+        "efficiency": 0.1263537906137184
+      },
+      "three_hits": {
+        "eligible": 488,
+        "matched": 204,
+        "efficiency": 0.4180327868852459
+      },
+      "four_layers": {
+        "eligible": 2113,
+        "matched": 1236,
+        "efficiency": 0.5849503076194983
+      },
+      "pt_lt_0.5": {
+        "eligible": 2054,
+        "matched": 541,
+        "efficiency": 0.26338851022395326
+      },
+      "pt_0.5_to_2": {
+        "eligible": 1405,
+        "matched": 1037,
+        "efficiency": 0.7380782918149467
+      },
+      "pt_ge_2": {
+        "eligible": 84,
+        "matched": 71,
+        "efficiency": 0.8452380952380952
+      },
+      "abs_eta_lt_1": {
+        "eligible": 1425,
+        "matched": 675,
+        "efficiency": 0.47368421052631576
+      },
+      "abs_eta_1_to_2": {
+        "eligible": 1307,
+        "matched": 780,
+        "efficiency": 0.5967865340474369
+      },
+      "abs_eta_ge_2": {
+        "eligible": 811,
+        "matched": 194,
+        "efficiency": 0.23921085080147966
+      },
+      "displaced_r_ge_2mm": {
+        "eligible": 481,
+        "matched": 76,
+        "efficiency": 0.158004158004158
+      },
+      "displaced_r_lt_2mm": {
+        "eligible": 3062,
+        "matched": 1573,
+        "efficiency": 0.5137165251469628
+      }
+    },
+    "pure_paths": [
+      7680,
+      4958,
+      2206
+    ],
+    "pool_particles": 2131,
+    "positive_pool_particles": 2077,
+    "tracks_by_length": [
+      1176,
+      1472,
+      1258
+    ]
+  }
+]

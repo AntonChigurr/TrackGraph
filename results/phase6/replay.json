@@ -1,0 +1,22 @@
+[
+  {
+    "event": "event000001082",
+    "arm": "M2",
+    "sha256": "89bf0d0f195134547f1c555c7197b2f3f2e0f4b7931c86b035bc2c092303218f"
+  },
+  {
+    "event": "event000001082",
+    "arm": "seed_lookahead",
+    "sha256": "5f12dd80e263d25002eebaf94687a119cfc1f4b6f968517197d443e4361d323d"
+  },
+  {
+    "event": "event000001084",
+    "arm": "M2",
+    "sha256": "836d5e2391f2161aaa3c466c5bbd114d4764946019c3616d1cf70c4f973703d0"
+  },
+  {
+    "event": "event000001084",
+    "arm": "seed_lookahead",
+    "sha256": "779b784b2d66a9b0f07cda644921675a1ad013617a23c0209961e6e34c323e7b"
+  }
+]

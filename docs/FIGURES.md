@@ -35,3 +35,12 @@ These figures summarize experiments on simulated TrackML collisions. The Kaggle 
 - [Seed recovery and memory (PNG)](../results/phase5/figures/seed_and_memory.png) · [SVG](../results/phase5/figures/seed_and_memory.svg)
 - [Empirical normalized residuals (PNG)](../results/phase5/figures/normalized_residuals.png) · [SVG](../results/phase5/figures/normalized_residuals.svg)
 - [Aggregate reconstructed XY and RZ profiles (PNG)](../results/phase5/figures/trajectory_profiles.png) · [SVG](../results/phase5/figures/trajectory_profiles.svg)
+
+## Phase 6 — Seed recovery and multi-pass selection
+
+- [Seed and pure-path recovery (PNG)](../results/phase6/figures/seed_and_path_recovery.png) · [SVG](../results/phase6/figures/seed_and_path_recovery.svg)
+- [Initial-segment ranks (PNG)](../results/phase6/figures/seed_ranks.png) · [SVG](../results/phase6/figures/seed_ranks.svg)
+- [Cache and runtime breakdown (PNG)](../results/phase6/figures/cache_and_runtime.png) · [SVG](../results/phase6/figures/cache_and_runtime.svg)
+- [Score and latency, efficiency and fakes (PNG)](../results/phase6/figures/quality_and_cost.png) · [SVG](../results/phase6/figures/quality_and_cost.svg)
+- [Low momentum and acceptance (PNG)](../results/phase6/figures/physics_and_acceptance.png) · [SVG](../results/phase6/figures/physics_and_acceptance.svg)
+- [Aggregate reconstructed XY and RZ profiles (PNG)](../results/phase6/figures/reconstructed_profiles.png) · [SVG](../results/phase6/figures/reconstructed_profiles.svg)

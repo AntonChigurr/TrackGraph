@@ -1,5 +1,7 @@
 # Targeted literature review
 
+[Phase 6 mechanism comparison](docs/PHASE6_SEED_RECOVERY.md) covers ACTS seeding and CKF, learned seed classification, Exa.TrkX, GNN4ITk Walkthrough, Mikado, FASTrack and iterative CMS reconstruction.
+
 [Phase 5 literature and novelty matrix](docs/PHASE5_LITERATURE_AND_NOVELTY.md) compares uncertainty-aware branching, allocated search, resource-efficient tracking and structured learning.
 
 [Phase 4 targeted review](docs/PHASE4_LITERATURE_REVIEW.md) covers Exa.TrkX, GNN4ITk Walkthrough and ACORN, triplet tracking, grouped ranking, ACTS ambiguity resolution and object condensation.

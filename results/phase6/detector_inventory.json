@@ -1,0 +1,396 @@
+{
+  "event": "event000001071",
+  "total_hits": 100813,
+  "pixel_hits": 51696,
+  "volume8_hits": 23943,
+  "pixel_volume_pairs_cartesian": 155931079,
+  "volume8_pairs_cartesian": 105867107,
+  "barrel_particles_with_observed_internal_layer_gap": 60,
+  "barrel_particles": 5832,
+  "layers": [
+    {
+      "volume": 7,
+      "layer": 2,
+      "modules": 108,
+      "hits": 1199,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -1500.0
+    },
+    {
+      "volume": 7,
+      "layer": 4,
+      "modules": 108,
+      "hits": 1483,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -1300.0
+    },
+    {
+      "volume": 7,
+      "layer": 6,
+      "modules": 108,
+      "hits": 1841,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -1100.0
+    },
+    {
+      "volume": 7,
+      "layer": 8,
+      "modules": 108,
+      "hits": 2107,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -960.0
+    },
+    {
+      "volume": 7,
+      "layer": 10,
+      "modules": 108,
+      "hits": 2373,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -820.0
+    },
+    {
+      "volume": 7,
+      "layer": 12,
+      "modules": 108,
+      "hits": 2483,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -700.0
+    },
+    {
+      "volume": 7,
+      "layer": 14,
+      "modules": 108,
+      "hits": 2527,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": -600.0
+    },
+    {
+      "volume": 8,
+      "layer": 2,
+      "modules": 224,
+      "hits": 7263,
+      "r_median_mm": 32.0000163937907,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 8,
+      "layer": 4,
+      "modules": 448,
+      "hits": 6121,
+      "r_median_mm": 72.00000386332827,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 8,
+      "layer": 6,
+      "modules": 728,
+      "hits": 5486,
+      "r_median_mm": 115.99992911728376,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 8,
+      "layer": 8,
+      "modules": 1092,
+      "hits": 5073,
+      "r_median_mm": 171.99994394970247,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 9,
+      "layer": 2,
+      "modules": 108,
+      "hits": 2499,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 600.0
+    },
+    {
+      "volume": 9,
+      "layer": 4,
+      "modules": 108,
+      "hits": 2436,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 700.0
+    },
+    {
+      "volume": 9,
+      "layer": 6,
+      "modules": 108,
+      "hits": 2390,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 820.0
+    },
+    {
+      "volume": 9,
+      "layer": 8,
+      "modules": 108,
+      "hits": 2037,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 960.0
+    },
+    {
+      "volume": 9,
+      "layer": 10,
+      "modules": 108,
+      "hits": 1727,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 1100.0
+    },
+    {
+      "volume": 9,
+      "layer": 12,
+      "modules": 108,
+      "hits": 1429,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 1300.0
+    },
+    {
+      "volume": 9,
+      "layer": 14,
+      "modules": 108,
+      "hits": 1222,
+      "r_median_mm": 139.9995455157266,
+      "z_median_mm": 1500.0
+    },
+    {
+      "volume": 12,
+      "layer": 2,
+      "modules": 170,
+      "hits": 1033,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -2948.5
+    },
+    {
+      "volume": 12,
+      "layer": 4,
+      "modules": 170,
+      "hits": 1086,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -2548.5
+    },
+    {
+      "volume": 12,
+      "layer": 6,
+      "modules": 170,
+      "hits": 1123,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -2148.5
+    },
+    {
+      "volume": 12,
+      "layer": 8,
+      "modules": 170,
+      "hits": 1120,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -1798.5
+    },
+    {
+      "volume": 12,
+      "layer": 10,
+      "modules": 170,
+      "hits": 1163,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -1498.5
+    },
+    {
+      "volume": 12,
+      "layer": 12,
+      "modules": 170,
+      "hits": 1257,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": -1218.5
+    },
+    {
+      "volume": 13,
+      "layer": 2,
+      "modules": 840,
+      "hits": 5850,
+      "r_median_mm": 261.4994606380671,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 13,
+      "layer": 4,
+      "modules": 1176,
+      "hits": 5699,
+      "r_median_mm": 361.4995600605899,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 13,
+      "layer": 6,
+      "modules": 1638,
+      "hits": 5348,
+      "r_median_mm": 501.4993963426078,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 13,
+      "layer": 8,
+      "modules": 2142,
+      "hits": 5002,
+      "r_median_mm": 661.499564780658,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 14,
+      "layer": 2,
+      "modules": 170,
+      "hits": 1166,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 1218.5
+    },
+    {
+      "volume": 14,
+      "layer": 4,
+      "modules": 170,
+      "hits": 1122,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 1498.5
+    },
+    {
+      "volume": 14,
+      "layer": 6,
+      "modules": 170,
+      "hits": 1077,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 1798.5
+    },
+    {
+      "volume": 14,
+      "layer": 8,
+      "modules": 170,
+      "hits": 1015,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 2148.5
+    },
+    {
+      "volume": 14,
+      "layer": 10,
+      "modules": 170,
+      "hits": 976,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 2548.5
+    },
+    {
+      "volume": 14,
+      "layer": 12,
+      "modules": 170,
+      "hits": 937,
+      "r_median_mm": 470.0000522648907,
+      "z_median_mm": 2948.5
+    },
+    {
+      "volume": 16,
+      "layer": 2,
+      "modules": 98,
+      "hits": 402,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -2952.5
+    },
+    {
+      "volume": 16,
+      "layer": 4,
+      "modules": 98,
+      "hits": 378,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -2552.5
+    },
+    {
+      "volume": 16,
+      "layer": 6,
+      "modules": 98,
+      "hits": 375,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -2152.5
+    },
+    {
+      "volume": 16,
+      "layer": 8,
+      "modules": 98,
+      "hits": 394,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -1802.5
+    },
+    {
+      "volume": 16,
+      "layer": 10,
+      "modules": 98,
+      "hits": 416,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -1502.5
+    },
+    {
+      "volume": 16,
+      "layer": 12,
+      "modules": 98,
+      "hits": 472,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": -1222.5
+    },
+    {
+      "volume": 17,
+      "layer": 2,
+      "modules": 2520,
+      "hits": 4633,
+      "r_median_mm": 821.4995086689705,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 17,
+      "layer": 4,
+      "modules": 3192,
+      "hits": 4584,
+      "r_median_mm": 1021.4981748223732,
+      "z_median_mm": 0.0
+    },
+    {
+      "volume": 18,
+      "layer": 2,
+      "modules": 98,
+      "hits": 512,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 1222.5
+    },
+    {
+      "volume": 18,
+      "layer": 4,
+      "modules": 98,
+      "hits": 420,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 1502.5
+    },
+    {
+      "volume": 18,
+      "layer": 6,
+      "modules": 98,
+      "hits": 381,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 1802.5
+    },
+    {
+      "volume": 18,
+      "layer": 8,
+      "modules": 98,
+      "hits": 409,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 2152.5
+    },
+    {
+      "volume": 18,
+      "layer": 10,
+      "modules": 98,
+      "hits": 382,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 2552.5
+    },
+    {
+      "volume": 18,
+      "layer": 12,
+      "modules": 98,
+      "hits": 385,
+      "r_median_mm": 941.9993803278215,
+      "z_median_mm": 2952.5
+    }
+  ]
+}

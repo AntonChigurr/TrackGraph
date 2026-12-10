@@ -1,0 +1,7 @@
+# Bounded multi-pass selection
+
+All pass comparisons operate on the same B3 context-generated candidates and physical utility. Pass 1 selects hit-disjoint candidates with at least three hits and a fitted confidence score of at least 0.65. Pass 2 runs greedy reconstruction among the already generated proposals using only unowned hits. Pass 3, in B4R and B5, allows one bounded local exchange pass with at most four proposals per owner. This is a pool-based investigation of pool recovery. It does not rescan the raw detector in the second pass.
+
+Suppose a high-confidence first-pass candidate owns hits a, b and c, with utility five. Two individually lower-ranked candidates {a,d} and {b,e} each have utility three and share no hits with one another. An irreversible assignment prevents both candidates, while exchanging the owner can increase total utility to six. This example proves that irreversible selection can prevent a better solution. Actual barrel score uses the independent strict matching evaluator and need not increase when mathematical utility does.
+
+Every accepted candidate must have positive physical utility after acceptance. Greedy and repair preserve at most one track per hit by construction, with an independent validation before serialization. Unused hits remain unassigned. The experiment records false early tracks, early tracks replaced by repair, final fake rate and fragmentation, and distinguishes recovery from genuine new candidate generation.

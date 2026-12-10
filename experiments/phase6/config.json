@@ -1,0 +1,19 @@
+{
+ "fit":["event000001071","event000001074","event000001040"],
+ "tune":["event000001080","event000001062"],
+ "replay":["event000001082","event000001084"],
+ "evaluation":["event000001064","event000001011","event000001061","event000001006"],
+ "seed":194713,
+ "seed_candidates":4,
+ "seed_lookahead":2,
+ "cache_limit_bytes":67108864,
+ "context_limit":5000000,
+ "candidate_limit":800000,
+ "thresholds":[0.0,0.25,0.5],
+ "early_probability":0.65,
+ "repair_options":4,
+ "score_gain":0.01,
+ "runtime_ratio":1.15,
+ "noninferiority":0.003,
+ "runtime_saving":0.15
+}

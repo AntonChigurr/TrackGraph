@@ -18,6 +18,8 @@ Phase 4 evaluates learned continuation ranking against the Phase 3 physics-greed
 
 Phase 5 compares allocation policies under event-specific budgets and measures losses from seeding through track selection. [Phase 5 experiment](docs/PHASE5_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE5_RESEARCH_DECISION.md) · [Scientific figure gallery](docs/FIGURES.md)
 
+Phase 6 confirms seed recovery, isolates context caching and multi-pass selection, and runs a local FASTrack smoke test. [Phase 6 experiment](docs/PHASE6_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE6_RESEARCH_DECISION.md)
+
 ![Phase 5 paired reconstruction quality across measured candidate budgets](results/phase5/figures/recovery_budget.png)
 
 ![Phase 4 continuation rank and recall across budgets](results/phase4/figures/continuation_ranks.png)

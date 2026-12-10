@@ -1,5 +1,7 @@
 # Decision log
 
+- Phase 6 freezes four fresh development events. Compare original lookahead and geometry-only seed confirmation with held-fixed M2 continuation, and report exact cache equivalence separately from runtime benefit.
+
 - Phase 5 derives event-level extension quotas from fixed geometry K=3, evaluates every policy with original physical scoring and preserves a separate lookahead seeding control. Keep data, checkpoints and per-event track assignments local.
 
 - Phase 4 uses B3 as the primary control, freezes event splits and observes all final comparisons with the Phase 3 physical score and greedy hit capacity unchanged. Select the primary learned arm by tuning barrel score, preserve resource failures and report observed candidate expansions.

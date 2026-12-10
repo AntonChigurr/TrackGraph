@@ -13,3 +13,5 @@ Phase 4 isolates independent edge, contextual triplet and directed interaction-n
 Further research requires explicit approval. Preserve the negative topology result and original holdout boundaries.
 
 Phase 5 evaluates learned marginal-recovery surrogates, empirical residual normalization, and conventional adaptive allocation under event-specific emission quotas. Keep the strongest contextual baselines and isolate seed recovery as a secondary experiment. Reserve twelve development events for subsequent studies.
+
+Phase 6 confirms seed recovery on four further development events and reserves eight for detector expansion. Prepare a full-pixel transition map, with missing-layer and barrel-to-endcap tests, before expanding the evaluated detector scope.
