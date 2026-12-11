@@ -1,0 +1,5 @@
+# Missing-layer recovery
+
+P0 permits only the one-step geometry transitions. P1 permits the same links plus the second next surface on a branch and the second same-sign disk from the barrel. Both use the same fitted geometry edge classifier. Skips incur an explicit seed and extension penalty. The extended hypothesis supports a missing observed surface. A skip edge is evidence of a link admitted by this policy, not proof of a missed detector measurement.
+
+The eligible edge denominator counts same nonzero truth-particle pairs on each admitted pair of surfaces, before applying hit-coordinate windows. Its value therefore differs between adjacent and skip topology. Particle eligibility remains at least two measured hits in volumes 7–9 for every arm. A pure-path oracle propagates length along truth-only graph edges. There is also an oracle with the ten-hit output cap. The pure-pool diagnostic counts distinct truth particles with a sufficient pure path among actually emitted candidates. Mixed candidates can still pass strict double majority. [Evaluation definitions](PHASE7_EXPERIMENT_REPORT.md)

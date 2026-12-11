@@ -1,0 +1,20 @@
+{
+ "train":["event000001071","event000001074","event000001040"],
+ "tune":["event000001080","event000001062"],
+ "replay":["event000001064","event000001011"],
+ "evaluation":["event000001076","event000001052","event000001069","event000001091"],
+ "reserve":["event000001012","event000001055","event000001047","event000001096"],
+ "seed":194713,
+ "edge_limit":6500000,
+ "candidate_limit":800000,
+ "time_limit_seconds":150,
+ "max_length":10,
+ "seed_fanout":2,
+ "continuation_shortlist":6,
+ "max_fit_rows_per_event":100000,
+ "m2_epochs":5,
+ "ridge":0.01,
+ "gap_target":0.06,
+ "paired_gain":0.015,
+ "max_runtime_ratio":2.0
+}

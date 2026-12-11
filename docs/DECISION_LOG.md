@@ -1,5 +1,7 @@
 # Decision log
 
+- Phase 7 freezes pixel volumes 7–9, four fresh evaluation events, and matching on the selected detector region. Keep P0 as chosen on tuning and preserve the negative skip and cell feature findings. Decode FASTrack's documented unassigned sentinel before computing fragmentation and coverage.
+
 - Phase 6 freezes four fresh development events. Compare original lookahead and geometry-only seed confirmation with held-fixed M2 continuation, and report exact cache equivalence separately from runtime benefit.
 
 - Phase 5 derives event-level extension quotas from fixed geometry K=3, evaluates every policy with original physical scoring and preserves a separate lookahead seeding control. Keep data, checkpoints and per-event track assignments local.

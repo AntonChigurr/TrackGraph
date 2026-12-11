@@ -1,0 +1,152 @@
+{
+  "events": [
+    "event000001076",
+    "event000001052",
+    "event000001069",
+    "event000001091"
+  ],
+  "phase7_state_sha256": "9d066e14145dfb8e766738bd01db258a0355b3c68529e2f895cd2facb9287b9f",
+  "hashes": {
+    "experiments\\phase7\\config.json": "0e284a50f2b45e07e5819091fa91e8b1d1943a9d5f6db49d59535aa3fb7c4b77",
+    "experiments\\phase7\\protocol.md": "a7c2cbb0bbf15a8af57d34be1cd69938f08688b27362e5d6017669ebdc42eee0",
+    "data\\metadata\\split.json": "6a7c99982815f5ae8d10e563b4834f738d7a4fb92799b067a574f85f58337f4b",
+    "data\\processed\\detectors.csv": "e01684d65c088794618b916655f989dae6f099de4ecc7a462987e97b4037639a",
+    "build\\phase1\\frozen_models.json": "835ac9ac706f05ab8f31264acd85934e844fab4d468b27f91fe42f5aeb714359",
+    "build\\phase2-native\\Release\\trackgraph_phase1.exe": "c93b44224e80d759e165ef80f4d4af85dc34cdeff2bc78104a7b94d7342fedbe",
+    "build\\phase2-tests\\Release\\trackgraph_pixel.exe": "cf481fcb5bd43748e8b3d2e64b0ddbccc7d88f9a5be03644076c9f0b712d8227",
+    "C:\\Research\\TrackGraph\\python\\trackgraph\\phase7.py": "1ad6a46738a3bbaedf7f675015f8602e26ee830cb7c01c4e1b1554375decb586",
+    "C:\\Research\\TrackGraph\\python\\trackgraph\\phase7_core.py": "8503f93c588e5000bc40c69a35b9c1abfbfc466816965f8d57576c0716023b3a"
+  },
+  "checkpoint_sha256": "b6a8bf6fde2fb7265da816722cc8c68511ae9af7563aefa704678d8132d5e8da",
+  "assignments": [
+    {
+      "event": "event000001076",
+      "arm": "P0",
+      "sha256": "215d8a82b2604f0e26bb90538210d177a3632ff3de432ab350bba796f00d376c"
+    },
+    {
+      "event": "event000001076",
+      "arm": "P1",
+      "sha256": "24c5b090be52126feadf0bc66cdae3f20b9f4561dd7fef1ba1b09ef15f6a25d4"
+    },
+    {
+      "event": "event000001076",
+      "arm": "P2",
+      "sha256": "17f8952b3e797e70aa695e1f8d8a9d1a353532711ceee178379b79280bb7f2f4"
+    },
+    {
+      "event": "event000001076",
+      "arm": "P3",
+      "sha256": "7f1ca8c364c8f8eafb731d066029cf8ec3ce95b896d4e76b510d1a9b8ecff39d"
+    },
+    {
+      "event": "event000001076",
+      "arm": "B2",
+      "sha256": "3236085378f3fb5e7f32c394a1959b152045d52db8fad25c84b4ef4d9fe6c026"
+    },
+    {
+      "event": "event000001052",
+      "arm": "P0",
+      "sha256": "71a1c2848fbf9edc34d3adb165ae7b7370bb72bc940286b80f0609b636770c45"
+    },
+    {
+      "event": "event000001052",
+      "arm": "P1",
+      "sha256": "1dcd0e8e39efe01fb8707c6eaf90c600cef3a45ec05b66916f614428b1b22440"
+    },
+    {
+      "event": "event000001052",
+      "arm": "P2",
+      "sha256": "d6cf1406facb40fdb837505f7b7f540a47ecb4dbcae532be308aa846d8489f65"
+    },
+    {
+      "event": "event000001052",
+      "arm": "P3",
+      "sha256": "4a395e861c823844dafc576e2b07483903216f0d352b3c2b5d1502122711ab89"
+    },
+    {
+      "event": "event000001052",
+      "arm": "B2",
+      "sha256": "c6bd7143eb5652b5286d50b7ef52fb1ed78e5f1ca26761610861be399108ca2c"
+    },
+    {
+      "event": "event000001069",
+      "arm": "P0",
+      "sha256": "6a45fc02907927dd43f38d1f47efd67d6af8b2c1f23af34388799ee58dc212f0"
+    },
+    {
+      "event": "event000001069",
+      "arm": "P1",
+      "sha256": "2754501f633c7836c328fb6f18595cd1f2a90add58bec4a083468e07c3ada16d"
+    },
+    {
+      "event": "event000001069",
+      "arm": "P2",
+      "sha256": "7f1cc090019ef57f44e0abd24e1d8edbe25e240a1ca6a2db5476ef54d195eb5f"
+    },
+    {
+      "event": "event000001069",
+      "arm": "P3",
+      "sha256": "b7a59b791a40ec2a55e85bbada42ca675b070a2420ae674a8f572ff804d6d1cd"
+    },
+    {
+      "event": "event000001069",
+      "arm": "B2",
+      "sha256": "70cdb62cf0ad836076a0f4934b067f292c740bdce8bfaf8f023e798f10f1a564"
+    },
+    {
+      "event": "event000001091",
+      "arm": "P0",
+      "sha256": "eac2fa6d47a955e494929e22ade586c3dd12ae82186e5e60f7eabeab69af0b90"
+    },
+    {
+      "event": "event000001091",
+      "arm": "P1",
+      "sha256": "ae8a9919c6b543cc0479740ab23aa097888da5e5be622ef4b15b57a20a3238fe"
+    },
+    {
+      "event": "event000001091",
+      "arm": "P2",
+      "sha256": "561eed0592e4acc8303ef532802b93c67ddae8c9edf01793221e03b6f89e6166"
+    },
+    {
+      "event": "event000001091",
+      "arm": "P3",
+      "sha256": "f11922e577f09c8f74c0ad27f1c858ef90d175ab8c0e6d5b49467a0dc6fea850"
+    },
+    {
+      "event": "event000001091",
+      "arm": "B2",
+      "sha256": "4bdfe6a6754356c335ca154cf1cd87e62ccc87ee31ac0f8f189a9ad705b7a9a1"
+    }
+  ],
+  "figures": {
+    "ablation.png": "71b515cfe8885d2e8159f659956c6f5a3bf1ca563756cb34af0fdae6cb7f17c8",
+    "ablation.svg": "a980b2fe387807b2f28f879b7d0e166860f4497b53370ae5aa694f30077fc778",
+    "benchmark_and_coverage.png": "00d74e3c9264325424cdbc487b18a81afcb3e8250592e1bcfd92633a789b1a0d",
+    "benchmark_and_coverage.svg": "388ff6621aeb578a4584569d14db8b5eaeef87fe04792f39d1a02bac2885e4dc",
+    "crossing_trajectories.png": "2fc05298c27a5e314d112572f3ed37839c46cf203aef14f9b6c1f77cc62d7db6",
+    "crossing_trajectories.svg": "3a2a4aefb068ae5fe3f09c9b04fc23eaf7c65d20ae93c739ca7b4fb02d67fbb7",
+    "physics_strata.png": "91234377bb806eaa06abcc2a75a7d4483bb38800a8d8d42e308b62400e87b4f3",
+    "physics_strata.svg": "0e62e1353c992e93652c26d59f561a44cf1eca94380aed8f9d797a743225aab2",
+    "pixel_geometry.png": "9a980cc61b1354aed466b35e824ac7d9f003fbcac57a378d201dbf99640eb73c",
+    "pixel_geometry.svg": "8a7a66b9e8ceef71e0f42ee1be72a5fee0f9e518524185dd39958eaf1a5c78dd",
+    "resources_and_quality.png": "91baad3131da8ff6f634d96abf76951f9214432f8a6adc417c810d86d39fa939",
+    "resources_and_quality.svg": "dab920d132896634a5d33946fc2b59a7cdf4e60ad047292d34436a7996661f1d"
+  },
+  "result_files": {
+    "benchmark_metrics.csv": "608d782f3fc3c40bb6df614aea9fdfd6fa069b8eabf2d5e616e87a67aa556e1f",
+    "competitor.json": "c1c79593e1749d84f1cc656cf8ec7694b2f750ade6c79b3f82468ce665a705f7",
+    "competitor_benchmark.csv": "147175da4bfc7c7165a75bfdfb1a14bf57177aaa50ceaf9b4673402bf7855526",
+    "competitor_metrics.csv": "72ee34b4f0b67d051f83e49a1ca55edff617bf1e119bc686554749154f81f96f",
+    "context_diagnostics.json": "e86a84ac6fd62cbc68a5a43e6e6392f4fad2be28944465fe71192cde7e8b5495",
+    "event_metrics.csv": "0ec34c8c341dae0e7cffec2f59a87ea9f88091f0a352a028ca9a151391e9d83c",
+    "graph_check.json": "cc9aa4f006151365ecc819fef0820c5d45880a26113de807c5e0026cd8a5704a",
+    "late_skip_tuning.json": "6b197e5426e95599ea8f89faf14744ea4e8794288c47b87ace7e39576050891b",
+    "metrics.json": "3b4b543f3503676c7e9e072a01c866e5de04c59d565dd701cd609818973f926d",
+    "replay.json": "96d9543232dd040a4265b05958832aed8ba957e75b977b750fb3eb99fdc33708",
+    "standalone_profile.csv": "5fed043959033a6192bf6faa6399f211304d40d7624b3397673b1ecdd7904658",
+    "summary.json": "991c6fea081175935067bd5ec4d0d16a0984f63798962c545d4ad32be65afea1",
+    "tuning.json": "fa5a43fc23aa90d7bd5cf3e11e35cda14b636ea6c4659e693ad607cc55fd7be8"
+  }
+}

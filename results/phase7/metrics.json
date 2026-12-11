@@ -1,0 +1,2384 @@
+{
+  "rows": [
+    {
+      "event": "event000001076",
+      "arm": "P0",
+      "region": "pixel",
+      "tracks": 10560,
+      "matched_particles": 3935,
+      "eligible_particles": 7022,
+      "efficiency": 0.5603816576473939,
+      "fake_tracks": 6625,
+      "fake_rate": 0.6273674242424242,
+      "duplicate_tracks": 3193,
+      "duplicate_rate": 0.30236742424242424,
+      "track_purity": 0.9699222484419434,
+      "track_completeness": 0.7575178040934076,
+      "merge_tracks": 2362,
+      "merge_rate": 0.22367424242424241,
+      "fragmented_particles": 4248,
+      "fragmentation_rate": 0.6049558530333239,
+      "assigned_hits": 39028,
+      "unassigned_hits": 12489,
+      "unassigned_particles": 263,
+      "hit_coverage": 0.75757516936157,
+      "assigned_noise": 1137,
+      "barrel_weight": 0.6544530476499999,
+      "length_histogram": {
+        "2": 3262,
+        "3": 2306,
+        "4": 2616,
+        "5": 583,
+        "6": 536,
+        "7": 1065,
+        "8": 192
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3745,
+          "matched": 1934
+        },
+        "endcap_only": {
+          "eligible": 1581,
+          "matched": 689
+        },
+        "crossing": {
+          "eligible": 1696,
+          "matched": 1312
+        },
+        "pt_lt_0.5": {
+          "eligible": 3923,
+          "matched": 1759
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2087,
+          "matched": 1430
+        },
+        "pt_ge_1": {
+          "eligible": 1012,
+          "matched": 746
+        },
+        "eta_lt_1": {
+          "eligible": 1945,
+          "matched": 862
+        },
+        "eta_1_to_2": {
+          "eligible": 1894,
+          "matched": 1140
+        },
+        "eta_ge_2": {
+          "eligible": 3183,
+          "matched": 1933
+        },
+        "displaced": {
+          "eligible": 835,
+          "matched": 177
+        },
+        "two_hits": {
+          "eligible": 277,
+          "matched": 20
+        },
+        "three_to_four_hits": {
+          "eligible": 1809,
+          "matched": 1000
+        },
+        "five_plus_hits": {
+          "eligible": 4936,
+          "matched": 2915
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 662,
+          "matched": 551
+        }
+      },
+      "eligible_edges": 60319,
+      "true_edges": 58216,
+      "edge_recall": 0.9651353636499279,
+      "graph_recoverable": 5465,
+      "graph_recoverable_with_length_cap": 5465,
+      "pure_pool_particles": 4334,
+      "pure_candidates": 146396,
+      "sufficient_pure_candidates": 18302,
+      "true_seeds": 48069,
+      "region_score": 0.43194554936381163,
+      "pixel_score": 0.43194554936381163
+    },
+    {
+      "event": "event000001076",
+      "arm": "P1",
+      "region": "pixel",
+      "tracks": 10110,
+      "matched_particles": 3665,
+      "eligible_particles": 7022,
+      "efficiency": 0.5219310737681572,
+      "fake_tracks": 6445,
+      "fake_rate": 0.6374876360039565,
+      "duplicate_tracks": 2657,
+      "duplicate_rate": 0.26280909990108803,
+      "track_purity": 0.976820307932177,
+      "track_completeness": 0.7458098828562676,
+      "merge_tracks": 2408,
+      "merge_rate": 0.23818001978239367,
+      "fragmented_particles": 4178,
+      "fragmentation_rate": 0.5949871831387069,
+      "assigned_hits": 37088,
+      "unassigned_hits": 14429,
+      "unassigned_particles": 265,
+      "hit_coverage": 0.7199176970708698,
+      "assigned_noise": 1265,
+      "barrel_weight": 0.6544530476499999,
+      "length_histogram": {
+        "2": 2795,
+        "3": 3076,
+        "4": 1825,
+        "5": 638,
+        "6": 790,
+        "7": 848,
+        "8": 138
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3745,
+          "matched": 1700
+        },
+        "endcap_only": {
+          "eligible": 1581,
+          "matched": 606
+        },
+        "crossing": {
+          "eligible": 1696,
+          "matched": 1359
+        },
+        "pt_lt_0.5": {
+          "eligible": 3923,
+          "matched": 1561
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2087,
+          "matched": 1350
+        },
+        "pt_ge_1": {
+          "eligible": 1012,
+          "matched": 754
+        },
+        "eta_lt_1": {
+          "eligible": 1945,
+          "matched": 771
+        },
+        "eta_1_to_2": {
+          "eligible": 1894,
+          "matched": 991
+        },
+        "eta_ge_2": {
+          "eligible": 3183,
+          "matched": 1903
+        },
+        "displaced": {
+          "eligible": 835,
+          "matched": 165
+        },
+        "two_hits": {
+          "eligible": 277,
+          "matched": 24
+        },
+        "three_to_four_hits": {
+          "eligible": 1809,
+          "matched": 916
+        },
+        "five_plus_hits": {
+          "eligible": 4936,
+          "matched": 2725
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 662,
+          "matched": 544
+        }
+      },
+      "eligible_edges": 102561,
+      "true_edges": 99178,
+      "edge_recall": 0.967014752196254,
+      "graph_recoverable": 5651,
+      "graph_recoverable_with_length_cap": 5651,
+      "pure_pool_particles": 4007,
+      "pure_candidates": 147692,
+      "sufficient_pure_candidates": 16826,
+      "true_seeds": 52703,
+      "region_score": 0.40104628613535964,
+      "pixel_score": 0.40104628613535964
+    },
+    {
+      "event": "event000001076",
+      "arm": "P2",
+      "region": "pixel",
+      "tracks": 9842,
+      "matched_particles": 3660,
+      "eligible_particles": 7022,
+      "efficiency": 0.5212190259185417,
+      "fake_tracks": 6182,
+      "fake_rate": 0.6281243649664703,
+      "duplicate_tracks": 2662,
+      "duplicate_rate": 0.2704734809997968,
+      "track_purity": 0.9785912698412698,
+      "track_completeness": 0.7412897833799473,
+      "merge_tracks": 2156,
+      "merge_rate": 0.21906116642958748,
+      "fragmented_particles": 3932,
+      "fragmentation_rate": 0.5599544289376246,
+      "assigned_hits": 36206,
+      "unassigned_hits": 15311,
+      "unassigned_particles": 347,
+      "hit_coverage": 0.702797134926335,
+      "assigned_noise": 1004,
+      "barrel_weight": 0.6544530476499999,
+      "length_histogram": {
+        "2": 2717,
+        "3": 2935,
+        "4": 1848,
+        "5": 593,
+        "6": 773,
+        "7": 836,
+        "8": 140
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3745,
+          "matched": 1720
+        },
+        "endcap_only": {
+          "eligible": 1581,
+          "matched": 609
+        },
+        "crossing": {
+          "eligible": 1696,
+          "matched": 1331
+        },
+        "pt_lt_0.5": {
+          "eligible": 3923,
+          "matched": 1569
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2087,
+          "matched": 1348
+        },
+        "pt_ge_1": {
+          "eligible": 1012,
+          "matched": 743
+        },
+        "eta_lt_1": {
+          "eligible": 1945,
+          "matched": 795
+        },
+        "eta_1_to_2": {
+          "eligible": 1894,
+          "matched": 988
+        },
+        "eta_ge_2": {
+          "eligible": 3183,
+          "matched": 1877
+        },
+        "displaced": {
+          "eligible": 835,
+          "matched": 162
+        },
+        "two_hits": {
+          "eligible": 277,
+          "matched": 25
+        },
+        "three_to_four_hits": {
+          "eligible": 1809,
+          "matched": 922
+        },
+        "five_plus_hits": {
+          "eligible": 4936,
+          "matched": 2713
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 662,
+          "matched": 534
+        }
+      },
+      "eligible_edges": 102561,
+      "true_edges": 99178,
+      "edge_recall": 0.967014752196254,
+      "graph_recoverable": 5651,
+      "graph_recoverable_with_length_cap": 5651,
+      "pure_pool_particles": 4020,
+      "pure_candidates": 147765,
+      "sufficient_pure_candidates": 16594,
+      "true_seeds": 52886,
+      "region_score": 0.39741247790642786,
+      "pixel_score": 0.39741247790642786
+    },
+    {
+      "event": "event000001076",
+      "arm": "P3",
+      "region": "pixel",
+      "tracks": 9816,
+      "matched_particles": 3771,
+      "eligible_particles": 7022,
+      "efficiency": 0.5370264881800056,
+      "fake_tracks": 6045,
+      "fake_rate": 0.6158312958435208,
+      "duplicate_tracks": 2645,
+      "duplicate_rate": 0.26945802770986144,
+      "track_purity": 0.9766078215958884,
+      "track_completeness": 0.7446395173523256,
+      "merge_tracks": 2125,
+      "merge_rate": 0.21648329258353707,
+      "fragmented_particles": 3913,
+      "fragmentation_rate": 0.5572486471090857,
+      "assigned_hits": 36438,
+      "unassigned_hits": 15079,
+      "unassigned_particles": 343,
+      "hit_coverage": 0.7073005027466661,
+      "assigned_noise": 983,
+      "barrel_weight": 0.6544530476499999,
+      "length_histogram": {
+        "2": 2673,
+        "3": 2723,
+        "4": 2064,
+        "5": 594,
+        "6": 779,
+        "7": 841,
+        "8": 142
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3745,
+          "matched": 1792
+        },
+        "endcap_only": {
+          "eligible": 1581,
+          "matched": 615
+        },
+        "crossing": {
+          "eligible": 1696,
+          "matched": 1364
+        },
+        "pt_lt_0.5": {
+          "eligible": 3923,
+          "matched": 1662
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2087,
+          "matched": 1363
+        },
+        "pt_ge_1": {
+          "eligible": 1012,
+          "matched": 746
+        },
+        "eta_lt_1": {
+          "eligible": 1945,
+          "matched": 833
+        },
+        "eta_1_to_2": {
+          "eligible": 1894,
+          "matched": 1022
+        },
+        "eta_ge_2": {
+          "eligible": 3183,
+          "matched": 1916
+        },
+        "displaced": {
+          "eligible": 835,
+          "matched": 160
+        },
+        "two_hits": {
+          "eligible": 277,
+          "matched": 25
+        },
+        "three_to_four_hits": {
+          "eligible": 1809,
+          "matched": 949
+        },
+        "five_plus_hits": {
+          "eligible": 4936,
+          "matched": 2797
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 662,
+          "matched": 537
+        }
+      },
+      "eligible_edges": 102561,
+      "true_edges": 99178,
+      "edge_recall": 0.967014752196254,
+      "graph_recoverable": 5651,
+      "graph_recoverable_with_length_cap": 5651,
+      "pure_pool_particles": 4176,
+      "pure_candidates": 148754,
+      "sufficient_pure_candidates": 17144,
+      "true_seeds": 52886,
+      "region_score": 0.40768702594947726,
+      "pixel_score": 0.40768702594947726
+    },
+    {
+      "event": "event000001076",
+      "arm": "B2",
+      "region": "barrel",
+      "tracks": 5978,
+      "matched_particles": 2334,
+      "eligible_particles": 4997,
+      "efficiency": 0.4670802481488893,
+      "fake_tracks": 3644,
+      "fake_rate": 0.6095684175309468,
+      "duplicate_tracks": 139,
+      "duplicate_rate": 0.023251923720307797,
+      "track_purity": 0.9777920594115966,
+      "track_completeness": 0.8073601420002448,
+      "merge_tracks": 2851,
+      "merge_rate": 0.476915356306457,
+      "fragmented_particles": 2968,
+      "fragmentation_rate": 0.5939563738242946,
+      "assigned_hits": 17534,
+      "unassigned_hits": 6080,
+      "unassigned_particles": 243,
+      "hit_coverage": 0.7425256203946812,
+      "assigned_noise": 1300,
+      "barrel_weight": 0.36550805733,
+      "length_histogram": {
+        "2": 2142,
+        "3": 2094,
+        "4": 1742
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4997,
+          "matched": 2334
+        },
+        "endcap_only": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "crossing": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "pt_lt_0.5": {
+          "eligible": 2772,
+          "matched": 651
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1490,
+          "matched": 1071
+        },
+        "pt_ge_1": {
+          "eligible": 735,
+          "matched": 612
+        },
+        "eta_lt_1": {
+          "eligible": 1919,
+          "matched": 930
+        },
+        "eta_1_to_2": {
+          "eligible": 1859,
+          "matched": 1070
+        },
+        "eta_ge_2": {
+          "eligible": 1219,
+          "matched": 334
+        },
+        "displaced": {
+          "eligible": 613,
+          "matched": 103
+        },
+        "two_hits": {
+          "eligible": 801,
+          "matched": 125
+        },
+        "three_to_four_hits": {
+          "eligible": 2180,
+          "matched": 1092
+        },
+        "five_plus_hits": {
+          "eligible": 2016,
+          "matched": 1117
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 620,
+          "matched": 565
+        }
+      },
+      "region_score": 0.4482784768874961,
+      "barrel_score": 0.4482784768874961
+    },
+    {
+      "event": "event000001052",
+      "arm": "P0",
+      "region": "pixel",
+      "tracks": 10546,
+      "matched_particles": 3992,
+      "eligible_particles": 7083,
+      "efficiency": 0.5636029930820274,
+      "fake_tracks": 6554,
+      "fake_rate": 0.6214678551109425,
+      "duplicate_tracks": 3113,
+      "duplicate_rate": 0.2951830077754599,
+      "track_purity": 0.9719483610077296,
+      "track_completeness": 0.7607677385796123,
+      "merge_tracks": 2368,
+      "merge_rate": 0.22454010999431065,
+      "fragmented_particles": 4221,
+      "fragmentation_rate": 0.5959339263024143,
+      "assigned_hits": 38895,
+      "unassigned_hits": 12610,
+      "unassigned_particles": 234,
+      "hit_coverage": 0.7551694010290263,
+      "assigned_noise": 1186,
+      "barrel_weight": 0.65274239274,
+      "length_histogram": {
+        "2": 3243,
+        "3": 2311,
+        "4": 2659,
+        "5": 574,
+        "6": 519,
+        "7": 1064,
+        "8": 176
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3831,
+          "matched": 1973
+        },
+        "endcap_only": {
+          "eligible": 1596,
+          "matched": 698
+        },
+        "crossing": {
+          "eligible": 1656,
+          "matched": 1321
+        },
+        "pt_lt_0.5": {
+          "eligible": 4105,
+          "matched": 1823
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2012,
+          "matched": 1436
+        },
+        "pt_ge_1": {
+          "eligible": 966,
+          "matched": 733
+        },
+        "eta_lt_1": {
+          "eligible": 2037,
+          "matched": 852
+        },
+        "eta_1_to_2": {
+          "eligible": 1909,
+          "matched": 1195
+        },
+        "eta_ge_2": {
+          "eligible": 3137,
+          "matched": 1945
+        },
+        "displaced": {
+          "eligible": 857,
+          "matched": 185
+        },
+        "two_hits": {
+          "eligible": 213,
+          "matched": 14
+        },
+        "three_to_four_hits": {
+          "eligible": 1912,
+          "matched": 1062
+        },
+        "five_plus_hits": {
+          "eligible": 4958,
+          "matched": 2916
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 655,
+          "matched": 542
+        }
+      },
+      "eligible_edges": 60217,
+      "true_edges": 57914,
+      "edge_recall": 0.9617549861334839,
+      "graph_recoverable": 5517,
+      "graph_recoverable_with_length_cap": 5517,
+      "pure_pool_particles": 4395,
+      "pure_candidates": 144644,
+      "sufficient_pure_candidates": 18681,
+      "true_seeds": 47457,
+      "region_score": 0.4380267119618305,
+      "pixel_score": 0.4380267119618305
+    },
+    {
+      "event": "event000001052",
+      "arm": "P1",
+      "region": "pixel",
+      "tracks": 10086,
+      "matched_particles": 3679,
+      "eligible_particles": 7083,
+      "efficiency": 0.5194126782436821,
+      "fake_tracks": 6407,
+      "fake_rate": 0.6352369621257188,
+      "duplicate_tracks": 2629,
+      "duplicate_rate": 0.26065833829069995,
+      "track_purity": 0.978358184806948,
+      "track_completeness": 0.7472033169029634,
+      "merge_tracks": 2460,
+      "merge_rate": 0.24390243902439024,
+      "fragmented_particles": 4223,
+      "fragmentation_rate": 0.5962162925314133,
+      "assigned_hits": 36804,
+      "unassigned_hits": 14701,
+      "unassigned_particles": 239,
+      "hit_coverage": 0.7145714008348704,
+      "assigned_noise": 1225,
+      "barrel_weight": 0.65274239274,
+      "length_histogram": {
+        "2": 2753,
+        "3": 3121,
+        "4": 1887,
+        "5": 616,
+        "6": 779,
+        "7": 807,
+        "8": 123
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3831,
+          "matched": 1728
+        },
+        "endcap_only": {
+          "eligible": 1596,
+          "matched": 603
+        },
+        "crossing": {
+          "eligible": 1656,
+          "matched": 1348
+        },
+        "pt_lt_0.5": {
+          "eligible": 4105,
+          "matched": 1597
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2012,
+          "matched": 1373
+        },
+        "pt_ge_1": {
+          "eligible": 966,
+          "matched": 709
+        },
+        "eta_lt_1": {
+          "eligible": 2037,
+          "matched": 745
+        },
+        "eta_1_to_2": {
+          "eligible": 1909,
+          "matched": 1048
+        },
+        "eta_ge_2": {
+          "eligible": 3137,
+          "matched": 1886
+        },
+        "displaced": {
+          "eligible": 857,
+          "matched": 168
+        },
+        "two_hits": {
+          "eligible": 213,
+          "matched": 16
+        },
+        "three_to_four_hits": {
+          "eligible": 1912,
+          "matched": 982
+        },
+        "five_plus_hits": {
+          "eligible": 4958,
+          "matched": 2681
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 655,
+          "matched": 526
+        }
+      },
+      "eligible_edges": 102435,
+      "true_edges": 98673,
+      "edge_recall": 0.963274271489237,
+      "graph_recoverable": 5676,
+      "graph_recoverable_with_length_cap": 5676,
+      "pure_pool_particles": 4023,
+      "pure_candidates": 145138,
+      "sufficient_pure_candidates": 16871,
+      "true_seeds": 52073,
+      "region_score": 0.39855592637082565,
+      "pixel_score": 0.39855592637082565
+    },
+    {
+      "event": "event000001052",
+      "arm": "P2",
+      "region": "pixel",
+      "tracks": 9832,
+      "matched_particles": 3681,
+      "eligible_particles": 7083,
+      "efficiency": 0.5196950444726811,
+      "fake_tracks": 6151,
+      "fake_rate": 0.6256102522375916,
+      "duplicate_tracks": 2605,
+      "duplicate_rate": 0.2649511798209927,
+      "track_purity": 0.9795539514365921,
+      "track_completeness": 0.7438590379706924,
+      "merge_tracks": 2282,
+      "merge_rate": 0.2320992676973149,
+      "fragmented_particles": 4039,
+      "fragmentation_rate": 0.5702385994635042,
+      "assigned_hits": 35974,
+      "unassigned_hits": 15531,
+      "unassigned_particles": 322,
+      "hit_coverage": 0.6984564605378119,
+      "assigned_noise": 961,
+      "barrel_weight": 0.65274239274,
+      "length_histogram": {
+        "2": 2699,
+        "3": 2940,
+        "4": 1918,
+        "5": 592,
+        "6": 778,
+        "7": 784,
+        "8": 121
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3831,
+          "matched": 1759
+        },
+        "endcap_only": {
+          "eligible": 1596,
+          "matched": 602
+        },
+        "crossing": {
+          "eligible": 1656,
+          "matched": 1320
+        },
+        "pt_lt_0.5": {
+          "eligible": 4105,
+          "matched": 1626
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2012,
+          "matched": 1360
+        },
+        "pt_ge_1": {
+          "eligible": 966,
+          "matched": 695
+        },
+        "eta_lt_1": {
+          "eligible": 2037,
+          "matched": 759
+        },
+        "eta_1_to_2": {
+          "eligible": 1909,
+          "matched": 1068
+        },
+        "eta_ge_2": {
+          "eligible": 3137,
+          "matched": 1854
+        },
+        "displaced": {
+          "eligible": 857,
+          "matched": 164
+        },
+        "two_hits": {
+          "eligible": 213,
+          "matched": 13
+        },
+        "three_to_four_hits": {
+          "eligible": 1912,
+          "matched": 993
+        },
+        "five_plus_hits": {
+          "eligible": 4958,
+          "matched": 2675
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 655,
+          "matched": 514
+        }
+      },
+      "eligible_edges": 102435,
+      "true_edges": 98673,
+      "edge_recall": 0.963274271489237,
+      "graph_recoverable": 5676,
+      "graph_recoverable_with_length_cap": 5676,
+      "pure_pool_particles": 4027,
+      "pure_candidates": 145318,
+      "sufficient_pure_candidates": 16688,
+      "true_seeds": 52235,
+      "region_score": 0.39582870390174807,
+      "pixel_score": 0.39582870390174807
+    },
+    {
+      "event": "event000001052",
+      "arm": "P3",
+      "region": "pixel",
+      "tracks": 9797,
+      "matched_particles": 3806,
+      "eligible_particles": 7083,
+      "efficiency": 0.5373429337851193,
+      "fake_tracks": 5991,
+      "fake_rate": 0.6115137286924569,
+      "duplicate_tracks": 2590,
+      "duplicate_rate": 0.264366642849852,
+      "track_purity": 0.9772039136200986,
+      "track_completeness": 0.7467330955376147,
+      "merge_tracks": 2218,
+      "merge_rate": 0.22639583545983463,
+      "fragmented_particles": 3959,
+      "fragmentation_rate": 0.5589439503035437,
+      "assigned_hits": 36194,
+      "unassigned_hits": 15311,
+      "unassigned_particles": 321,
+      "hit_coverage": 0.7027278904960683,
+      "assigned_noise": 949,
+      "barrel_weight": 0.65274239274,
+      "length_histogram": {
+        "2": 2614,
+        "3": 2790,
+        "4": 2093,
+        "5": 608,
+        "6": 780,
+        "7": 792,
+        "8": 120
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3831,
+          "matched": 1851
+        },
+        "endcap_only": {
+          "eligible": 1596,
+          "matched": 610
+        },
+        "crossing": {
+          "eligible": 1656,
+          "matched": 1345
+        },
+        "pt_lt_0.5": {
+          "eligible": 4105,
+          "matched": 1728
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2012,
+          "matched": 1384
+        },
+        "pt_ge_1": {
+          "eligible": 966,
+          "matched": 694
+        },
+        "eta_lt_1": {
+          "eligible": 2037,
+          "matched": 802
+        },
+        "eta_1_to_2": {
+          "eligible": 1909,
+          "matched": 1118
+        },
+        "eta_ge_2": {
+          "eligible": 3137,
+          "matched": 1886
+        },
+        "displaced": {
+          "eligible": 857,
+          "matched": 173
+        },
+        "two_hits": {
+          "eligible": 213,
+          "matched": 14
+        },
+        "three_to_four_hits": {
+          "eligible": 1912,
+          "matched": 1020
+        },
+        "five_plus_hits": {
+          "eligible": 4958,
+          "matched": 2772
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 655,
+          "matched": 513
+        }
+      },
+      "eligible_edges": 102435,
+      "true_edges": 98673,
+      "edge_recall": 0.963274271489237,
+      "graph_recoverable": 5676,
+      "graph_recoverable_with_length_cap": 5676,
+      "pure_pool_particles": 4178,
+      "pure_candidates": 146257,
+      "sufficient_pure_candidates": 17228,
+      "true_seeds": 52235,
+      "region_score": 0.40704370936396556,
+      "pixel_score": 0.40704370936396556
+    },
+    {
+      "event": "event000001052",
+      "arm": "B2",
+      "region": "barrel",
+      "tracks": 6108,
+      "matched_particles": 2284,
+      "eligible_particles": 5076,
+      "efficiency": 0.4499605988967691,
+      "fake_tracks": 3824,
+      "fake_rate": 0.6260641781270465,
+      "duplicate_tracks": 124,
+      "duplicate_rate": 0.020301244269810084,
+      "track_purity": 0.9774883245767658,
+      "track_completeness": 0.8053675673421733,
+      "merge_tracks": 3040,
+      "merge_rate": 0.4977079240340537,
+      "fragmented_particles": 3072,
+      "fragmentation_rate": 0.6052009456264775,
+      "assigned_hits": 17862,
+      "unassigned_hits": 6217,
+      "unassigned_particles": 209,
+      "hit_coverage": 0.7418082146268533,
+      "assigned_noise": 1324,
+      "barrel_weight": 0.37117109748,
+      "length_histogram": {
+        "2": 2199,
+        "3": 2172,
+        "4": 1737
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 5076,
+          "matched": 2284
+        },
+        "endcap_only": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "crossing": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "pt_lt_0.5": {
+          "eligible": 2916,
+          "matched": 670
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1449,
+          "matched": 1009
+        },
+        "pt_ge_1": {
+          "eligible": 711,
+          "matched": 605
+        },
+        "eta_lt_1": {
+          "eligible": 2003,
+          "matched": 890
+        },
+        "eta_1_to_2": {
+          "eligible": 1873,
+          "matched": 1067
+        },
+        "eta_ge_2": {
+          "eligible": 1200,
+          "matched": 327
+        },
+        "displaced": {
+          "eligible": 588,
+          "matched": 88
+        },
+        "two_hits": {
+          "eligible": 747,
+          "matched": 115
+        },
+        "three_to_four_hits": {
+          "eligible": 2229,
+          "matched": 1075
+        },
+        "five_plus_hits": {
+          "eligible": 2100,
+          "matched": 1094
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 612,
+          "matched": 561
+        }
+      },
+      "region_score": 0.4282088608167132,
+      "barrel_score": 0.4282088608167132
+    },
+    {
+      "event": "event000001069",
+      "arm": "P0",
+      "region": "pixel",
+      "tracks": 11823,
+      "matched_particles": 4198,
+      "eligible_particles": 7896,
+      "efficiency": 0.5316616008105369,
+      "fake_tracks": 7625,
+      "fake_rate": 0.644929374947137,
+      "duplicate_tracks": 3464,
+      "duplicate_rate": 0.2929882432546731,
+      "track_purity": 0.9718201978266295,
+      "track_completeness": 0.757977177790184,
+      "merge_tracks": 2954,
+      "merge_rate": 0.2498519834221433,
+      "fragmented_particles": 4994,
+      "fragmentation_rate": 0.6324721377912867,
+      "assigned_hits": 43178,
+      "unassigned_hits": 13649,
+      "unassigned_particles": 261,
+      "hit_coverage": 0.7598148767311314,
+      "assigned_noise": 1219,
+      "barrel_weight": 0.65236706829,
+      "length_histogram": {
+        "2": 3761,
+        "3": 2644,
+        "4": 2868,
+        "5": 616,
+        "6": 566,
+        "7": 1168,
+        "8": 200
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4313,
+          "matched": 2036
+        },
+        "endcap_only": {
+          "eligible": 1784,
+          "matched": 755
+        },
+        "crossing": {
+          "eligible": 1799,
+          "matched": 1407
+        },
+        "pt_lt_0.5": {
+          "eligible": 4431,
+          "matched": 1823
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2260,
+          "matched": 1497
+        },
+        "pt_ge_1": {
+          "eligible": 1205,
+          "matched": 878
+        },
+        "eta_lt_1": {
+          "eligible": 2270,
+          "matched": 915
+        },
+        "eta_1_to_2": {
+          "eligible": 2139,
+          "matched": 1176
+        },
+        "eta_ge_2": {
+          "eligible": 3487,
+          "matched": 2107
+        },
+        "displaced": {
+          "eligible": 972,
+          "matched": 195
+        },
+        "two_hits": {
+          "eligible": 268,
+          "matched": 19
+        },
+        "three_to_four_hits": {
+          "eligible": 2133,
+          "matched": 1082
+        },
+        "five_plus_hits": {
+          "eligible": 5495,
+          "matched": 3097
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 833,
+          "matched": 659
+        }
+      },
+      "eligible_edges": 66837,
+      "true_edges": 64001,
+      "edge_recall": 0.9575684127055374,
+      "graph_recoverable": 6099,
+      "graph_recoverable_with_length_cap": 6099,
+      "pure_pool_particles": 4719,
+      "pure_candidates": 159484,
+      "sufficient_pure_candidates": 20060,
+      "true_seeds": 52126,
+      "region_score": 0.41753908035853465,
+      "pixel_score": 0.41753908035853465
+    },
+    {
+      "event": "event000001069",
+      "arm": "P1",
+      "region": "pixel",
+      "tracks": 11249,
+      "matched_particles": 3879,
+      "eligible_particles": 7896,
+      "efficiency": 0.4912613981762918,
+      "fake_tracks": 7370,
+      "fake_rate": 0.6551693483865233,
+      "duplicate_tracks": 2887,
+      "duplicate_rate": 0.25664503511423237,
+      "track_purity": 0.9800371966265238,
+      "track_completeness": 0.7448645622659544,
+      "merge_tracks": 2972,
+      "merge_rate": 0.26420126233442975,
+      "fragmented_particles": 4906,
+      "fragmentation_rate": 0.6213272543059777,
+      "assigned_hits": 40882,
+      "unassigned_hits": 15945,
+      "unassigned_particles": 281,
+      "hit_coverage": 0.7194115473278547,
+      "assigned_noise": 1314,
+      "barrel_weight": 0.65236706829,
+      "length_histogram": {
+        "2": 3141,
+        "3": 3547,
+        "4": 1962,
+        "5": 685,
+        "6": 848,
+        "7": 930,
+        "8": 136
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4313,
+          "matched": 1764
+        },
+        "endcap_only": {
+          "eligible": 1784,
+          "matched": 667
+        },
+        "crossing": {
+          "eligible": 1799,
+          "matched": 1448
+        },
+        "pt_lt_0.5": {
+          "eligible": 4431,
+          "matched": 1613
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2260,
+          "matched": 1424
+        },
+        "pt_ge_1": {
+          "eligible": 1205,
+          "matched": 842
+        },
+        "eta_lt_1": {
+          "eligible": 2270,
+          "matched": 802
+        },
+        "eta_1_to_2": {
+          "eligible": 2139,
+          "matched": 1016
+        },
+        "eta_ge_2": {
+          "eligible": 3487,
+          "matched": 2061
+        },
+        "displaced": {
+          "eligible": 972,
+          "matched": 179
+        },
+        "two_hits": {
+          "eligible": 268,
+          "matched": 15
+        },
+        "three_to_four_hits": {
+          "eligible": 2133,
+          "matched": 986
+        },
+        "five_plus_hits": {
+          "eligible": 5495,
+          "matched": 2878
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 833,
+          "matched": 626
+        }
+      },
+      "eligible_edges": 113616,
+      "true_edges": 109012,
+      "edge_recall": 0.9594775383748768,
+      "graph_recoverable": 6291,
+      "graph_recoverable_with_length_cap": 6291,
+      "pure_pool_particles": 4290,
+      "pure_candidates": 160189,
+      "sufficient_pure_candidates": 18272,
+      "true_seeds": 57034,
+      "region_score": 0.379981685954456,
+      "pixel_score": 0.379981685954456
+    },
+    {
+      "event": "event000001069",
+      "arm": "P2",
+      "region": "pixel",
+      "tracks": 11017,
+      "matched_particles": 3926,
+      "eligible_particles": 7896,
+      "efficiency": 0.49721377912867276,
+      "fake_tracks": 7091,
+      "fake_rate": 0.6436416447308705,
+      "duplicate_tracks": 2888,
+      "duplicate_rate": 0.2621403285830988,
+      "track_purity": 0.9799283773621521,
+      "track_completeness": 0.7399477220860308,
+      "merge_tracks": 2745,
+      "merge_rate": 0.24916038849051467,
+      "fragmented_particles": 4639,
+      "fragmentation_rate": 0.5875126646403243,
+      "assigned_hits": 40113,
+      "unassigned_hits": 16714,
+      "unassigned_particles": 332,
+      "hit_coverage": 0.7058792475407817,
+      "assigned_noise": 1122,
+      "barrel_weight": 0.65236706829,
+      "length_histogram": {
+        "2": 3081,
+        "3": 3418,
+        "4": 1990,
+        "5": 632,
+        "6": 839,
+        "7": 913,
+        "8": 144
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4313,
+          "matched": 1837
+        },
+        "endcap_only": {
+          "eligible": 1784,
+          "matched": 682
+        },
+        "crossing": {
+          "eligible": 1799,
+          "matched": 1407
+        },
+        "pt_lt_0.5": {
+          "eligible": 4431,
+          "matched": 1663
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2260,
+          "matched": 1424
+        },
+        "pt_ge_1": {
+          "eligible": 1205,
+          "matched": 839
+        },
+        "eta_lt_1": {
+          "eligible": 2270,
+          "matched": 839
+        },
+        "eta_1_to_2": {
+          "eligible": 2139,
+          "matched": 1050
+        },
+        "eta_ge_2": {
+          "eligible": 3487,
+          "matched": 2037
+        },
+        "displaced": {
+          "eligible": 972,
+          "matched": 184
+        },
+        "two_hits": {
+          "eligible": 268,
+          "matched": 20
+        },
+        "three_to_four_hits": {
+          "eligible": 2133,
+          "matched": 995
+        },
+        "five_plus_hits": {
+          "eligible": 5495,
+          "matched": 2911
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 833,
+          "matched": 617
+        }
+      },
+      "eligible_edges": 113616,
+      "true_edges": 109012,
+      "edge_recall": 0.9594775383748768,
+      "graph_recoverable": 6291,
+      "graph_recoverable_with_length_cap": 6291,
+      "pure_pool_particles": 4343,
+      "pure_candidates": 160607,
+      "sufficient_pure_candidates": 18144,
+      "true_seeds": 57257,
+      "region_score": 0.38034606768301743,
+      "pixel_score": 0.38034606768301743
+    },
+    {
+      "event": "event000001069",
+      "arm": "P3",
+      "region": "pixel",
+      "tracks": 10915,
+      "matched_particles": 4050,
+      "eligible_particles": 7896,
+      "efficiency": 0.5129179331306991,
+      "fake_tracks": 6865,
+      "fake_rate": 0.6289509848831882,
+      "duplicate_tracks": 2860,
+      "duplicate_rate": 0.2620247366010078,
+      "track_purity": 0.9785711346266902,
+      "track_completeness": 0.7440169158687677,
+      "merge_tracks": 2654,
+      "merge_rate": 0.24315162620247366,
+      "fragmented_particles": 4561,
+      "fragmentation_rate": 0.5776342451874367,
+      "assigned_hits": 40207,
+      "unassigned_hits": 16620,
+      "unassigned_particles": 339,
+      "hit_coverage": 0.7075333908177451,
+      "assigned_noise": 1066,
+      "barrel_weight": 0.65236706829,
+      "length_histogram": {
+        "2": 2988,
+        "3": 3156,
+        "4": 2209,
+        "5": 656,
+        "6": 839,
+        "7": 923,
+        "8": 144
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4313,
+          "matched": 1916
+        },
+        "endcap_only": {
+          "eligible": 1784,
+          "matched": 687
+        },
+        "crossing": {
+          "eligible": 1799,
+          "matched": 1447
+        },
+        "pt_lt_0.5": {
+          "eligible": 4431,
+          "matched": 1777
+        },
+        "pt_0.5_to_1": {
+          "eligible": 2260,
+          "matched": 1433
+        },
+        "pt_ge_1": {
+          "eligible": 1205,
+          "matched": 840
+        },
+        "eta_lt_1": {
+          "eligible": 2270,
+          "matched": 873
+        },
+        "eta_1_to_2": {
+          "eligible": 2139,
+          "matched": 1105
+        },
+        "eta_ge_2": {
+          "eligible": 3487,
+          "matched": 2072
+        },
+        "displaced": {
+          "eligible": 972,
+          "matched": 192
+        },
+        "two_hits": {
+          "eligible": 268,
+          "matched": 20
+        },
+        "three_to_four_hits": {
+          "eligible": 2133,
+          "matched": 1047
+        },
+        "five_plus_hits": {
+          "eligible": 5495,
+          "matched": 2983
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 833,
+          "matched": 619
+        }
+      },
+      "eligible_edges": 113616,
+      "true_edges": 109012,
+      "edge_recall": 0.9594775383748768,
+      "graph_recoverable": 6291,
+      "graph_recoverable_with_length_cap": 6291,
+      "pure_pool_particles": 4502,
+      "pure_candidates": 161796,
+      "sufficient_pure_candidates": 18715,
+      "true_seeds": 57257,
+      "region_score": 0.39151687642586536,
+      "pixel_score": 0.39151687642586536
+    },
+    {
+      "event": "event000001069",
+      "arm": "B2",
+      "region": "barrel",
+      "tracks": 6778,
+      "matched_particles": 2452,
+      "eligible_particles": 5637,
+      "efficiency": 0.4349831470640412,
+      "fake_tracks": 4326,
+      "fake_rate": 0.6382413691354382,
+      "duplicate_tracks": 138,
+      "duplicate_rate": 0.02035998819710829,
+      "track_purity": 0.9760739532354539,
+      "track_completeness": 0.8053464615862658,
+      "merge_tracks": 3502,
+      "merge_rate": 0.5166715845382118,
+      "fragmented_particles": 3544,
+      "fragmentation_rate": 0.6287032109277985,
+      "assigned_hits": 19790,
+      "unassigned_hits": 6719,
+      "unassigned_particles": 223,
+      "hit_coverage": 0.746538911313139,
+      "assigned_noise": 1388,
+      "barrel_weight": 0.36883056779,
+      "length_histogram": {
+        "2": 2442,
+        "3": 2438,
+        "4": 1898
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 5637,
+          "matched": 2452
+        },
+        "endcap_only": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "crossing": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "pt_lt_0.5": {
+          "eligible": 3117,
+          "matched": 625
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1613,
+          "matched": 1089
+        },
+        "pt_ge_1": {
+          "eligible": 907,
+          "matched": 738
+        },
+        "eta_lt_1": {
+          "eligible": 2234,
+          "matched": 990
+        },
+        "eta_1_to_2": {
+          "eligible": 2093,
+          "matched": 1095
+        },
+        "eta_ge_2": {
+          "eligible": 1310,
+          "matched": 367
+        },
+        "displaced": {
+          "eligible": 708,
+          "matched": 109
+        },
+        "two_hits": {
+          "eligible": 821,
+          "matched": 147
+        },
+        "three_to_four_hits": {
+          "eligible": 2517,
+          "matched": 1165
+        },
+        "five_plus_hits": {
+          "eligible": 2299,
+          "matched": 1140
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 770,
+          "matched": 681
+        }
+      },
+      "region_score": 0.4239778302188753,
+      "barrel_score": 0.4239778302188753
+    },
+    {
+      "event": "event000001091",
+      "arm": "P0",
+      "region": "pixel",
+      "tracks": 10453,
+      "matched_particles": 3808,
+      "eligible_particles": 6923,
+      "efficiency": 0.5500505561172901,
+      "fake_tracks": 6645,
+      "fake_rate": 0.6357026690902133,
+      "duplicate_tracks": 3077,
+      "duplicate_rate": 0.2943652539940687,
+      "track_purity": 0.9713616696678671,
+      "track_completeness": 0.7575772427269276,
+      "merge_tracks": 2479,
+      "merge_rate": 0.237156797091744,
+      "fragmented_particles": 4322,
+      "fragmentation_rate": 0.6242958255091723,
+      "assigned_hits": 38234,
+      "unassigned_hits": 12319,
+      "unassigned_particles": 222,
+      "hit_coverage": 0.7563151543924198,
+      "assigned_noise": 1167,
+      "barrel_weight": 0.64838695983,
+      "length_histogram": {
+        "2": 3274,
+        "3": 2303,
+        "4": 2612,
+        "5": 589,
+        "6": 511,
+        "7": 994,
+        "8": 170
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3721,
+          "matched": 1862
+        },
+        "endcap_only": {
+          "eligible": 1521,
+          "matched": 635
+        },
+        "crossing": {
+          "eligible": 1681,
+          "matched": 1311
+        },
+        "pt_lt_0.5": {
+          "eligible": 3953,
+          "matched": 1730
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1940,
+          "matched": 1308
+        },
+        "pt_ge_1": {
+          "eligible": 1030,
+          "matched": 770
+        },
+        "eta_lt_1": {
+          "eligible": 2016,
+          "matched": 837
+        },
+        "eta_1_to_2": {
+          "eligible": 1789,
+          "matched": 1091
+        },
+        "eta_ge_2": {
+          "eligible": 3118,
+          "matched": 1880
+        },
+        "displaced": {
+          "eligible": 829,
+          "matched": 189
+        },
+        "two_hits": {
+          "eligible": 240,
+          "matched": 12
+        },
+        "three_to_four_hits": {
+          "eligible": 1782,
+          "matched": 993
+        },
+        "five_plus_hits": {
+          "eligible": 4901,
+          "matched": 2803
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 729,
+          "matched": 588
+        }
+      },
+      "eligible_edges": 59084,
+      "true_edges": 56826,
+      "edge_recall": 0.9617832238846388,
+      "graph_recoverable": 5383,
+      "graph_recoverable_with_length_cap": 5383,
+      "pure_pool_particles": 4258,
+      "pure_candidates": 140091,
+      "sufficient_pure_candidates": 17927,
+      "true_seeds": 46679,
+      "region_score": 0.42910198223750107,
+      "pixel_score": 0.42910198223750107
+    },
+    {
+      "event": "event000001091",
+      "arm": "P1",
+      "region": "pixel",
+      "tracks": 9947,
+      "matched_particles": 3561,
+      "eligible_particles": 6923,
+      "efficiency": 0.5143723819153546,
+      "fake_tracks": 6386,
+      "fake_rate": 0.6420026138534232,
+      "duplicate_tracks": 2574,
+      "duplicate_rate": 0.25877148889112295,
+      "track_purity": 0.9795101696955109,
+      "track_completeness": 0.7464507106672228,
+      "merge_tracks": 2462,
+      "merge_rate": 0.24751181260681612,
+      "fragmented_particles": 4247,
+      "fragmentation_rate": 0.6134623718041312,
+      "assigned_hits": 36223,
+      "unassigned_hits": 14330,
+      "unassigned_particles": 240,
+      "hit_coverage": 0.7165351215555951,
+      "assigned_noise": 1246,
+      "barrel_weight": 0.64838695983,
+      "length_histogram": {
+        "2": 2693,
+        "3": 3147,
+        "4": 1842,
+        "5": 595,
+        "6": 765,
+        "7": 777,
+        "8": 128
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3721,
+          "matched": 1630
+        },
+        "endcap_only": {
+          "eligible": 1521,
+          "matched": 574
+        },
+        "crossing": {
+          "eligible": 1681,
+          "matched": 1357
+        },
+        "pt_lt_0.5": {
+          "eligible": 3953,
+          "matched": 1530
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1940,
+          "matched": 1264
+        },
+        "pt_ge_1": {
+          "eligible": 1030,
+          "matched": 767
+        },
+        "eta_lt_1": {
+          "eligible": 2016,
+          "matched": 741
+        },
+        "eta_1_to_2": {
+          "eligible": 1789,
+          "matched": 957
+        },
+        "eta_ge_2": {
+          "eligible": 3118,
+          "matched": 1863
+        },
+        "displaced": {
+          "eligible": 829,
+          "matched": 176
+        },
+        "two_hits": {
+          "eligible": 240,
+          "matched": 17
+        },
+        "three_to_four_hits": {
+          "eligible": 1782,
+          "matched": 923
+        },
+        "five_plus_hits": {
+          "eligible": 4901,
+          "matched": 2621
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 729,
+          "matched": 578
+        }
+      },
+      "eligible_edges": 100448,
+      "true_edges": 96779,
+      "edge_recall": 0.9634736381013062,
+      "graph_recoverable": 5576,
+      "graph_recoverable_with_length_cap": 5576,
+      "pure_pool_particles": 3900,
+      "pure_candidates": 140954,
+      "sufficient_pure_candidates": 16523,
+      "true_seeds": 50890,
+      "region_score": 0.39834337594901403,
+      "pixel_score": 0.39834337594901403
+    },
+    {
+      "event": "event000001091",
+      "arm": "P2",
+      "region": "pixel",
+      "tracks": 9727,
+      "matched_particles": 3576,
+      "eligible_particles": 6923,
+      "efficiency": 0.5165390726563629,
+      "fake_tracks": 6151,
+      "fake_rate": 0.6323635242109592,
+      "duplicate_tracks": 2574,
+      "duplicate_rate": 0.264624241801172,
+      "track_purity": 0.9797702274422073,
+      "track_completeness": 0.7427689627983253,
+      "merge_tracks": 2271,
+      "merge_rate": 0.23347383571502003,
+      "fragmented_particles": 4027,
+      "fragmentation_rate": 0.5816842409360105,
+      "assigned_hits": 35497,
+      "unassigned_hits": 15056,
+      "unassigned_particles": 296,
+      "hit_coverage": 0.7021739560461298,
+      "assigned_noise": 1006,
+      "barrel_weight": 0.64838695983,
+      "length_histogram": {
+        "2": 2643,
+        "3": 3016,
+        "4": 1858,
+        "5": 564,
+        "6": 742,
+        "7": 773,
+        "8": 131
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3721,
+          "matched": 1674
+        },
+        "endcap_only": {
+          "eligible": 1521,
+          "matched": 580
+        },
+        "crossing": {
+          "eligible": 1681,
+          "matched": 1322
+        },
+        "pt_lt_0.5": {
+          "eligible": 3953,
+          "matched": 1557
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1940,
+          "matched": 1267
+        },
+        "pt_ge_1": {
+          "eligible": 1030,
+          "matched": 752
+        },
+        "eta_lt_1": {
+          "eligible": 2016,
+          "matched": 762
+        },
+        "eta_1_to_2": {
+          "eligible": 1789,
+          "matched": 973
+        },
+        "eta_ge_2": {
+          "eligible": 3118,
+          "matched": 1841
+        },
+        "displaced": {
+          "eligible": 829,
+          "matched": 176
+        },
+        "two_hits": {
+          "eligible": 240,
+          "matched": 17
+        },
+        "three_to_four_hits": {
+          "eligible": 1782,
+          "matched": 931
+        },
+        "five_plus_hits": {
+          "eligible": 4901,
+          "matched": 2628
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 729,
+          "matched": 566
+        }
+      },
+      "eligible_edges": 100448,
+      "true_edges": 96779,
+      "edge_recall": 0.9634736381013062,
+      "graph_recoverable": 5576,
+      "graph_recoverable_with_length_cap": 5576,
+      "pure_pool_particles": 3920,
+      "pure_candidates": 141052,
+      "sufficient_pure_candidates": 16405,
+      "true_seeds": 51043,
+      "region_score": 0.3967965165237983,
+      "pixel_score": 0.3967965165237983
+    },
+    {
+      "event": "event000001091",
+      "arm": "P3",
+      "region": "pixel",
+      "tracks": 9686,
+      "matched_particles": 3706,
+      "eligible_particles": 6923,
+      "efficiency": 0.5353170590784342,
+      "fake_tracks": 5980,
+      "fake_rate": 0.6173859178195333,
+      "duplicate_tracks": 2554,
+      "duplicate_rate": 0.2636795374767706,
+      "track_purity": 0.976562781075733,
+      "track_completeness": 0.7451672637789745,
+      "merge_tracks": 2241,
+      "merge_rate": 0.23136485649390873,
+      "fragmented_particles": 3995,
+      "fragmentation_rate": 0.5770619673551929,
+      "assigned_hits": 35720,
+      "unassigned_hits": 14833,
+      "unassigned_particles": 287,
+      "hit_coverage": 0.7065851680414614,
+      "assigned_noise": 973,
+      "barrel_weight": 0.64838695983,
+      "length_histogram": {
+        "2": 2582,
+        "3": 2811,
+        "4": 2049,
+        "5": 587,
+        "6": 739,
+        "7": 786,
+        "8": 132
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 3721,
+          "matched": 1765
+        },
+        "endcap_only": {
+          "eligible": 1521,
+          "matched": 587
+        },
+        "crossing": {
+          "eligible": 1681,
+          "matched": 1354
+        },
+        "pt_lt_0.5": {
+          "eligible": 3953,
+          "matched": 1670
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1940,
+          "matched": 1287
+        },
+        "pt_ge_1": {
+          "eligible": 1030,
+          "matched": 749
+        },
+        "eta_lt_1": {
+          "eligible": 2016,
+          "matched": 800
+        },
+        "eta_1_to_2": {
+          "eligible": 1789,
+          "matched": 1032
+        },
+        "eta_ge_2": {
+          "eligible": 3118,
+          "matched": 1874
+        },
+        "displaced": {
+          "eligible": 829,
+          "matched": 183
+        },
+        "two_hits": {
+          "eligible": 240,
+          "matched": 16
+        },
+        "three_to_four_hits": {
+          "eligible": 1782,
+          "matched": 968
+        },
+        "five_plus_hits": {
+          "eligible": 4901,
+          "matched": 2722
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 729,
+          "matched": 563
+        }
+      },
+      "eligible_edges": 100448,
+      "true_edges": 96779,
+      "edge_recall": 0.9634736381013062,
+      "graph_recoverable": 5576,
+      "graph_recoverable_with_length_cap": 5576,
+      "pure_pool_particles": 4090,
+      "pure_candidates": 142248,
+      "sufficient_pure_candidates": 16951,
+      "true_seeds": 51043,
+      "region_score": 0.409092074306284,
+      "pixel_score": 0.409092074306284
+    },
+    {
+      "event": "event000001091",
+      "arm": "B2",
+      "region": "barrel",
+      "tracks": 5990,
+      "matched_particles": 2199,
+      "eligible_particles": 4951,
+      "efficiency": 0.44415269642496463,
+      "fake_tracks": 3791,
+      "fake_rate": 0.6328881469115192,
+      "duplicate_tracks": 138,
+      "duplicate_rate": 0.02303839732888147,
+      "track_purity": 0.980218281036835,
+      "track_completeness": 0.8042584291561098,
+      "merge_tracks": 2910,
+      "merge_rate": 0.48580968280467446,
+      "fragmented_particles": 3012,
+      "fragmentation_rate": 0.6083619470813977,
+      "assigned_hits": 17432,
+      "unassigned_hits": 6170,
+      "unassigned_particles": 213,
+      "hit_coverage": 0.7385814761460893,
+      "assigned_noise": 1399,
+      "barrel_weight": 0.37162591581000004,
+      "length_histogram": {
+        "2": 2213,
+        "3": 2102,
+        "4": 1675
+      },
+      "strata": {
+        "barrel_only": {
+          "eligible": 4951,
+          "matched": 2199
+        },
+        "endcap_only": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "crossing": {
+          "eligible": 0,
+          "matched": 0
+        },
+        "pt_lt_0.5": {
+          "eligible": 2782,
+          "matched": 609
+        },
+        "pt_0.5_to_1": {
+          "eligible": 1392,
+          "matched": 945
+        },
+        "pt_ge_1": {
+          "eligible": 777,
+          "matched": 645
+        },
+        "eta_lt_1": {
+          "eligible": 1986,
+          "matched": 890
+        },
+        "eta_1_to_2": {
+          "eligible": 1763,
+          "matched": 991
+        },
+        "eta_ge_2": {
+          "eligible": 1202,
+          "matched": 318
+        },
+        "displaced": {
+          "eligible": 592,
+          "matched": 103
+        },
+        "two_hits": {
+          "eligible": 782,
+          "matched": 114
+        },
+        "three_to_four_hits": {
+          "eligible": 2117,
+          "matched": 1020
+        },
+        "five_plus_hits": {
+          "eligible": 2052,
+          "matched": 1065
+        },
+        "reference_pt1_eta2.5_hits3": {
+          "eligible": 675,
+          "matched": 607
+        }
+      },
+      "region_score": 0.4344640866557546,
+      "barrel_score": 0.4344640866557546
+    }
+  ],
+  "chosen": "P0",
+  "resource_failures": [],
+  "surfaces": [
+    [
+      8,
+      2,
+      32.0000163937907,
+      0.0
+    ],
+    [
+      8,
+      4,
+      72.00000386332827,
+      0.0
+    ],
+    [
+      8,
+      6,
+      115.99992911728376,
+      0.0
+    ],
+    [
+      8,
+      8,
+      171.99994394970247,
+      0.0
+    ],
+    [
+      7,
+      14,
+      139.9995455157266,
+      -600.0
+    ],
+    [
+      7,
+      12,
+      139.9995455157266,
+      -700.0
+    ],
+    [
+      7,
+      10,
+      139.9995455157266,
+      -820.0
+    ],
+    [
+      7,
+      8,
+      139.9995455157266,
+      -960.0
+    ],
+    [
+      7,
+      6,
+      139.9995455157266,
+      -1100.0
+    ],
+    [
+      7,
+      4,
+      139.9995455157266,
+      -1300.0
+    ],
+    [
+      7,
+      2,
+      139.9995455157266,
+      -1500.0
+    ],
+    [
+      9,
+      2,
+      139.9995455157266,
+      600.0
+    ],
+    [
+      9,
+      4,
+      139.9995455157266,
+      700.0
+    ],
+    [
+      9,
+      6,
+      139.9995455157266,
+      820.0
+    ],
+    [
+      9,
+      8,
+      139.9995455157266,
+      960.0
+    ],
+    [
+      9,
+      10,
+      139.9995455157266,
+      1100.0
+    ],
+    [
+      9,
+      12,
+      139.9995455157266,
+      1300.0
+    ],
+    [
+      9,
+      14,
+      139.9995455157266,
+      1500.0
+    ]
+  ],
+  "transitions": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      5,
+      1,
+      0
+    ],
+    [
+      4,
+      6,
+      1,
+      1
+    ],
+    [
+      5,
+      6,
+      1,
+      0
+    ],
+    [
+      5,
+      7,
+      1,
+      1
+    ],
+    [
+      6,
+      7,
+      1,
+      0
+    ],
+    [
+      6,
+      8,
+      1,
+      1
+    ],
+    [
+      7,
+      8,
+      1,
+      0
+    ],
+    [
+      7,
+      9,
+      1,
+      1
+    ],
+    [
+      8,
+      9,
+      1,
+      0
+    ],
+    [
+      8,
+      10,
+      1,
+      1
+    ],
+    [
+      9,
+      10,
+      1,
+      0
+    ],
+    [
+      11,
+      12,
+      1,
+      0
+    ],
+    [
+      11,
+      13,
+      1,
+      1
+    ],
+    [
+      12,
+      13,
+      1,
+      0
+    ],
+    [
+      12,
+      14,
+      1,
+      1
+    ],
+    [
+      13,
+      14,
+      1,
+      0
+    ],
+    [
+      13,
+      15,
+      1,
+      1
+    ],
+    [
+      14,
+      15,
+      1,
+      0
+    ],
+    [
+      14,
+      16,
+      1,
+      1
+    ],
+    [
+      15,
+      16,
+      1,
+      0
+    ],
+    [
+      15,
+      17,
+      1,
+      1
+    ],
+    [
+      16,
+      17,
+      1,
+      0
+    ],
+    [
+      0,
+      4,
+      2,
+      0
+    ],
+    [
+      0,
+      5,
+      2,
+      1
+    ],
+    [
+      0,
+      11,
+      2,
+      0
+    ],
+    [
+      0,
+      12,
+      2,
+      1
+    ],
+    [
+      1,
+      4,
+      2,
+      0
+    ],
+    [
+      1,
+      5,
+      2,
+      1
+    ],
+    [
+      1,
+      11,
+      2,
+      0
+    ],
+    [
+      1,
+      12,
+      2,
+      1
+    ],
+    [
+      2,
+      4,
+      2,
+      0
+    ],
+    [
+      2,
+      5,
+      2,
+      1
+    ],
+    [
+      2,
+      11,
+      2,
+      0
+    ],
+    [
+      2,
+      12,
+      2,
+      1
+    ],
+    [
+      3,
+      4,
+      2,
+      0
+    ],
+    [
+      3,
+      5,
+      2,
+      1
+    ],
+    [
+      3,
+      11,
+      2,
+      0
+    ],
+    [
+      3,
+      12,
+      2,
+      1
+    ]
+  ]
+}

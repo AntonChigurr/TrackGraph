@@ -44,3 +44,12 @@ These figures summarize experiments on simulated TrackML collisions. The Kaggle 
 - [Score and latency, efficiency and fakes (PNG)](../results/phase6/figures/quality_and_cost.png) · [SVG](../results/phase6/figures/quality_and_cost.svg)
 - [Low momentum and acceptance (PNG)](../results/phase6/figures/physics_and_acceptance.png) · [SVG](../results/phase6/figures/physics_and_acceptance.svg)
 - [Aggregate reconstructed XY and RZ profiles (PNG)](../results/phase6/figures/reconstructed_profiles.png) · [SVG](../results/phase6/figures/reconstructed_profiles.svg)
+
+## Phase 7 — Full pixel detector
+
+- [Pixel geometry (PNG)](../results/phase7/figures/pixel_geometry.png) · [SVG](../results/phase7/figures/pixel_geometry.svg)
+- [FASTRack comparison and path coverage (PNG)](../results/phase7/figures/benchmark_and_coverage.png) · [SVG](../results/phase7/figures/benchmark_and_coverage.svg)
+- [Missing-layer and cell ablations (PNG)](../results/phase7/figures/ablation.png) · [SVG](../results/phase7/figures/ablation.svg)
+- [Momentum and pseudorapidity (PNG)](../results/phase7/figures/physics_strata.png) · [SVG](../results/phase7/figures/physics_strata.svg)
+- [Aggregate truth and reconstructed crossing profiles (PNG)](../results/phase7/figures/crossing_trajectories.png) · [SVG](../results/phase7/figures/crossing_trajectories.svg)
+- [Runtime, memory and quality (PNG)](../results/phase7/figures/resources_and_quality.png) · [SVG](../results/phase7/figures/resources_and_quality.svg)

@@ -1,5 +1,9 @@
 # Targeted literature review
 
+Phase 7 follows the four barrel and fourteen endcap surface scope studied by DeZoort et al. Their barrel intersection condition is a precedent for geometry-aware transition pruning. Elabd et al. examine the effect of candidate graph cuts and graph size on hardware performance. ACTS propagates tracks through material and supports track finding with missing measurements. That model is more expressive than a direct skip edge. The TrackML participant guide documents local pitch and orientation for cluster features. [DeZoort et al.](https://link.springer.com/article/10.1007/s41781-021-00073-z) · [Elabd et al.](https://doi.org/10.3389/fdata.2022.828666) · [ACTS](https://acts.readthedocs.io/en/latest/tracking.html) · [TrackML schema](https://github.com/LAL/trackml-library)
+
+[Phase 7 FASTrack analysis](docs/PHASE7_COMPETITOR_BENCHMARK.md) records the upstream mask/reconstruction passes and output-label convention. [Amrouche et al.](https://link.springer.com/article/10.1007/s41781-023-00094-w)
+
 [Phase 6 mechanism comparison](docs/PHASE6_SEED_RECOVERY.md) covers ACTS seeding and CKF, learned seed classification, Exa.TrkX, GNN4ITk Walkthrough, Mikado, FASTrack and iterative CMS reconstruction.
 
 [Phase 5 literature and novelty matrix](docs/PHASE5_LITERATURE_AND_NOVELTY.md) compares uncertainty-aware branching, allocated search, resource-efficient tracking and structured learning.

@@ -1,0 +1,17 @@
+{
+  "event": "event000001071",
+  "hits": 1710,
+  "indexed": {
+    "edges": 2450,
+    "examined": 3260,
+    "native_ms": 14.8605,
+    "graph_ms": 45.16330000478774
+  },
+  "brute": {
+    "edges": 2450,
+    "examined": 388075,
+    "native_ms": 20.4716,
+    "graph_ms": 68.84689998696558
+  },
+  "identical": true
+}

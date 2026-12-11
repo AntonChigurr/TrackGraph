@@ -1,0 +1,37 @@
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase7 replay
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001064-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\replay\event000001064\tmpyq94ziix\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001011-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\replay\event000001011\tmpt56cs74v\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase7 fit
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase7 fit
+Frozen before Phase 7 evaluation: P0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase7 evaluate
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001064-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\replay\event000001064\tmp9bned1ch\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001011-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\replay\event000001011\tmpyrlfq5cg\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001076-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\evaluation\event000001076\B2\tmplh37xa_z\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001076 complete: 4 pixel arms
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001052-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\evaluation\event000001052\B2\tmppzetx5xt\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001052 complete: 4 pixel arms
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001069-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\evaluation\event000001069\B2\tmp4fiu7utm\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001069 complete: 4 pixel arms
+build\phase2-native\Release\trackgraph_phase1.exe build\phase7\data\event000001091-hits.csv data\processed\detectors.csv C:\Research\TrackGraph\build\phase7\evaluation\event000001091\B2\tmp7x59brta\graph indexed 0 5000000 0 8 0.0022 650 0.0022 600 0.002 550 -> 0
+event000001091 complete: 4 pixel arms
+event000001076 FASTrack barrel first: 0
+event000001076 FASTrack barrel repeat: 0
+event000001076 FASTrack pixel first: 0
+event000001076 FASTrack pixel repeat: 0
+event000001052 FASTrack barrel first: 0
+event000001052 FASTrack barrel repeat: 0
+event000001052 FASTrack pixel first: 0
+event000001052 FASTrack pixel repeat: 0
+event000001069 FASTrack barrel first: 0
+event000001069 FASTrack barrel repeat: 0
+event000001069 FASTrack pixel first: 0
+event000001069 FASTrack pixel repeat: 0
+event000001091 FASTrack barrel first: 0
+event000001091 FASTrack barrel repeat: 0
+event000001091 FASTrack pixel first: 0
+event000001091 FASTrack pixel repeat: 0
+Before freeze: the exposed feasibility graph reached the 6500000-edge cap. The documented coordinate windows were narrowed before training and access to fresh events.
+FASTRack used the Phase 6 binaries, remapped cell and hit identifiers, and one OpenMP thread. All eight region-event inputs reproduced raw assignment hashes on immediate repeat. The upstream dummy track was decoded as unassigned during independent scoring.
+CTests Debug and Release 6/6 each. ML Python 41/41. Base Python 27 passed and 14 ML-dependent tests skipped. Indexed and brute matched all 2450 sampled real edges.
+Verified 20 assignments, 12 PNG/SVG figures, all result hashes and gallery links.

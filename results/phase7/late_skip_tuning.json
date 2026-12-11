@@ -1,0 +1,190 @@
+[
+  {
+    "event": "event000001080",
+    "policy": "late-skip",
+    "wall_ms": 8593.851700017694,
+    "additional_candidates": 0,
+    "tracks": 13035,
+    "matched_particles": 4624,
+    "eligible_particles": 8762,
+    "efficiency": 0.527733394202237,
+    "fake_tracks": 8411,
+    "fake_rate": 0.6452627541235136,
+    "duplicate_tracks": 3710,
+    "duplicate_rate": 0.28461833525124663,
+    "track_purity": 0.9719728332509473,
+    "track_completeness": 0.7532981232051301,
+    "merge_tracks": 3445,
+    "merge_rate": 0.2642884541618719,
+    "fragmented_particles": 5633,
+    "fragmentation_rate": 0.6428897511983566,
+    "assigned_hits": 47759,
+    "unassigned_hits": 15046,
+    "unassigned_particles": 291,
+    "hit_coverage": 0.760433086537696,
+    "assigned_noise": 1256,
+    "barrel_score": 0.41874208021084763,
+    "barrel_weight": 0.65214045957,
+    "length_histogram": {
+      "2": 4100,
+      "3": 2865,
+      "4": 3262,
+      "5": 659,
+      "6": 666,
+      "7": 1239,
+      "8": 244
+    },
+    "strata": {
+      "barrel_only": {
+        "eligible": 4783,
+        "matched": 2208
+      },
+      "endcap_only": {
+        "eligible": 1912,
+        "matched": 815
+      },
+      "crossing": {
+        "eligible": 2067,
+        "matched": 1601
+      },
+      "pt_lt_0.5": {
+        "eligible": 4843,
+        "matched": 1924
+      },
+      "pt_0.5_to_1": {
+        "eligible": 2568,
+        "matched": 1690
+      },
+      "pt_ge_1": {
+        "eligible": 1351,
+        "matched": 1010
+      },
+      "eta_lt_1": {
+        "eligible": 2575,
+        "matched": 968
+      },
+      "eta_1_to_2": {
+        "eligible": 2304,
+        "matched": 1306
+      },
+      "eta_ge_2": {
+        "eligible": 3883,
+        "matched": 2350
+      },
+      "displaced": {
+        "eligible": 1106,
+        "matched": 228
+      },
+      "two_hits": {
+        "eligible": 305,
+        "matched": 18
+      },
+      "three_to_four_hits": {
+        "eligible": 2290,
+        "matched": 1129
+      },
+      "five_plus_hits": {
+        "eligible": 6167,
+        "matched": 3477
+      },
+      "reference_pt1_eta2.5_hits3": {
+        "eligible": 910,
+        "matched": 733
+      }
+    }
+  },
+  {
+    "event": "event000001062",
+    "policy": "late-skip",
+    "wall_ms": 4411.218799999915,
+    "additional_candidates": 2,
+    "tracks": 7673,
+    "matched_particles": 3039,
+    "eligible_particles": 5061,
+    "efficiency": 0.6004742145820984,
+    "fake_tracks": 4634,
+    "fake_rate": 0.6039358790564316,
+    "duplicate_tracks": 2315,
+    "duplicate_rate": 0.30170728528606805,
+    "track_purity": 0.974683871574296,
+    "track_completeness": 0.7593598177260567,
+    "merge_tracks": 1434,
+    "merge_rate": 0.1868890916199661,
+    "fragmented_particles": 2904,
+    "fragmentation_rate": 0.5737996443390634,
+    "assigned_hits": 28525,
+    "unassigned_hits": 9805,
+    "unassigned_particles": 197,
+    "hit_coverage": 0.7441951474041221,
+    "assigned_noise": 1018,
+    "barrel_score": 0.46052712361273074,
+    "barrel_weight": 0.65704722125,
+    "length_histogram": {
+      "2": 2316,
+      "3": 1652,
+      "4": 1964,
+      "5": 429,
+      "6": 373,
+      "7": 814,
+      "8": 125
+    },
+    "strata": {
+      "barrel_only": {
+        "eligible": 2694,
+        "matched": 1524
+      },
+      "endcap_only": {
+        "eligible": 1218,
+        "matched": 556
+      },
+      "crossing": {
+        "eligible": 1149,
+        "matched": 959
+      },
+      "pt_lt_0.5": {
+        "eligible": 2922,
+        "matched": 1487
+      },
+      "pt_0.5_to_1": {
+        "eligible": 1446,
+        "matched": 998
+      },
+      "pt_ge_1": {
+        "eligible": 693,
+        "matched": 554
+      },
+      "eta_lt_1": {
+        "eligible": 1447,
+        "matched": 703
+      },
+      "eta_1_to_2": {
+        "eligible": 1347,
+        "matched": 877
+      },
+      "eta_ge_2": {
+        "eligible": 2267,
+        "matched": 1459
+      },
+      "displaced": {
+        "eligible": 675,
+        "matched": 158
+      },
+      "two_hits": {
+        "eligible": 186,
+        "matched": 15
+      },
+      "three_to_four_hits": {
+        "eligible": 1276,
+        "matched": 785
+      },
+      "five_plus_hits": {
+        "eligible": 3599,
+        "matched": 2239
+      },
+      "reference_pt1_eta2.5_hits3": {
+        "eligible": 453,
+        "matched": 402
+      }
+    }
+  }
+]

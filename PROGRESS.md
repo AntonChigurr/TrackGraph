@@ -12,3 +12,5 @@
 2026-12-11. Phase 5 completed eight fresh paired events. Full BCPAL fell 0.00312 below fixed M2. Halving extension quotas reduced generated work and narrowly missed the CPU latency criterion. The seed lookahead improved M2 by 0.02146 at higher contextual work. [Experiment](docs/PHASE5_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE5_RESEARCH_DECISION.md)
 
 2026-12-11. Phase 6 confirmed seed lookahead on four fresh development events. Geometric seed confirmation with fixed M2 passed the reduced-cost criterion against the accepted lookahead. Exact context caching missed its full-runtime gate. FASTrack ran locally with full and restricted inputs. [Experiment](docs/PHASE6_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE6_RESEARCH_DECISION.md)
+
+2026-12-11. Phase 7 completed full-pixel reconstruction and paired FASTrack runs in two regions on four fresh events. Adjacent-only P0 won tuning. The larger skip graph improved the graph oracle while lowering final score. FASTrack retained a substantial advantage. [Experiment](docs/PHASE7_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE7_RESEARCH_DECISION.md)
