@@ -60,3 +60,10 @@ These figures summarize experiments on simulated TrackML collisions. The Kaggle 
 - [Fake-rate trade-off and physics strata (PNG)](../results/phase8/figures/tradeoffs_and_strata.png) · [SVG](../results/phase8/figures/tradeoffs_and_strata.svg)
 - [Runtime, memory and loss stages (PNG)](../results/phase8/figures/runtime_and_failure_stages.png) · [SVG](../results/phase8/figures/runtime_and_failure_stages.svg)
 - [Endcap track profiles and prediction residuals (PNG)](../results/phase8/figures/endcap_profiles_and_residuals.png) · [SVG](../results/phase8/figures/endcap_profiles_and_residuals.svg)
+
+## Phase 9 — Hybrid recovery
+
+- [Standalone overlap and residual-path opportunity (PNG)](../results/phase9/figures/overlap_and_residual.png) · [SVG](../results/phase9/figures/overlap_and_residual.svg)
+- [Threshold trade-offs and additional true/false tracks (PNG)](../results/phase9/figures/acceptance_tradeoffs.png) · [SVG](../results/phase9/figures/acceptance_tradeoffs.svg)
+- [Physics strata and repeated wall time (PNG)](../results/phase9/figures/physics_and_runtime.png) · [SVG](../results/phase9/figures/physics_and_runtime.svg)
+- [Aggregate recovered trajectory profiles (PNG)](../results/phase9/figures/recovered_profiles.png) · [SVG](../results/phase9/figures/recovered_profiles.svg)

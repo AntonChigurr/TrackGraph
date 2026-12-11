@@ -24,6 +24,8 @@ Phase 7 reconstructs tracks in pixel volumes 7–9 and runs region-matched FASTr
 
 Phase 8 narrows the FASTrack gap with full-prefix physical compatibility, a bounded beam and an equivalent native selector. [Phase 8 experiment](docs/PHASE8_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE8_RESEARCH_DECISION.md)
 
+Phase 9 closes exploratory work. Append-only residual tracking recovered additional particles from FASTrack's unassigned hits on exposed events. No tested operating point passed both the score and fake-rate gates, so two unused development events remain sealed. [Final experiment](docs/PHASE9_EXPERIMENT_REPORT.md) · [Final research decision](docs/PHASE9_RESEARCH_DECISION.md)
+
 ![Phase 5 paired reconstruction quality across measured candidate budgets](results/phase5/figures/recovery_budget.png)
 
 ![Phase 4 continuation rank and recall across budgets](results/phase4/figures/continuation_ranks.png)

@@ -16,3 +16,5 @@
 2026-12-11. Phase 7 completed full-pixel reconstruction and paired FASTrack runs in two regions on four fresh events. Adjacent-only P0 won tuning. The larger skip graph improved the graph oracle while lowering final score. FASTrack retained a substantial advantage. [Experiment](docs/PHASE7_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE7_RESEARCH_DECISION.md)
 
 2026-12-11. Phase 8 completed two fresh paired pixel events. The selected width-two arm improved pixel score by 0.02109 while reducing wall time. The predeclared score target was missed. Both fragment controls produced zero joins. [Experiment](docs/PHASE8_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE8_RESEARCH_DECISION.md)
+
+2026-12-11. Phase 9 confirmed residual complementarity on exposed events. The joint score and fake-rate tuning gate failed, preserving two unexposed development events. The final research decision recommends project finalization. [Experiment](docs/PHASE9_EXPERIMENT_REPORT.md) · [Decision](docs/PHASE9_RESEARCH_DECISION.md)

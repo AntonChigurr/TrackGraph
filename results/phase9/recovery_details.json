@@ -1,0 +1,142 @@
+[
+  {
+    "event": "event000001012",
+    "arm": "H0",
+    "from_tg_only": 0,
+    "from_neither": 0,
+    "recovered_high_pt": 0
+  },
+  {
+    "event": "event000001012",
+    "arm": "H1",
+    "from_tg_only": 625,
+    "from_neither": 228,
+    "recovered_high_pt": 87
+  },
+  {
+    "event": "event000001012",
+    "arm": "H2-L3",
+    "from_tg_only": 607,
+    "from_neither": 216,
+    "recovered_high_pt": 84
+  },
+  {
+    "event": "event000001012",
+    "arm": "H2-L4",
+    "from_tg_only": 497,
+    "from_neither": 147,
+    "recovered_high_pt": 66
+  },
+  {
+    "event": "event000001012",
+    "arm": "H2-L5",
+    "from_tg_only": 18,
+    "from_neither": 4,
+    "recovered_high_pt": 7
+  },
+  {
+    "event": "event000001012",
+    "arm": "H3-Q0.35",
+    "from_tg_only": 572,
+    "from_neither": 182,
+    "recovered_high_pt": 81
+  },
+  {
+    "event": "event000001012",
+    "arm": "H3-Q0.6",
+    "from_tg_only": 590,
+    "from_neither": 206,
+    "recovered_high_pt": 80
+  },
+  {
+    "event": "event000001012",
+    "arm": "H3-Q0.9",
+    "from_tg_only": 596,
+    "from_neither": 207,
+    "recovered_high_pt": 81
+  },
+  {
+    "event": "event000001012",
+    "arm": "H3-Q1.25",
+    "from_tg_only": 599,
+    "from_neither": 213,
+    "recovered_high_pt": 82
+  },
+  {
+    "event": "event000001012",
+    "arm": "H4",
+    "from_tg_only": 590,
+    "from_neither": 176,
+    "recovered_high_pt": 86
+  },
+  {
+    "event": "event000001055",
+    "arm": "H0",
+    "from_tg_only": 0,
+    "from_neither": 0,
+    "recovered_high_pt": 0
+  },
+  {
+    "event": "event000001055",
+    "arm": "H1",
+    "from_tg_only": 646,
+    "from_neither": 236,
+    "recovered_high_pt": 87
+  },
+  {
+    "event": "event000001055",
+    "arm": "H2-L3",
+    "from_tg_only": 630,
+    "from_neither": 225,
+    "recovered_high_pt": 82
+  },
+  {
+    "event": "event000001055",
+    "arm": "H2-L4",
+    "from_tg_only": 469,
+    "from_neither": 161,
+    "recovered_high_pt": 52
+  },
+  {
+    "event": "event000001055",
+    "arm": "H2-L5",
+    "from_tg_only": 12,
+    "from_neither": 6,
+    "recovered_high_pt": 2
+  },
+  {
+    "event": "event000001055",
+    "arm": "H3-Q0.35",
+    "from_tg_only": 591,
+    "from_neither": 207,
+    "recovered_high_pt": 81
+  },
+  {
+    "event": "event000001055",
+    "arm": "H3-Q0.6",
+    "from_tg_only": 621,
+    "from_neither": 215,
+    "recovered_high_pt": 80
+  },
+  {
+    "event": "event000001055",
+    "arm": "H3-Q0.9",
+    "from_tg_only": 620,
+    "from_neither": 223,
+    "recovered_high_pt": 82
+  },
+  {
+    "event": "event000001055",
+    "arm": "H3-Q1.25",
+    "from_tg_only": 623,
+    "from_neither": 220,
+    "recovered_high_pt": 83
+  },
+  {
+    "event": "event000001055",
+    "arm": "H4",
+    "from_tg_only": 612,
+    "from_neither": 183,
+    "recovered_high_pt": 88
+  }
+]

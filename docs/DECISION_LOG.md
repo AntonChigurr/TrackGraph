@@ -1,5 +1,7 @@
 # Decision log
 
+- Phase 9 passes the structural residual gate and fails the executable joint tuning gate. Preserve two fresh development events and close exploratory work with the engineering benchmark recommendation.
+
 - Phase 8 keeps the Phase 7 graph fixed and selects width two on two exposed tuning events. Preserve the zero-stitch and hard-exclusion P4 outcomes. Smaller two-hit penalties are exposed-only sensitivity results.
 
 - Phase 7 freezes pixel volumes 7–9, four fresh evaluation events, and matching on the selected detector region. Keep P0 as chosen on tuning and preserve the negative skip and cell feature findings. Decode FASTrack's documented unassigned sentinel before computing fragmentation and coverage.
