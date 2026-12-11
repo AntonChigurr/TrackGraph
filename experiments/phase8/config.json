@@ -1,0 +1,19 @@
+{
+ "fit_source":"Phase 7 frozen P0",
+ "replay":["event000001076","event000001052"],
+ "tune":["event000001080","event000001062"],
+ "exploratory":["event000001069","event000001091"],
+ "evaluation":["event000001012","event000001055"],
+ "reserve":["event000001047","event000001096"],
+ "seed":194713,
+ "time_limit_seconds":150,
+ "max_candidates":500000,
+ "max_contexts":3000000,
+ "max_stitch_pairs":50000,
+ "stitch_neighbors":8,
+ "stitch_distance_mm":65,
+ "stitch_residual":2.2,
+ "score_gain":0.025,
+ "runtime_ratio":1.5,
+ "max_fake_increase":0.01
+}

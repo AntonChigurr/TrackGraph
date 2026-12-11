@@ -18,6 +18,8 @@ add_executable(trackgraph_phase2 cpp/apps/phase2.cpp)
 target_link_libraries(trackgraph_phase2 PRIVATE trackgraph_tracks)
 include(CTest)
 add_executable(trackgraph_pixel cpp/apps/pixel_graph.cpp)
+add_executable(trackgraph_pixel_select cpp/apps/pixel_select.cpp)
+target_link_libraries(trackgraph_pixel_select PRIVATE trackgraph_core)
 target_link_libraries(trackgraph_pixel PRIVATE trackgraph_core)
 if(BUILD_TESTING)
     add_test(NAME pixel_graph COMMAND "${CMAKE_COMMAND}" "-DPIXEL=$<TARGET_FILE:trackgraph_pixel>"

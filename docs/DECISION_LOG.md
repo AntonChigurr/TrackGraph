@@ -1,5 +1,7 @@
 # Decision log
 
+- Phase 8 keeps the Phase 7 graph fixed and selects width two on two exposed tuning events. Preserve the zero-stitch and hard-exclusion P4 outcomes. Smaller two-hit penalties are exposed-only sensitivity results.
+
 - Phase 7 freezes pixel volumes 7–9, four fresh evaluation events, and matching on the selected detector region. Keep P0 as chosen on tuning and preserve the negative skip and cell feature findings. Decode FASTrack's documented unassigned sentinel before computing fragmentation and coverage.
 
 - Phase 6 freezes four fresh development events. Compare original lookahead and geometry-only seed confirmation with held-fixed M2 continuation, and report exact cache equivalence separately from runtime benefit.

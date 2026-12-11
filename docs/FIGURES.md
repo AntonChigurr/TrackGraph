@@ -53,3 +53,10 @@ These figures summarize experiments on simulated TrackML collisions. The Kaggle 
 - [Momentum and pseudorapidity (PNG)](../results/phase7/figures/physics_strata.png) · [SVG](../results/phase7/figures/physics_strata.svg)
 - [Aggregate truth and reconstructed crossing profiles (PNG)](../results/phase7/figures/crossing_trajectories.png) · [SVG](../results/phase7/figures/crossing_trajectories.svg)
 - [Runtime, memory and quality (PNG)](../results/phase7/figures/resources_and_quality.png) · [SVG](../results/phase7/figures/resources_and_quality.svg)
+
+## Phase 8 — Full-prefix track following
+
+- [Pixel score, efficiency and fragmentation (PNG)](../results/phase8/figures/score_efficiency_fragmentation.png) · [SVG](../results/phase8/figures/score_efficiency_fragmentation.svg)
+- [Fake-rate trade-off and physics strata (PNG)](../results/phase8/figures/tradeoffs_and_strata.png) · [SVG](../results/phase8/figures/tradeoffs_and_strata.svg)
+- [Runtime, memory and loss stages (PNG)](../results/phase8/figures/runtime_and_failure_stages.png) · [SVG](../results/phase8/figures/runtime_and_failure_stages.svg)
+- [Endcap track profiles and prediction residuals (PNG)](../results/phase8/figures/endcap_profiles_and_residuals.png) · [SVG](../results/phase8/figures/endcap_profiles_and_residuals.svg)

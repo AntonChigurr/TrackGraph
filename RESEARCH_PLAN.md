@@ -17,3 +17,5 @@ Phase 5 evaluates learned marginal-recovery surrogates, empirical residual norma
 Phase 6 confirms seed recovery on four further development events and reserves eight for detector expansion. Prepare a full-pixel transition map, with missing-layer and barrel-to-endcap tests, before expanding the evaluated detector scope.
 
 Phase 7 completes the pixel region and benchmarks region-identical hit populations. Preserve four unused development events. Further work requires approval and should prioritize endcap extension, full-prefix consistency and clone suppression with the frozen FASTrack controls.
+
+Phase 8 keeps the pixel scope and confirms the full-prefix beam on two further events. Two development IDs remain reserved. Further work requires approval and should prioritize detector-aware endcap propagation and a fragment proposal stage that predicts across disk spacing.

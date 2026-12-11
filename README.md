@@ -22,6 +22,8 @@ Phase 6 confirms seed recovery, isolates context caching and multi-pass selectio
 
 Phase 7 reconstructs tracks in pixel volumes 7–9 and runs region-matched FASTrack comparisons. TrackGraph reaches 0.42915 pixel score against 0.77850 for FASTrack on four internal development events. [Phase 7 experiment](docs/PHASE7_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE7_RESEARCH_DECISION.md)
 
+Phase 8 narrows the FASTrack gap with full-prefix physical compatibility, a bounded beam and an equivalent native selector. [Phase 8 experiment](docs/PHASE8_EXPERIMENT_REPORT.md) · [Research decision](docs/PHASE8_RESEARCH_DECISION.md)
+
 ![Phase 5 paired reconstruction quality across measured candidate budgets](results/phase5/figures/recovery_budget.png)
 
 ![Phase 4 continuation rank and recall across budgets](results/phase4/figures/continuation_ranks.png)

@@ -1,0 +1,7 @@
+# Track following and budgets
+
+P0 replays Phase 7. P1 preserves the adjacency graph and seed candidates, reranks extensions with a complete-prefix residual beyond three hits, and keeps one continuation. P2 and the beam-three control retain up to two or three alternatives per root at each depth, followed by a global survivor cap equal to the initial seed count. Score ordering and original index breaks resolve ties deterministically. Higher width can retain alternatives rejected by one-continuation search, while the global survivor cap may also prune weaker roots. The comparison charges measured requests and candidates.
+
+A hard ceiling of 500,000 paths and three million requested contexts prevents unbounded search. Candidate rows are at most ten int32 hit indices and unused positions are sentinel values. The event is statically acyclic by the verified surface planner. No truth coordinates, labels or identities enter the scoring functions. A one-skipped-surface proposal is considered only as a separate fragment join in this phase, keeping the base following graph identical to P0.
+
+A separate C++20 greedy selector consumes the ordered candidate matrix and float64 utilities, sorts by stable descending score, and enforces one accepted track per hit. An independent check compares the selection bitmask to the original Python routine on real candidate pools. File transfer and child-process overhead enter the reported selection time. [Frozen protocol](../experiments/phase8/protocol.md)

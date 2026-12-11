@@ -1,0 +1,9 @@
+# Candidate and fake-track suppression
+
+P4 collapses exact duplicate ordered path rows, keeps each path at its maximum utility, and preserves earliest order for equal scores. It rewards lengths above three and subtracts 0.20 for two-hit candidates. The score audit found that this frozen penalty effectively disables all two-hit tracks. Their pre-adjustment utility is bounded by 0.8 − 0.65 = 0.15. This is an acceptance failure and the frozen P4 results are retained as a diagnostic. Exposed-only sensitivity uses smaller penalties of 0.05 and 0.08, which leave positive utility possible. A shorter prefix is not removed merely because one longer child exists, since they can have different conflict patterns.
+
+Historical duplicate rate counts additional reconstructed tracks that have the same strict track-majority particle, even when they do not contain a majority of that particle's hits. Valid outputs have no duplicate hit assignments. For a fixed particle with H selected hits, two disjoint tracks each containing strictly more than H/2 would contain strictly more than H hits in their union, which is impossible. Fragmentation instead counts eligible particles represented in at least two assigned tracks, including tracks with mixed hits. Neither definition was changed.
+
+For the selected high-pT truth population, report efficiency with its explicit truth denominator, and inclusive fake rate for all reconstructed tracks. An unmatched track has no assigned truth pT. No truth-conditioned fake rate is constructed for this stratum.
+
+In the exposed-only comparison with identical bonus and candidate pool, the 0.08 penalty retained 1,277 and 731 two-hit tracks. Fake rate decreased by 4.81 and 4.59 percentage points relative to the zero-penalty controls, with corresponding score changes of −0.00071 and −0.00036. These measurements preserve the inclusive eligible-particle denominator. [Sensitivity results](../results/phase8/sensitivity.json)

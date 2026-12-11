@@ -1,0 +1,113 @@
+{
+  "events": [
+    "event000001012",
+    "event000001055"
+  ],
+  "hashes": {
+    "experiments\\phase8\\config.json": "f7c33dd39d95acbbf505e2f2346ed5c2d710740f24c554c7c984345f05083dd2",
+    "experiments\\phase8\\protocol.md": "8bbbc87eaeea2534925eeb1895530933789183b6197ccd7865acaa4a86b5f048",
+    "build\\phase2-tests\\Release\\trackgraph_pixel.exe": "cf481fcb5bd43748e8b3d2e64b0ddbccc7d88f9a5be03644076c9f0b712d8227",
+    "build\\phase2-tests\\Release\\trackgraph_pixel_select.exe": "9e286aed2e145d4930d039eb871702f965bfcf1861b9df516257999fb330c1ba",
+    "data\\metadata\\split.json": "6a7c99982815f5ae8d10e563b4834f738d7a4fb92799b067a574f85f58337f4b",
+    "data\\processed\\detectors.csv": "e01684d65c088794618b916655f989dae6f099de4ecc7a462987e97b4037639a",
+    "build\\phase7\\frozen.json": "9d066e14145dfb8e766738bd01db258a0355b3c68529e2f895cd2facb9287b9f",
+    "C:\\Research\\TrackGraph\\python\\trackgraph\\phase8.py": "ee1d02ad66da4dfe55bcfc06f7284c747bf86a9415d55952af1d5914b8a9ce2a",
+    "C:\\Research\\TrackGraph\\python\\trackgraph\\phase8_core.py": "6404c5a26600ec6b1466104197ab73eb0ef58f877f537763280d05e3e3f9a4cc"
+  },
+  "state_sha256": "93843ac642c6f62b8869fe16ae5802d189e2a0a7226b644df29f4dda2b11e22e",
+  "assignments": [
+    {
+      "event": "event000001012",
+      "arm": "P0",
+      "sha256": "c0f105709082bf76f431d50cc87b1146cff8872553633895276328c685495480"
+    },
+    {
+      "event": "event000001012",
+      "arm": "P1",
+      "sha256": "5f2f27fb92304167d48f7ee6b62c5f9ee23548b99c66153ec00205d1834fb66e"
+    },
+    {
+      "event": "event000001012",
+      "arm": "P2",
+      "sha256": "e6100109eacf1db65b72ba461e31e048773d8f503f11bf3e4c31a533af839a16"
+    },
+    {
+      "event": "event000001012",
+      "arm": "beam3",
+      "sha256": "312f734ed547229c01bbe61669d4ac3e4dd0c46b95dc44f1d2646b6d80cb9cb9"
+    },
+    {
+      "event": "event000001012",
+      "arm": "P3",
+      "sha256": "e6100109eacf1db65b72ba461e31e048773d8f503f11bf3e4c31a533af839a16"
+    },
+    {
+      "event": "event000001012",
+      "arm": "completion",
+      "sha256": "e6100109eacf1db65b72ba461e31e048773d8f503f11bf3e4c31a533af839a16"
+    },
+    {
+      "event": "event000001012",
+      "arm": "P4",
+      "sha256": "3882b134fa02fb64f8d286aae228e1225f1dec29cfb608d9320deebe58473065"
+    },
+    {
+      "event": "event000001055",
+      "arm": "P0",
+      "sha256": "3d81fc03134899e6176c53e3cdcf7e171fcaee66c51683fe1de1d3180a0fed27"
+    },
+    {
+      "event": "event000001055",
+      "arm": "P1",
+      "sha256": "cea4a1e72bed0cc409a448000e9254b0120036bd007bfeeaaa3e02a6c2d89cf1"
+    },
+    {
+      "event": "event000001055",
+      "arm": "P2",
+      "sha256": "0e179f7185b834e00edde3b894adf816e23a4683d618b3c5c41e991b6e2c0518"
+    },
+    {
+      "event": "event000001055",
+      "arm": "beam3",
+      "sha256": "73b998ac476ec3c69e8145a235fb6892e8a1b99a4a163820ac2e90edd3aecee1"
+    },
+    {
+      "event": "event000001055",
+      "arm": "P3",
+      "sha256": "0e179f7185b834e00edde3b894adf816e23a4683d618b3c5c41e991b6e2c0518"
+    },
+    {
+      "event": "event000001055",
+      "arm": "completion",
+      "sha256": "0e179f7185b834e00edde3b894adf816e23a4683d618b3c5c41e991b6e2c0518"
+    },
+    {
+      "event": "event000001055",
+      "arm": "P4",
+      "sha256": "fbd5d15f8f0b500bd5f80e08fe52ee8c4cf6917136be1086594b87339bcdf181"
+    }
+  ],
+  "figures": {
+    "endcap_profiles_and_residuals.png": "2bfc82e712aabe39740e52dc29a8d709212908b5f8205899dd2e179f90c67891",
+    "endcap_profiles_and_residuals.svg": "347ddd89e7adc812ea0dd79505207664d49cef11af7260c44a7b60ac721dd38b",
+    "runtime_and_failure_stages.png": "dffd133021932cc0ccca72b3c7e7ed9af3a238ca67072c7f4ad877f922b3278c",
+    "runtime_and_failure_stages.svg": "f508dfb32fdbc9fac1bcdccf0b0c04e1da10a9cd7d7b7d377f28b2a88f1d8851",
+    "score_efficiency_fragmentation.png": "20b8974385b6c71126be13c6e2b08ed7f5f722b832bfdceddce4825c039c0621",
+    "score_efficiency_fragmentation.svg": "c06cb1367abb3d209c7d53ef3321ad5948f0e140045d62b351a8e364437e4761",
+    "tradeoffs_and_strata.png": "ff4748c64e518584c732b8775ee97c08bb79151b264cc3344d43dc9524b7733d",
+    "tradeoffs_and_strata.svg": "8535295b78b91758e343d51dcbb519f43f413b94fe0e1c842d9f4a95264eb4a5"
+  },
+  "result_files": {
+    "benchmark_metrics.csv": "07216d521a0934f633953c863a0fc6343506c2cc242e955f084c8c089469c83e",
+    "competitor.json": "53ad2336f4a95d2f617b96c2b5d24faa3891ec95f822c899620da048923c8e9c",
+    "competitor_benchmark.csv": "d30a9c962a07a966a0d7f19bb38027c2d78d11008d6df43a56ace5cf13ca1357",
+    "competitor_metrics.csv": "4b20cf72efff730988221c7b4e1b1ace01d51d9106256e10edbe8aeeda16893b",
+    "event_metrics.csv": "d374f72f37357ae80e92842f52e8c688cb5abaeda9bab5719e6cbf8cbcafe22a",
+    "failure_diagnostics.json": "bfdcb8bc2153a01f467ca3876d94161974758f971fc19f85d5cb4ad3ac6bf14d",
+    "metrics.json": "d691b13763f78363429bcf84864700e2650d8fcdd86858824f0c296f2d73fbdf",
+    "replay.json": "7304b1d97587bd84e992c4afb2bec84fde79c50d7b6b44462e682ab3bdd19589",
+    "sensitivity.json": "dd9418a465d230ebf08d21e66572bc5b626e2015dde9c2036171ba31d247802d",
+    "summary.json": "5ab64d5b9d223fd2373b5cc35a8bc66cb866e40dfd0556cb01119d3d4917bf83",
+    "tuning.json": "f697ebdfffc5aadd7a2b89cdc98b26c96e7e0085681162c9c8c9873c46793024"
+  }
+}

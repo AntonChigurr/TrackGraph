@@ -1,0 +1,23 @@
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase8 tune
+tune event000001080: 7 complete
+tune event000001062: 7 complete
+Frozen before confirmation: P2
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase8 evaluate
+exploratory event000001069: 3 complete
+exploratory event000001091: 3 complete
+evaluation event000001012: 7 complete
+evaluation event000001055: 7 complete
+event000001012 FASTrack barrel first: 0
+event000001012 FASTrack barrel repeat: 0
+event000001012 FASTrack pixel first: 0
+event000001012 FASTrack pixel repeat: 0
+event000001055 FASTrack barrel first: 0
+event000001055 FASTrack barrel repeat: 0
+event000001055 FASTrack pixel first: 0
+event000001055 FASTrack pixel repeat: 0
+C:\Research\TrackGraph\.venv-ml\Scripts\python.exe -m trackgraph.phase8 standalone --event event000001012 --arm P2
+{"load_ms": 37.56050000083633, "cells_ms": 0.0, "edges": 937670, "examined": 1416060, "native_ms": 197.612, "graph_ms": 396.76020000479184, "contexts": 1830007, "seed_count": 96560, "pruned_branches": 83209, "seed_ms": 410.23159999167547, "prefix_fit_ms": 519.2867999721784, "edge_score_ms": 186.92429998191074, "following_ms": 1801.2364000023808, "selection_ms": 88.65659998264164, "stitch_and_dedup_ms": 0.010100018698722124, "stitch_proposals": 0, "deduplicated": 0, "candidates": 350526, "serialize_ms": 18.49360001506284, "wall_ms": 2540.4547000071034, "python_peak_bytes": 660647936, "sha256": "e6100109eacf1db65b72ba461e31e048773d8f503f11bf3e4c31a533af839a16"}
+Initial native build required an explicit string header; Release and Debug then built.
+Audit: P4 frozen 0.20 exceeds the maximum two-hit utility of 0.15. Preserve the exclusion diagnostic. Smaller penalties were evaluated only on prior exposed tuning events.
+CTest Debug and Release 6/6 each. ML tests 44/44. Base Python 28 passed, 16 ML-dependent skips.
+Verified 14 evaluation assignment hashes, eight figures, all compact result hashes and gallery links.
