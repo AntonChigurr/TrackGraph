@@ -1,4 +1,47 @@
-# Reproduction
+# Reproducibility
+
+## Release verification and data boundaries
+
+The final release starts from verified local and remote Phase 9 commit `ed955e81a5cab99a17481191ebf4139a58e921d7`. The release audit ran six CTest cases in each of Debug and Release, 47 Python tests with PyTorch, and the base environment suite with 29 passes and 18 optional-ML skips. Figure and result verification read existing published artifacts. The release replay ran only the already exposed event event000001012, without opening truth or performing model selection. Both the native FASTrack output and the H2-L5 assignment matched recorded digests.
+
+Ten manifests under [results](../results) record the phase protocols and checksums. The audit matched 59 result-file entries, 20 tracked input entries and all three pinned FASTrack asset digests. All 80 published figures parsed as SVG or passed PNG verification. Seventy-two matched the historical figure digests byte for byte. For the eight early gallery SVGs, the original local files matched the manifests and a source-to-gallery Git diff ignoring end-of-line whitespace found no differences. Historical manifests also contain local-only input, binary and assignment digests, whose files are intentionally omitted from the release. Build outputs can vary by toolchain and machine.
+
+The two unused development events and the original validation and locked groups remain closed. Published comparisons can be inspected without a data download. The historical commands below document what was executed and may regenerate tracked results or local fitted artifacts. Use a separate checkout to replay historical phases and respect the frozen event scopes. The final release audit did not retrain or retune.
+
+## Dependencies and platform
+
+The supported configuration is Windows x64, Visual Studio 2026 with MSVC C++20, CMake and CTest from the desktop C++ toolchain, and CPython 3.14. Install NumPy, pandas, SciPy, Matplotlib, Pillow and transitive dependencies from [requirements.txt](../requirements.txt). The core build uses the C++ standard library. The [ML environment record](PHASE4_ML_ENVIRONMENT.md) gives the optional PyTorch 2.11.0 environment, CPU and CUDA wheel variants, deterministic CUDA setting and GPU specifications. Historical FASTrack timing requires WSL Ubuntu x86-64, Python 3, GNU time, timeout, and the glibc, libstdc++ and OpenMP runtime. The measured system had 16 GB RAM. These are the tested platform and resources.
+
+## FASTrack replay on one exposed event
+
+Use the licensed upstream checkout at the exact revision below. If a checkout exists already, verify HEAD and leave its contents untouched. The Phase 9 executable checks the revision and the SHA-256 of libModel.so, geometry.bin and connections.bin against the historical record. [MIT source and license](https://github.com/demelian/fastrack/tree/e12fd3305394a115e321be12ad8562aee8121f1b) · [Pinned asset hashes](../results/phase6/competitor.json)
+
+~~~powershell
+git clone https://github.com/demelian/fastrack.git build/external/fastrack
+git -C build/external/fastrack checkout --detach e12fd3305394a115e321be12ad8562aee8121f1b
+git -C build/external/fastrack rev-parse HEAD
+Get-FileHash build/external/fastrack/submission/libModel.so,
+    build/external/fastrack/submission/geometry.bin,
+    build/external/fastrack/submission/connections.bin
+~~~
+
+The Phase 9 standalone driver expects the historical native target paths and local Phase 1 coefficients, staged geometry and frozen Phase 7 state. It verifies the Phase 7 state against the published digest. On a fresh machine use the historical setup in the [Phase 1 instructions](#phase-1), [Phase 2 build](PHASE2_TRACK_REPRESENTATION.md), [Phase 6 report](PHASE6_EXPERIMENT_REPORT.md) and [Phase 7 report](PHASE7_EXPERIMENT_REPORT.md) to understand how those inputs were produced. The release does not distribute frozen weights or claim a fresh-machine numerical replay without rebuilding the local prerequisites.
+
+With those prerequisites already in place, this replay requires authorized hits and cells for the named exposed event. It writes local outputs under build/phase9/standalone and appends to the run log. It does not run the confirmation or calibration stages.
+
+~~~powershell
+$env:PYTHONPATH = 'python'
+.venv-ml/Scripts/python -m trackgraph.phase9 standalone --event event000001012 --arm H2-L5
+~~~
+
+Compare the printed native FASTrack hash and H2-L5 hash with [the Phase 9 manifest](../results/phase9/manifest.json). Timing can change with system load and WSL startup. The release replay verifies assignment identity and does not replace the published timing.
+
+## Licensing and historical acquisition
+
+TrackGraph code is MIT. FASTrack is independently distributed under MIT and is not vendored. TrackML event data remain subject to the competition rules and organizer authorization. The public rules endpoint resolves, but the release audit could not verify the full terms anonymously. Review the source terms through your authorized account before downloading. Geometry from the alternative Zenodo record is separately attributed and identified as CC BY 4.0 in the [geometry provenance](../data/metadata/detector_geometry.json). [TrackML rules](https://www.kaggle.com/competitions/trackml-particle-identification/rules) · [Geometry record](https://doi.org/10.5281/zenodo.4730167)
+
+## Historical commands
+
 
 Run PowerShell from the repository root. Install the verified wheel set into the project-local environment, then pass the Visual Studio CMake executable explicitly if CMake is absent from PATH.
 

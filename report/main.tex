@@ -1,0 +1,117 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,graphicx,booktabs,geometry,hyperref}
+\geometry{margin=25mm}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
+\graphicspath{{../results/}{results/}}
+\newcommand{\repo}{https://github.com/AntonChigurr/TrackGraph}
+\newcommand{\artifact}[2]{\href{\repo/blob/v1.0.0/#1}{#2}}
+\title{TrackGraph: Resource-Efficient Charged Particle Track Reconstruction and Hybrid Recovery on Consumer Hardware}
+\author{AntonChigurr\\\small \href{https://github.com/AntonChigurr}{GitHub project maintainer}}
+\date{Technical research report \textbar{} Software release v1.0.0 \textbar{} 11 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+TrackGraph builds sparse silicon hit graphs and reconstructs charged-particle hit assignments from simulated TrackML events. This report documents a C++20 and Python pipeline, bounded physical and learned continuation, an independently scored FASTrack comparison, and append-only recovery. On two previously exposed development events, the physics-filtered hybrid improved mean pixel score from 0.76980 to 0.82765 and macro efficiency from 70.76\% to 80.73\%. Its fake rate rose from 6.23\% to 10.06\%, failing the joint prespecified criterion. A conservative variant added 12.07\% repeated median wall overhead and passed the resource gate while missing the required score gain. The release preserves negative results, leaves its unused partitions sealed and documents overlap with established iterative tracking.
+\end{abstract}
+
+\section{Motivation and related work}
+Silicon tracking starts with measured space points and seeks a consistent assignment to charged-particle trajectories. Dense events make global enumeration expensive. Detector ordering and local compatibility give finite work budgets, at the risk of eliminating low-momentum, displaced or incomplete trajectories. The project measures losses from graph formation through selection and asks whether bounded local search can recover complementary tracks after a strong conventional pipeline.
+
+The TrackML Accuracy and Throughput challenges give the data and scoring context \cite{accuracy,throughput}. The Throughput paper describes FASTrack's segment network, cellular automaton, Kalman filtering, hit reuse and reassignment. Its published competition measurements describe a different benchmark. CMS uses successive tracking iterations with hit removal, while ACTS separates seeding, combinatorial following and shared-hit ambiguity resolution \cite{cms,acts}. Exa.TrkX demonstrates learned graph construction and filtering at TrackML scale \cite{exatrkx}. These precedents directly cover major ingredients of TrackGraph and limit novelty claims. Cut complexes motivate a diagnostic motif computation \cite{cuts}.
+
+\section{Dataset and geometry}
+TrackML simulates high-energy collisions with pileup and detector response. Hit tables contain global positions and sensor keys. Cell tables record sensor-channel observations. The geometry provides module frames and identifiers. The early barrel studies use four layers of volume 8, with the later region expanded to volumes 7--9, comprising the barrel and both pixel endcaps. The pixel studies omit the outer detector. FASTrack receives cell rows for the same pixel hit population and uses its own bundled geometry and transition tables.
+
+Inference consumes measurements and fixed configurations. Separate code reads truth and particle attributes for scoring, supervised fitting and offline diagnostics. Development, validation and locked groups were frozen at the event level. Earlier phase confirmation events came from the development partition. Phase 9 uses two exposed tuning events and two separate exposed exploratory events for overlap diagnostics. The two unused development events and the original validation and locked groups stayed sealed through release. \artifact{data/metadata/split.json}{Split manifest}.
+
+\section{Mathematical formulation}
+Let $G=(V,E)$ be the ordered graph on hit rows, with arc eligibility imposed by the observable detector topology and geometric windows. In the original barrel graph, all arcs join adjacent layer ranks. Layer parity makes the undirected graph bipartite. A path $p$ is an ordered list of hits and has a stage-dependent utility $u_p$. Given a generated pool $\mathcal P$, shared-hit selection has the standard set-packing form
+\[
+ \max_{x_p\in\{0,1\}}\ \sum_{p\in\mathcal P}u_px_p,
+ \qquad \sum_{p\ni h}x_p\leq1\quad(h\in V).
+\]
+Optimality of a bounded reference is relative to its pool. Greedy sorting and bounded repair optimize a surrogate utility; the simulator score can move in the opposite direction. With additive arc utilities and positive combined initiation and termination charge, optional integral flow on a split-node DAG represents disjoint paths and excludes singletons at an optimum. Signed residual arcs allow rerouting. The result holds for the bounded rounded additive reference; prefix-dependent fits require a different representation.
+
+In a homogeneous axial field without material effects, the transverse projection is a circle of radius $R$ and $z(s_T)=z_0+s_Tp_z/p_T$ for signed transverse arc length $s_T$. Three-hit circle consistency and full-prefix circle/line residuals are practical compatibility proxies. Scattering, energy loss, missing layers, near-collinearity and nonuniform field can undermine those proxies. The geometry gate is an operational score rather than a calibrated probability.
+
+For regional evaluation, each valid track $t$ is matched to particle $q$ only when $|t\cap q|>|t|/2$ and $|t\cap q|>|q|/2$ within the fixed region. The weighted score sums nonnegative weights of the credited intersections and uses the fixed regional weight denominator. The strict inequalities yield unique matches. Efficiency is the matched fraction of the defined eligible particles, macro-averaged by event in the principal comparison. Fake rate is the unmatched fraction of reconstructed tracks under the reported inclusive convention. Particle strata use simulation labels only in evaluation. \artifact{docs/PHASE2_TRACK_METRICS.md}{Metric definitions}.
+
+\paragraph{Motif count.}
+For a simple triangle-free graph, the Alexander dual of the ordinary 3-cut complex consists of vertex sets whose triples are connected. Every pair is a face; a connected triple has a unique middle vertex. A four-set with all connected triples is a chordless cycle by counting its edges after deleting each vertex. A five-set would contribute 20 edge incidences across its ten triples, although each edge occurs in three triples. The ordinary Euler characteristic is therefore
+\[
+ \chi=n-\binom{n}{2}+\sum_{v\in V}\binom{\deg(v)}2-C_4.
+\]
+This elementary project derivation does not imply physical utility or general homotopy type.
+
+\paragraph{Budget and ownership.}
+Largest-available-marginal allocation is optimal for independent prefix chains under unit costs, nonincreasing additive gains and an at-most budget. At each step the first unused entry of a chain dominates all later entries. Choosing the best available nonnegative entry therefore achieves the sum of the largest feasible number of positive increments. Variable costs, increasing gains and shared-hit coupling break this argument. Fixed-set coverage is submodular under a cardinality budget; the tracker also changes the candidate pool and imposes ownership. \artifact{docs/FINAL_RESEARCH_CONCLUSIONS.md}{Proofs and counterexamples}.
+
+\section{System and reconstruction}
+Native C++20 tools parse measurements, organize geometry, enumerate bounded edge candidates and implement deterministic assignment. Python supplies experiment protocols, candidate diagnostics, sparse models and independent scoring. The direct constructor is the equality reference for indexed angular search. Canonical edges preserve original hit IDs. Phase 1 tightened the recall question with triplet and topology features. Its chosen graph retained at least 95\% of eligible truth edges on four internal events within frozen budgets, while retained edges and complete surviving paths differed after filtering.
+
+Phase 2 builds explicit tracks using connectivity and ordered path baselines. The primary graph admitted pure paths for 46,292 of 56,155 eligible particles, and 35,016 of those oracle-feasible particles failed to match. Phase 3 added geometric path utility, sparse shared-hit incidence and bounded flow/packing references. Greedy physical scoring reached 0.37835 on the restricted barrel development comparison. Local repair increased utility over greedy while decreasing weighted score, illustrating objective mismatch.
+\artifact{docs/PHASE2_EXPERIMENT_REPORT.md}{Phase 2} and \artifact{docs/PHASE3_EXPERIMENT_REPORT.md}{Phase 3}.
+
+Phase 7 extends detector transitions to the complete pixel region, including endcap disks and controlled missing-layer links. Phase 8 uses full-prefix geometry and width-two beam following, with a native ordering-equivalent selector. Endcap fragmentation and limited candidate survival persisted. On the two Phase 8 internal confirmation events, P2 reached 0.45646 against FASTrack's 0.76980. P2 improved its replayed P0 baseline by 0.02109, below the prespecified 0.025 target. Fragment recovery did not alter assignments.
+\artifact{docs/PHASE8_EXPERIMENT_REPORT.md}{Phase 8}.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{phase7/figures/crossing_trajectories.png}
+\caption{Aggregate crossing profiles from reconstructed hit sequences and matched truth in the simulated pixel region. Source: Phase 7.}
+\label{fig:tracks}
+\end{figure}
+
+\section{Contextual learning and computational optimization}
+Phase 4 ranks continuations given the current path context, with conventional triplet compatibility as a matched control. On ten fresh internal barrel events the frozen learned comparison improved B3 by 0.02406, won all pairs and took 1.18 times median inference latency. The geometry control accounted for 0.02069 of the score improvement. An alternative ranking model missed its practical threshold. Phase 5 compared budget-constrained path-aware learning with fixed and geometry-only controls. Its full learned allocator matched the geometry allocation and trailed M2, while half quota reduced candidate work but narrowly missed its latency criterion.
+
+Phase 6 isolated geometric seed confirmation and repeated-context caching. Seed confirmation improved the accepted lookahead by 0.00377 and reduced independent median raw-to-assignment time by 21.16\% on four internal events. Caching removed 48.08\% of context evaluations but improved independent median wall time by only 0.44\%. Candidate counters therefore cannot substitute for end-to-end timing. The host was a Ryzen 7 7840HS with 16 GB RAM and, for optional CUDA work, a 6 GB RTX 4050 Laptop GPU.
+\artifact{docs/PHASE4_EXPERIMENT_REPORT.md}{Phase 4}, \artifact{docs/PHASE5_EXPERIMENT_REPORT.md}{Phase 5}, and \artifact{docs/PHASE6_EXPERIMENT_REPORT.md}{Phase 6}.
+
+\section{FASTRack and hybrid recovery}
+TrackGraph uses revision \texttt{e12fd3305394a115e321be12ad8562aee8121f1b} of the independent MIT FASTrack repository \cite{fastrack}. WSL runs the original x86-64 library and the pinned geometry and connection tables. The adapter remaps hits and cells to contiguous indices, checks a bijective return mapping and translates the final dummy label to unassigned. Phase 6 is retained as a historical smoke test; current regional comparisons use the corrected normalization introduced in Phase 7. Phase 7 measured 0.42915 versus 0.77850 for FASTrack on four development events.
+
+On the exposed Phase 9 pair, 1,828 of 15,573 eligible particles were matched by TrackGraph alone. After FASTrack, 1,715 of these retained a free strict majority and 1,339 had a qualifying pure path in the residual candidate graph. The hybrid leaves all existing positive assignments intact, reconstructs on free hits and appends disjoint new tracks under fresh labels. With a fixed hit population and strict matching, old contributions survive and new ones have nonnegative weight. The score is therefore weakly increasing even when new fakes compromise precision. The substantive criterion combines improvement, fake rate, macro efficiency and resource cost.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Score & Eff. & Fake & Added matches & Added fakes\\
+\midrule
+H0 FASTrack & .76980 & 70.76\% & 6.23\% & 0 & 0\\
+H1 unfiltered & .83081 & 81.91\% & 21.04\% & 1,735 & 2,665\\
+H2-L4 four-hit min. & .81804 & 78.94\% & 10.70\% & 1,274 & 739\\
+H2-L5 five-hit min. & .77165 & 71.02\% & 6.36\% & 40 & 19\\
+H3-Q0.35 physics gate & .82765 & 80.73\% & 10.06\% & 1,552 & 673\\
+H4 simple follower & .82569 & 80.79\% & 21.48\% & 1,561 & 2,708\\
+\bottomrule
+\end{tabular}
+\caption{Previously exposed Phase 9 tuning pair; efficiency is macro-averaged and added matches and fakes are pooled counts relative to H0.}
+\end{table}
+The frozen gate required mean gain at least 0.005, both event gains positive, fake-rate increase at most one percentage point, macro efficiency loss at most 0.001, and median repeated wall overhead at most 25\%. H3 improved score by 0.05785 but increased fakes by 3.83 points. H2-L5 gained 0.00185 with a 0.13-point fake increase. Its repeated median wall time was 2.61 s versus 2.33 s for FASTrack (12.07\% overhead); a separate standalone invocation measured 2.70 s and reproduced the assignment. The wall measurement includes conversion, WSL execution, normalization, residual reconstruction and serialization. FASTrack's repeated native core was about 0.26 s. Reported working sets describe separate processes. \artifact{docs/PHASE9_EXPERIMENT_REPORT.md}{Phase 9 experiment and gate}.
+
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{phase9/figures/acceptance_tradeoffs.png}
+\caption{Score, fake-rate and incremental recovery on the exposed Phase 9 tuning pair.}
+\label{fig:hybrid}
+\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{phase9/figures/physics_and_runtime.png}
+\caption{Particle strata and repeated wall-time measurements on the exposed Phase 9 tuning pair.}
+\label{fig:cost}
+\end{figure}
+
+\section{Negative findings and limitations}
+The Phase 1 topology features improved average precision against a weaker triplet baseline but underperformed the equal-width conventional control and did not improve pure-path survival. Better edge classification in Phase 2 could lower final score. Exact or locally improved utility in Phase 3 failed to provide an accuracy certificate. The Phase 5 allocator and isolated Phase 6 cache missed their primary targets. Phase 7 and Phase 8 remained below FASTrack; Phase 9 failed its joint gate and did not unlock confirmation.
+
+The release covers regional simulation experiments and a small exposed hybrid sample. It provides no estimate of independent hybrid generalization or detector-data performance. FASTrack and TrackGraph use differing observables and geometry, and cross-platform wall times depend on process boundaries, file handling and caching. The residual geometry gate has no established probability calibration or propagated material covariance. The scope excludes deployment, full-detector competitiveness and publication peer review.
+
+\section{Reproducibility and conclusion}
+The MIT repository separates native, Python and optional ML tests. It supplies frozen protocols, manifest digests, aggregate results, the independent FASTrack pin and data acquisition instructions. Restricted event archives, processed event files and weights remain local. The final release checks published records and regression tests without opening sealed events. \artifact{docs/REPRODUCIBILITY.md}{Reproduction guide}.
+
+Engineering is complete. Complementarity is confirmed on exposed events. The hybrid fails its joint criterion; resource efficiency passes for the measured conservative arm. The work overlaps prior art and has no independent validation. Its primary output is a reproducible software and benchmarking record for understanding reconstruction losses, resource budgets and accuracy trade-offs.
+\clearpage
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

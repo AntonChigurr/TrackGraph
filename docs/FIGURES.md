@@ -2,6 +2,15 @@
 
 These figures summarize experiments on simulated TrackML collisions. The Kaggle listing puts dataset use under its competition rules. The new gallery uses derived aggregate measurements. Per-hit coordinates, truth exports and reconstructed hit assignments stay local. Plots of Phase 5 trajectories use medians and interquartile ranges across reconstructed tracks. Historical figures remain at their original checkpoint locations. [TrackML data and terms](https://www.kaggle.com/competitions/trackml-particle-identification/data) · [TrackML organizers](https://sites.google.com/site/trackmlparticle/dataset)
 
+## Selected release figures
+
+- [Reconstructed pixel trajectories](../results/phase7/figures/crossing_trajectories.png)
+- [Standalone FASTrack and TrackGraph comparison](../results/phase7/figures/benchmark_and_coverage.png)
+- [Hybrid score and fake-rate trade-off](../results/phase9/figures/acceptance_tradeoffs.png)
+- [Physics strata and repeated wall time](../results/phase9/figures/physics_and_runtime.png)
+
+The release audit checked all 80 published PNG and SVG files against the historical manifests or their matching local originals. See the [verification scope](REPRODUCIBILITY.md#release-verification-and-data-boundaries).
+
 ## Phase 0 — Graph construction
 
 - [Recall versus purity (PNG)](figures/phase0/recall_purity.png) · [SVG](figures/phase0/recall_purity.svg)

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use TrackGraph."
+title: "TrackGraph"
+type: software
+authors:
+  - name: AntonChigurr
+    website: https://github.com/AntonChigurr
+repository-code: https://github.com/AntonChigurr/TrackGraph
+license: MIT
+version: 1.0.0
+date-released: "2026-12-11"
+abstract: "C++20 and Python software for charged-particle tracking and append-only hybrid recovery on simulated TrackML pixel data."
